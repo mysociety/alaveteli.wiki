@@ -7,7 +7,7 @@ In eastern/central Europe, Tony says "I think there are substantial enough diffe
 Below is the start of a list of possible distinctions by country.
 
 ## UK
-In the UK, we have two relevant bits of legislation: [[http://foiwiki.com/foiwiki/index.php/Freedom_of_Information_Act_2000|FOI]] and [[EIR|http://foiwiki.com/foiwiki/index.php/Environmental_Information_Regulations_2004]] (links to England/Wales/NI versions; we treat all UK jurisdictions the same).  EIR is about environmental data, and FOI about other kinds of data.  The distinction is not important to the vast majority of our end users.  EIR covers more authorities than FOI.
+In the UK, we have two relevant bits of legislation: [[FOI|http://foiwiki.com/foiwiki/index.php/Freedom_of_Information_Act_2000]] and [[EIR|http://foiwiki.com/foiwiki/index.php/Environmental_Information_Regulations_2004]] (links to England/Wales/NI versions; we treat all UK jurisdictions the same).  EIR is about environmental data, and FOI about other kinds of data.  The distinction is not important to the vast majority of our end users.  EIR covers more authorities than FOI.
 
 It was only introduced in code for bodies which are subject to EIR only (not FOI), and which are tagged eir_only.  The distinction is not meaningful in terms of how the request is handled, only in terms of the copy presented to the user and/or authority (boilerplate text in the email request, for example).  To simplify this, we could just let the authority decide under which (if any) legislation they are acting for their own purposes (just a tag).
 
