@@ -57,6 +57,7 @@ Not one I've looked at in great depth yet.  I think the Globalize2 plugin helps 
 
 # Useful Links
 * There's some experiments around these in the [[i18n-seb branch|https://github.com/sebbacon/alaveteli/tree/i18n-seb]] -- see [[this commit|https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a]]
+* Rowan (from New Zealand, of http://fyi.org.nz) already did a lot of i18n work [[in his fork|https://github.com/wombleton/fyi]] -- hist feedback will be essential.
 * [[series of blog articles about character encodings in Ruby|http://blog.grayproductions.net/categories/character_encodings]]
 * [[core rails i18n implementation|http://guides.rubyonrails.org/i18n.html]]
 * [[tranlate_routes plugin|https://github.com/raul/translate_routes]
