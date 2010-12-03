@@ -11,8 +11,8 @@ However, this is quite a lot of work.  Stable debian/ubuntu releases are still o
 ```bash
   script/plugin install https://github.com/rails/rails_upgrade.git
 ```
- * see http://www.arctickiwi.com/blog/upgrading-our-ror-app-to-rails-3
- * and http://www.arctickiwi.com/blog/upgrading-to-rspec-2-with-ruby-on-rails-3
+* see http://www.arctickiwi.com/blog/upgrading-our-ror-app-to-rails-3
+* and http://www.arctickiwi.com/blog/upgrading-to-rspec-2-with-ruby-on-rails-3
  
 # Process for upgrading Ruby
 
