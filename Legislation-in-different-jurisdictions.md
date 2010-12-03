@@ -14,7 +14,7 @@ It was only introduced in code for bodies which are subject to EIR only (not FOI
 In short, the distinction in the UK could be dropped altogether, in favour of letting authorities reject something as not being something they are subject to.  If we wanted to fully support it, we could model it in the data as a many-to-many relationship between laws and authorities, but **wouldn't want to expose this to the end user as a choice, ever**
 
 ## Ireland
-In ROI, FOI requests are chargeable, but EIRs are not.
+In ROI, FOI requests are chargeable, but EIRs are not. Having said this, John Handelaar is of the opinion that we shouldn't support chargeable FOI requests on principle.
 
 ## New Zealand
 The respective laws are called OIA and LGOIMA.  
