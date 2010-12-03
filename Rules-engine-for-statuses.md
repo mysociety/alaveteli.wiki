@@ -1,4 +1,8 @@
-For defining rules for states between which FOI requests can move,
+The logic on how to automatically classify requests over time is
+current hard-coded in the [[InfoRequest
+model|https://github.com/sebbacon/alaveteli/blob/master/app/models/info_request.rb]]
+
+For defining rules for states between which FOI requests can mcove,
 sooner or later we will probably need a rules engine, rather than
 trying to define configuration options in code.
 
@@ -10,7 +14,7 @@ be to base it all around search queries:
 Alternatively, we could parameterise it, to make it easier and less
 error-prone (at a cost of some flexibility):
 
-[[/sandwich-cpus.png]]
+[[/option2.png]]
 
 Of course, an option combining the two (simple and advanced) is also
 possible.
