@@ -1,5 +1,17 @@
-A guide to the source should go here.
+This guided tour should be read in parallel with the the schema for the Rails models at the bottom of this page, generated from the code on 23 Nov 2010 using [[Railroad|http://railroad.rubyforge.org/]].
 
-Until then, here's a schema for the Rails models, generated from the code on 23 Nov 2010 using [[Railroad|http://railroad.rubyforge.org/]]:
+The main entity is InfoRequest, which represents a request for information by a User to a PublicBody.  A new InfoRequest results in an initial OutgoingMessage, which represents the initial email.
+
+Once an InfoRequest is made, its state is tracked using InfoRequestEvents.  For example, a new InfoRequest has an initial state of ```awaiting_response``` and an associated OutgoingMessage of type ```initial_request```.
+
+Replies are received by the system by piping raw emails from the MTA to a script at ```scripts/mailin```.  This parses the email, tries to identify the associated InfoRequest, and then generates an IncomingMessage which references both the RawEmail and the InfoRequest.
+
+Any User can make Comments on InfoRequests.
+
+All events (e.g. Comments, OutgoingMessages) are tracked in InfoRequestEvent.
+
+A TrackThing is a canned search that allows users to be alerted when events matching their criteria are found.
+
+The EximLog is a representation of the parsed exim log files.  EximLog entries are created by a cron job that runs ```scripts/load-exim-logs```.  This checks incoming emails and matches them to InfoRequests; then ```script/check-recent-requests-send``` checkes these logs to ensure they have an envelope-from header set (to combat spam).
 
 [[/railsmodels.png|frame]]
