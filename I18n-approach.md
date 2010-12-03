@@ -39,7 +39,7 @@ It may be worth considering instead using a ```gettext```-based implementation l
 
 # Datetimes
 
-Quite well supported out of the box.  [[Define them in a YAML file|https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#L8R21]] and [[https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#diff-2|call them by name]].
+Quite well supported out of the box.  [[Define them in a YAML file|https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#L8R21]] and [[call them by name|https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#diff-2]].
 
 # Resources
 
@@ -56,7 +56,7 @@ Question -- is there a 1:1 mapping between locales and legal jurisdictions?  If 
 Not one I've looked at in great depth yet.  I think the Globalize2 plugin helps somewhat with this.  Sounds like the default, built-in implementation is slightly broken.
 
 # Useful Links
-* There's some experiments around these in the [[i18n-seb branch|https://github.com/sebbacon/alaveteli/tree/i18n-seb]] -- see da59438d573038ff5fa71a88099bef2dae658d5a in particular.
+* There's some experiments around these in the [[i18n-seb branch|https://github.com/sebbacon/alaveteli/tree/i18n-seb]] -- see [[this commit|https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a]]
 * [[series of blog articles about character encodings in Ruby|http://blog.grayproductions.net/categories/character_encodings]]
 * [[core rails i18n implementation|http://guides.rubyonrails.org/i18n.html]]
 * [[tranlate_routes plugin|https://github.com/raul/translate_routes]
