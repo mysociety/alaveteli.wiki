@@ -1,3 +1,5 @@
+*Note that [[Legislationline|http://www.legislationline.org/topics/topic/3]] has translations of various FOI laws.*
+
 # Question: How do we deal with multiple legislations in a single jurisdiction?
 
 Are there any jurisdictions with two or more information freedom laws, that have sufficiently substantive differences for this to *need* to be encoded in software?
