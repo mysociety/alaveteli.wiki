@@ -2,3 +2,4 @@ Installing the software is a major task at the moment.  The best documentation i
 
 The software currently experiences quite a few [[performance issues]].
 
+Over time we can collect [[proposals for enhancements]] here.
