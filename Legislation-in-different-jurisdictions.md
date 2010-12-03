@@ -1,5 +1,11 @@
 *Note that [[Legislationline|http://www.legislationline.org/topics/topic/3]] has translations of various FOI laws.  Not Kosovo though!*
 
+# Question: How do "overdue" and other parameters vary between jurisdictions?
+##UK
+Authorities have [[20 working days to respond|http://foiwiki.com/foiwiki/index.php/Freedom_of_Information_Act_2000#Timelines]], with some exceptions that we don't bother working around in the code.
+
+In the software, we also have a concept of "very overdue", which we have set at 40 days for all bodies except schools, which have 60 days.
+
 # Question: How do we deal with multiple legislations in a single jurisdiction?
 
 Are there any jurisdictions with two or more information freedom laws, that have sufficiently substantive differences for this to *need* to be encoded in software?
