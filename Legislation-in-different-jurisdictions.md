@@ -1,8 +1,12 @@
 *Note that [[Legislationline|http://www.legislationline.org/topics/topic/3]] has translations of various FOI laws.  Not Kosovo though!*
 
 # Question: How do "overdue" and other parameters vary between jurisdictions?
-##UK
-Authorities have [[20 working days to respond|http://foiwiki.com/foiwiki/index.php/Freedom_of_Information_Act_2000#Timelines]], with some exceptions that we don't bother working around in the code.
+##United Kingdom
+
+**England, Wales and Northern Ireland:** [Environmental Information Regulations 2004|http://www.legislation.gov.uk/uksi/2004/3391/contents/made], [Freedom of Information Act 2000|http://www.legislation.gov.uk/ukpga/2000/36/contents]
+**Scotland:** [Environmental Information (Scotland) Regulations 2004|http://www.legislation.gov.uk/ssi/2004/520/contents/made], Freedom of Information (Scotland) Act 2002.
+
+Authorities must respond 'promptly' but in any case not later than [[20 working days|http://foiwiki.com/foiwiki/index.php/Freedom_of_Information_Act_2000#Timelines]] from the day the request was received, with some exceptions that we don't bother working around in the code.
 
 In the software, we also have a concept of "very overdue", which we have set at 40 days for all bodies except schools, which have 60 days.
 
