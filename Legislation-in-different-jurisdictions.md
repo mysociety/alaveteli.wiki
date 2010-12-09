@@ -3,10 +3,11 @@
 # Question: How do "overdue" and other parameters vary between jurisdictions?
 ##United Kingdom
 
-**England, Wales and Northern Ireland:** [[Environmental Information Regulations 2004|http://www.legislation.gov.uk/uksi/2004/3391/contents/made]], [[Freedom of Information Act 2000|http://www.legislation.gov.uk/ukpga/2000/36/contents]]
-**Scotland:** [[Environmental Information (Scotland) Regulations 2004|http://www.legislation.gov.uk/ssi/2004/520/contents/made]], [[Freedom of Information (Scotland) Act 2002|http://www.legislation.gov.uk/asp/2002/13/contents]].
+**England, Wales and Northern Ireland:** [[Environmental Information Regulations 2004|http://www.legislation.gov.uk/uksi/2004/3391/contents/made]] (EIR), [[Freedom of Information Act 2000|http://www.legislation.gov.uk/ukpga/2000/36/contents]]
+**Scotland:** [[Environmental Information (Scotland) Regulations 2004|http://www.legislation.gov.uk/ssi/2004/520/contents/made]] (EIRs), [[Freedom of Information (Scotland) Act 2002|http://www.legislation.gov.uk/asp/2002/13/contents]] (FOISA).
 
-Authorities must respond 'promptly' but in any case not later than [[20 working days|http://foiwiki.com/foiwiki/index.php/Freedom_of_Information_Act_2000#Timelines]] from the day the request was received, with some exceptions that we don't bother working around in the code.
+
+Authorities must respond 'promptly' but in any case not later than [[20 working days|http://foiwiki.com/foiwiki/index.php/Freedom_of_Information_Act_2000#Timelines]] from the day the request was received, with some exceptions that we don't bother working around in the code.  There are [[differences between FOISA and FOI|http://www.itspublicknowledge.info/nmsruntime/saveasdialog.asp?lID=411&sID=105]], however these are not significant enough for the code to need changing.
 
 In the software, we also have a concept of "very overdue", which we have set at 40 days for all bodies except schools, which have 60 days.
 
@@ -18,8 +19,12 @@ In eastern/central Europe, Tony says "I think there are substantial enough diffe
 
 Below is the start of a list of possible distinctions by country.
 
-## UK
-In the UK, we have two relevant bits of legislation: [[FOI|http://foiwiki.com/foiwiki/index.php/Freedom_of_Information_Act_2000]] and [[EIR|http://foiwiki.com/foiwiki/index.php/Environmental_Information_Regulations_2004]] (links to England/Wales/NI versions; we treat all UK jurisdictions the same).  EIR is about environmental data, and FOI about other kinds of data.  The distinction is not important to the vast majority of our end users.  EIR covers more authorities than FOI.
+##United Kingdom
+
+**England, Wales and Northern Ireland:** [[Environmental Information Regulations 2004|http://www.legislation.gov.uk/uksi/2004/3391/contents/made]] (EIR), [[Freedom of Information Act 2000|http://www.legislation.gov.uk/ukpga/2000/36/contents]]
+**Scotland:** [[Environmental Information (Scotland) Regulations 2004|http://www.legislation.gov.uk/ssi/2004/520/contents/made]] (EIRs), [[Freedom of Information (Scotland) Act 2002|http://www.legislation.gov.uk/asp/2002/13/contents]] (FOISA).
+
+In the UK, we have four relevant bits of legislation:  EIR/EIRs provide a right of access to environmental data, and FOI provides a right of access to all other kinds of data (excluding personal data).  The distinction is not important to the vast majority of our end users.  EIR covers more authorities than FOI.
 
 It was only introduced in code for bodies which are subject to EIR only (not FOI), and which are tagged ```eir_only```.  The distinction is not meaningful in terms of how the request is handled, only in terms of the copy presented to the user and/or authority (boilerplate text in the email request, for example).  To simplify this, we could just let the authority decide under which (if any) legislation they are acting for their own purposes (just a tag).
 
