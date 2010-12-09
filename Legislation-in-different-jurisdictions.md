@@ -3,8 +3,8 @@
 # Question: How do "overdue" and other parameters vary between jurisdictions?
 ##United Kingdom
 
-**England, Wales and Northern Ireland:** [Environmental Information Regulations 2004|http://www.legislation.gov.uk/uksi/2004/3391/contents/made], [Freedom of Information Act 2000|http://www.legislation.gov.uk/ukpga/2000/36/contents]
-**Scotland:** [Environmental Information (Scotland) Regulations 2004|http://www.legislation.gov.uk/ssi/2004/520/contents/made], Freedom of Information (Scotland) Act 2002.
+**England, Wales and Northern Ireland:** [[Environmental Information Regulations 2004|http://www.legislation.gov.uk/uksi/2004/3391/contents/made]], [[Freedom of Information Act 2000|http://www.legislation.gov.uk/ukpga/2000/36/contents]]
+**Scotland:** [[Environmental Information (Scotland) Regulations 2004|http://www.legislation.gov.uk/ssi/2004/520/contents/made]], [[Freedom of Information (Scotland) Act 2002|http://www.legislation.gov.uk/asp/2002/13/contents]].
 
 Authorities must respond 'promptly' but in any case not later than [[20 working days|http://foiwiki.com/foiwiki/index.php/Freedom_of_Information_Act_2000#Timelines]] from the day the request was received, with some exceptions that we don't bother working around in the code.
 
