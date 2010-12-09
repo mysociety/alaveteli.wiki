@@ -43,5 +43,10 @@ There's no substantive differences between the laws other than the name. There m
 ##Kosovo
 There was new legislation being proposed, but the government collapsed and new elections are due.  So the previous law is currently applicable, and is:
 
+##Aarhus Convention countries
+There will be some common elements in legislation relating to requests for environmental information in countries which are parties to the [[Aarhus Convention|http://www.unece.org/env/pp/treatytext.htm]] on account of Article 4. The list of [[parties to the Aarhus Convention|http://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-13&chapter=27&lang=en#1]] includes over 40 countries and the European Union itself.
+
+Aarhus sets out a limit of one month for most requests which can be extended to two months for more complex requests but some countries will of course have set shorter time limits in law.
+
 xXXx
 
