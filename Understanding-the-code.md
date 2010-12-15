@@ -10,7 +10,7 @@ Any User can make Comments on InfoRequests.
 
 All events (e.g. Comments, OutgoingMessages) are tracked in InfoRequestEvent.
 
-A TrackThing is a canned search that allows users to be alerted when events matching their criteria are found.
+A TrackThing is a canned search that allows users to be alerted when events matching their criteria are found. (How this worked changed post-launch, so there's still some deprecated code there for things we've phased out.)
 
 The EximLog is a representation of the parsed exim log files.  EximLog entries are created by a cron job that runs ```scripts/load-exim-logs```.  This checks incoming emails and matches them to InfoRequests; then ```script/check-recent-requests-send``` checkes these logs to ensure they have an envelope-from header set (to combat spam).
 
