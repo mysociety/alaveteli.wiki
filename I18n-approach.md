@@ -35,7 +35,7 @@ We'll write
 
 Translations live in a set of ```YAML``` files which can be structured how you want (with a bit of tweaking).
 
-It may be worth considering instead using a ```gettext```-based implementation like [[gettext_i18n_rails|https://github.com/grosser/gettext_i18n_rails]]?
+It may be worth considering instead using a ```gettext```-based implementation like [[gettext_i18n_rails|https://github.com/grosser/gettext_i18n_rails]]?  In particular, so we can source translations using a nice tool like http://transifex.net
 
 # Datetimes
 
