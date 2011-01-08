@@ -1,4 +1,4 @@
-=WhatDoTheyKnow
+# WhatDoTheyKnow
 
 In Nov 2010, WTDK had 170,000 visits and 2421 requests.
 
