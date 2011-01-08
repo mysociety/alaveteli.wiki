@@ -4,3 +4,4 @@
 * Over time we can collect [[proposals for enhancements]] here.
 * A challenge is representing the different [[legislation in different jurisdictions]].
 * There are a few people working on the project: [[who's who]]
+* [[Site usage]] statistics
