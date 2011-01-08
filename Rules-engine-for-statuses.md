@@ -80,10 +80,12 @@ WhatDoTheyKnow has the following states:
 * Mark as needs admin attention
 
 **requires_admin**:  A strange reponse, required attention by the WhatDoTheyKnow team
+
 * Redirect to form to ask for more information
 * Mark as needs admin attention
 
 **user_withdrawn**: The requester has abandoned this request for some reason
+
 * Prompt user to write message to tell authority
 
 **awaiting_description**
