@@ -90,3 +90,34 @@ WhatDoTheyKnow has the following states:
 
 **awaiting_description**
 (not really a state but a flag indication that there is no state)
+
+# MuckRock.com
+
+US FOI site MuckRock.com uses the following states:
+
+**Draft**
+Unfinished request
+
+**Processing**
+If it's going through our system before e-mail/mail/fax
+
+**Awaiting Response**
+Request sent, no reply received yet
+
+**Fix Required**
+If the authority says that user needs to clarify or otherwise "fix" the request
+
+**Payment Required**
+In the US, an authority can ask a user to make a payment to cover the costs of the request
+
+**Rejected**
+Request rejected
+
+**No responsive documents**
+Information not held (?)
+
+**Completed**
+Successfully finished request
+
+**Partially Completed**
+Finished request, partly successful
