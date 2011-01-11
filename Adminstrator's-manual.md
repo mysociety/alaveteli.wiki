@@ -1,4 +1,4 @@
-# Overview
+# Regular maintenance tasks
 
 The overhead in managing a successful FOI website is quite high.  
 
@@ -56,15 +56,18 @@ different legal jurisdictions.  In the UK, this kind of request is
 most likely to be related to defamation.
 
 ** Action **
+
 * Get the notification by email to a central support email address, so there is a written record
 * Act according to standard legal advice (e.g. you may need to temporarily take down requests while you debate it, even if you think they should stay up; or you may be able to redact them temporarily rather than take them down)
 * Centrally log the entire conversation and the actions you have taken
 * Get further legal advice where necessary.  For example, you may get a risk assessment that suggests you can republish the request, or show it with limited redactions.
 
 ### Copyright / Commercial
+
 Public authorities who have not quite understood that their responses are public sometimes don't like this, and claim copyright.  Occasionally other copyright assertions are made about content, but this is the most common one.  "Commercially sensitive" data might also be considered private information.
 
 ** Action **
+
 * In the case of threatened legal action, see above.
 * Otherwise, in the first instance, treat this as an advocacy case, on the basis that FOI requests can be made repeatedly by anyone, the data should be public anyway, and publishing it should actually save the authority money.
 
@@ -101,12 +104,15 @@ Emails that arrive at the support team address, but shouldn't have.  Two main ty
 * Users who email the support email address rather than using the online form; usually because they've replied to a system email rather than followed the link in the message
 
 ** Action **
+
 Respond to user and point them in the right direction
 
 **Example message:**
+
 > I like to know some information about my EEA2 application which i applied on july 2010.i do not get any response yet ...please let me know what i will do.
 
 **Example response: **
+
 > You have written to the team responsible for the WhatDoTheyKnow.com website;
 > we only run that website and are not part of the UK
 > Government.
@@ -122,6 +128,7 @@ Respond to user and point them in the right direction
 > immigration advice centre where you are.
 
 **Example message: **
+
 >     is the greenwaste collection paying for its self? .i suspect due to
 >     the low numbers of residents taking up the scheme, what is the true
 >     cost of these collections? is the scheme liable to be scrapped ?
@@ -142,6 +149,7 @@ Two common examples are:
 * Wants to know the best way to ask an authority for all the personal data they hold about themselves
 
 **Example request: **
+
 >     I would like to know at this stage under the freedom act can ask
 >     directly to UK embassies or high commission abroad to disclose some
 >     information. or I have to contact FCO through this website. 
