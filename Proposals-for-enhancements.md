@@ -2,3 +2,4 @@
 * [[i18n approach]]
 * [[better packaging]]
 * [[upgrade rails and ruby]] 
+* [[improved document conversion]]
