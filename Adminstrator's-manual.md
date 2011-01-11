@@ -85,7 +85,7 @@ This includes everything from inadvertently revealed personal data such as perso
 ** Action **
 
 * Assess request, with reference to local Data Protection laws.  Don't automatically presume in favour of taking something down, but weighing the nuisance/harm caused to the individual which would be relieved by taking the material down against the public interest in publishing / continuing to publish the material.  "Sensitive" personal data will typically require a much higher level of public interest.
-  * [[WhatDoTheyKnow considers http://www.whatdotheyknow.com/help/privacy#takedown]] there is a strong public interest in retaining the names of officers or servants of public authorities 
+  * [[WhatDoTheyKnow considers|http://www.whatdotheyknow.com/help/privacy#takedown]] there is a strong public interest in retaining the names of officers or servants of public authorities 
 * For users who want their name removed entirely from the site, in the first instance, try to persuade them not to do so:
  * Find out why they want their name removing
  * Explain that the site is a permanent archive, and it's hard to remove things from the Internet once posted
