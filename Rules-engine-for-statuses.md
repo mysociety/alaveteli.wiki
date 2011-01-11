@@ -99,13 +99,15 @@ US FOI site MuckRock.com uses the following states:
 Unfinished request
 
 **Processing**
-If it's going through our system before e-mail/mail/fax
+The MuckRock team are currently reviewing the request to decide what to do with it.
+
+This is necessary because a lot of requests have to be mailed or faxed or have signatures, etc.  The system requires quite a lot of manual intervention.  Over time the plan is to automate more, but this state will still be required at a minimum to indicate that MuckRock is the holdup, not the requester or the agency.
 
 **Awaiting Response**
 Request sent, no reply received yet
 
 **Fix Required**
-If the authority says that user needs to clarify or otherwise "fix" the request
+If the authority or a MuckRock admin thinks that user needs to clarify or otherwise "fix" the request
 
 **Payment Required**
 In the US, an authority can ask a user to make a payment to cover the costs of the request
@@ -114,7 +116,7 @@ In the US, an authority can ask a user to make a payment to cover the costs of t
 Request rejected
 
 **No responsive documents**
-Information not held (?)
+Information not held
 
 **Completed**
 Successfully finished request
