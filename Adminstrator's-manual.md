@@ -1,6 +1,6 @@
 # Regular maintenance tasks
 
-The overhead in managing a successful FOI website is quite high.  
+The overhead in managing a successful FOI website is quite high.  Richard, a volunteer, wrote a [[blog post|http://www.mysociety.org/2009/10/13/behind-whatdotheyknow/]] about some of this in 2009.
 
 WhatDoTheyKnow usually has about 3 active volunteers at any one time
 managing the support, plus a few other less active people who help out
