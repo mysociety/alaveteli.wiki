@@ -1,5 +1,107 @@
-# Incorrectly addressed
-Users who think the site is a place to contact agencies directly (e.g. people going though immigration and asylum processes who want to contact the UK Borders Agency)
+# Overview
+
+The overhead in managing a successful FOI website is quite high.  
+
+WhatDoTheyKnow usually has about 3 active volunteers at any one time
+managing the support, plus a few other less active people who help out
+at different times.
+
+Administration tasks can be split into **maintenance** and **user
+support**.  The boundaries of these tasks is in fact quite blurred;
+the main distinction is that the former happen exclusively through the
+web admin interface, whereas the latter are mediated by email directly
+with end users (but often result in actions through the web admin
+interface).
+
+In one randomly chosen week in December 2010, the support team acted
+on 66 different events, comprising 44 user **support** emails and 22
+**maintenance** tasks.
+
+Most of the support emails require some time to investigate; some
+(e.g. those with legal implications) require quite a lot of policy
+discussion and debate in order to address them.  Maintenance tasks
+tend to be much more straightforward to address, although sometimes
+they need expert knowledge (e.g. about mail server bounce messages).
+
+During that week, the tasks broke down as follows:
+
+## Regular maintenance tasks
+
+* 18 misdelivered / undelivered responses (a.k.a. the "Holding Pen") 
+* 4 requests that are unclassified 21 days after response needing classification
+* 2 requests that have been marked as needing admin attention 
+* 2 things marked as errors (message refused by server - spam, full mailbox, etc) to fix
+
+## User interaction tasks
+
+* 16 general, daily admin: i.e. things that resulted in admin actions on the site (bounces, misdelivered responses, etc)
+* 14 items wrongly addressed (i.e. to the support team rather than an authority)
+* 6 users needed support using the website (problems finding authorities, or authorities having problems following up)
+* 4 users wanted advice about FOI or data protection
+* 3 requests to redact personal information
+* 2 requests to redact defamatory information
+
+# Types of user interaction
+
+There follows a breakdown of the most common kinds of user
+interaction.  It's intended for use as a guide to the kind of policies
+and training that a support team might need to develop.
+
+## Requests to take down information
+### Legal action
+
+This is where someone tells us that information on the site might be
+subject to legal action.  The scenario will vary wildly across
+different legal jurisdictions.  In the UK, this kind of request is
+most likely to be related to defamation.
+
+** Action **
+* Get the notification by email to a central support email address, so there is a written record
+* Act according to standard legal advice (e.g. you may need to temporarily take down requests while you debate it, even if you think they should stay up; or you may be able to redact them temporarily rather than take them down)
+* Centrally log the entire conversation and the actions you have taken
+* Get further legal advice where necessary.  For example, you may get a risk assessment that suggests you can republish the request, or show it with limited redactions.
+
+### Copyright / Commercial
+Public authorities who have not quite understood that their responses are public sometimes don't like this, and claim copyright.  Occasionally other copyright assertions are made about content, but this is the most common one.  "Commercially sensitive" data might also be considered private information.
+
+** Action **
+* In the case of threatened legal action, see above.
+* Otherwise, in the first instance, treat this as an advocacy case, on the basis that FOI requests can be made repeatedly by anyone, the data should be public anyway, and publishing it should actually save the authority money.
+
+** Example email to authority **
+
+>> As I'm sure you know, our Freedom of Information law is "applicant blind", so anyone in the world can request the same document and get a copy of it.
+>> To save tax payers' money by preventing duplicate requests, and for good public relations, we'd advise you not to ask us to take down the information or to apply for a license.
+>> I would also note that <authority_name> has allowed re-use of FOI responses through our website since last year, without any trouble.
+
+
+### Personal data
+
+This includes everything from inadvertently revealed personal data such as personally identifying information about benefits claimants to the name of a user of the site who later develops "Google remorse".  
+
+** Action **
+
+* Assess request, with reference to local Data Protection laws.  Don't automatically presume in favour of taking something down, but weighing the nuisance/harm caused to the individual which would be relieved by taking the material down against the public interest in publishing / continuing to publish the material.  "Sensitive" personal data will typically require a much higher level of public interest.
+  * [[WhatDoTheyKnow http://www.whatdotheyknow.com/help/privacy#takedown considers]] there is a strong public interest in retaining the names of officers or servants of public authorities 
+* For users who want their name removed entirely from the site, in the first instance, try to persuade them not to do so:
+ * Find out why they want their name removing
+ * Explain that the site is a permanent archive, and it's hard to remove things from the Internet once posted
+ * Find examples of valuable requests they've made, to show why we want to keep it
+ * Explain technical difficultings of removal (if relevant)
+* With persistent requests, consider changing their account name to abbreviate their first name to an initial, as this won't confuse existing requests too much.  Where there are grounds of personal safety, name should be removed and replaced with suitable redaction text.
+* Where redaction is hard (e.g. removing a scanned signature from a PDF, ask them to resend their response with redaction in place.  This has a benefit of training them not to do this in the future, which is a good thing.
+* Where redactions take place, it is advisable to add an annotation to the request
+
+
+## Incorrectly addressed
+
+Emails that arrive at the support team address, but shouldn't have.  Two main types:
+
+* Users who think the site is a place to contact agencies directly (e.g. people going though immigration and asylum processes who want to contact the UK Borders Agency)
+* Users who email the support email address rather than using the online form; usually because they've replied to a system email rather than followed the link in the message
+
+** Action **
+Respond to user and point them in the right direction
 
 **Example message:**
 > I like to know some information about my EEA2 application which i applied on july 2010.i do not get any response yet ...please let me know what i will do.
@@ -19,4 +121,53 @@ Users who think the site is a place to contact agencies directly (e.g. people go
 > local council or the Citizens Advice Bureau if there is an
 > immigration advice centre where you are.
 
-# Marked for admin assistance
+**Example message: **
+>     is the greenwaste collection paying for its self? .i suspect due to
+>     the low numbers of residents taking up the scheme, what is the true
+>     cost of these collections? is the scheme liable to be scrapped ?
+
+**Example response: **
+
+> You've written to the team responsible for the website WhatDoTheyKnow.com and not <authority_name>
+>
+> If you want to make a freedom of information request to them you can do so, in public, via our site. To get started click "make a new freedom of information request" at:
+>
+>> http://www.whatdotheyknow.com/body/<authority_name>
+
+## Wants advice
+
+Two common examples are:
+
+* A user isn't sure where to direct their request
+* Wants to know the best way to ask an authority for all the personal data they hold about themselves
+
+**Example request: **
+>     I would like to know at this stage under the freedom act can ask
+>     directly to UK embassies or high commission abroad to disclose some
+>     information. or I have to contact FCO through this website. 
+
+**Example response: **
+
+> I would suggest making your request to the FCO as they are they body technically subject to the Freedom of Information Act. 
+>
+> When you make your request it will be sent to the FCO's central FOI team they will then co-ordinate the response with the relevant parts of their organisation. 
+
+
+## General assistance required
+
+Can be for many reasons, e.g.
+
+* They had withdrawn their request, and an authority had subsequently
+  replied, marking the request as open again.
+* Suggested corrections to authority names / details from users or authorities themselves
+* A reply has been automatically filed under the wrong request
+
+## Vexatious users 
+
+Some users persistently misuse the website.  An alaveteli site should
+have a policy on banning users, for example giving them a first
+warning, informing them about moderation policy, etc.
+
+
+
+
