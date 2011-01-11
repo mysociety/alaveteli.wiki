@@ -80,7 +80,7 @@ WhatDoTheyKnow has the following states:
 * Mark as needs admin attention
 
 **requires_admin**:  A strange reponse, required attention by the WhatDoTheyKnow team
-
+* a user is confused and doesn't know what state to set, so an admin can intervene
 * Redirect to form to ask for more information
 * Mark as needs admin attention
 
