@@ -2,4 +2,10 @@
 * [[i18n approach]]
 * [[better packaging]]
 * [[upgrade rails and ruby]] 
-* [[improved document conversion]]
+# Based on comparison with MuckRock.com
+
+MuckRock.com is an FOI website in the US, based on Django and DocumentCloud.  Some ideas we could borrow include:
+
+* [[improved document conversion]] (including annotations)
+* [[request templates]]
+
