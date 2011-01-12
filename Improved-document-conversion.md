@@ -1,16 +1,17 @@
 # Current setup
 
-Office and PDF documents are currently converted to HTML, using wvHtml, xlhtml, pdftohtml, and unrtf.  Other formats are not currently supported. 
+Office and PDF documents are currently converted to HTML, using wvHtml, xlhtml, pdftohtml, and unrtf.  Other formats are not currently supported for inline viewing / indexing.
 
 The documents are converted when the link to the ("as HTML") is followed.  Converted text is stored on the filesystem by way of a cache, so subsequent link clients will just directly serve up the document.
 
-The system works pretty well, except for some occasional bugs in the conversion software, which cause hangs or empty HTML versions of the software.
+The system works pretty well, except for some occasional bugs in the conversion software, which cause hangs or empty HTML versions of the software.  It doesn't particularly need upgrading as it works well enough; this page is just to record a possible improvement.
 
 # Problems
 
 * Conversion software bugs leading to corrupt data
 * Conversions not pretty (e.g. preserving images in documents nicely, etc)
 * Quite limited range of supported source conversions (but 99% of those used *are* supported, i.e. doc and pdf)
+* No ability to annotate inline
 
 # Alternative
 There's an alternative system used by US FOI site MuckRock, which [[displays the documents|http://www.muckrock.com/foi/view/massachusetts/all-newspaper-contracts-between-organizations-and-mbta/332/]] in a nice viewer.
