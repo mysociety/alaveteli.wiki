@@ -33,9 +33,9 @@ The main components are:
 * Annotations possible
 * Thumbnails of documents suitable for including in request thread (see below)
 
-[[/muckrock-docview.png|frame|alt=Request thread view in MuckRock.com]]
+[[/muckrock-docview.png|frame|alt=Presentation of a document as a thumbnail within a request thread, with download links below, and a summary next to it]]
 
-Presentation of a document as a thumbnail, with download links below, and a summary next to it, makes a pleasant user experience.
+[[/conversion-comparison.png|frame|alt=Comparison of OpenOffice (left) and wvHtml conversions]]
 
 **Drawbacks:**
 
