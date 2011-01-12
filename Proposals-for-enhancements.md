@@ -9,4 +9,4 @@ MuckRock.com is an FOI website in the US, based on Django and DocumentCloud.  So
 
 * [[improved document conversion]] (including annotations)
 * [[request templates]]
-
+* Implement [[comments as trackbacks|http://www.muckrock.com/blog/the-link-economy-why-weve-replaced-comments-with-trackbacks/]]
