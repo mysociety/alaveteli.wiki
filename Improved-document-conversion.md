@@ -31,9 +31,16 @@ The main components are:
 * Full support for all supported OpenOffice formats
 * All documents converted to PDF as part of process
 * Annotations possible
+* Thumbnails of documents suitable for including in request thread (see below)
+
+[[/muckrock-docview.png|frame|alt=Request thread view in MuckRock.com]]
+
+Presentation of a document as a thumbnail, with download links below, and a summary next to it, makes a pleasant user experience.
 
 **Drawbacks:**
 
 * Requires new code
 * Likely to be higher processing overheads (needs a running headless OpenOffice, and always requires PDF extraction step)
 * Is it indexable by search engines?  The [[NYT blog post|http://open.blogs.nytimes.com/2010/03/27/a-new-view-introducing-doc-viewer-2-0/]] promises to fix this.
+
+
