@@ -1,7 +1,8 @@
 * [[Rules engine for statuses]]
 * [[i18n approach]]
 * [[better packaging]]
-* [[upgrade rails and ruby]] 
+* [[upgrade rails and ruby]]
+
 # Based on comparison with MuckRock.com
 
 MuckRock.com is an FOI website in the US, based on Django and DocumentCloud.  Some ideas we could borrow include:
