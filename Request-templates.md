@@ -12,7 +12,7 @@ like minutes for.
 
 [[/muckrock-templates.png|frame|alt=Selecting a template]]
 
-[[/muckrock-template2.png|frame|alt=A resulting prefilled textarea.
+[[/muckrock-templates2.png|frame|alt=A resulting prefilled textarea.
 Note form fields provided by user]]
 
 
