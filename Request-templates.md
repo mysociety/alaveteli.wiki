@@ -10,7 +10,7 @@ template for requesting meeting minutes includes a "group" that the
 user wants minutes from, and the number of meetings back that they'd
 like minutes for.
 
-This facility might be useful, both because it guides the user into making better requests that are more likely to succeed, and because it will make requests more businesslike and less adversarial (see #issue/17)
+This facility might be useful, both because it guides the user into making better requests that are more likely to succeed, and because it will make requests more businesslike and less adversarial (see  [[https://github.com/sebbacon/alaveteli/issues #issue/17]])
 
 [[/muckrock-templates.png|frame|alt=Selecting a template]]
 
