@@ -9,14 +9,14 @@ The system works pretty well, except for some occasional bugs in the conversion 
 # Problems
 
 * Conversion software bugs leading to corrupt data
-* Conversions not pretty (e.g. preserving images in documents nicely, etc =-- see samples below)
+* Conversions not pretty (e.g. preserving images in documents nicely, etc -- see samples below)
 * Quite limited range of supported source conversions (but 99% of those used *are* supported, i.e. doc and pdf)
 * No ability to annotate inline
 
 # Alternative
 There's an alternative system used by US FOI site MuckRock, which [[displays the documents|http://www.muckrock.com/foi/view/massachusetts/all-newspaper-contracts-between-organizations-and-mbta/332/]] in a nice viewer.
 
-Their system uses the (currently free) journalist source document system [[documentcloud.org|http://documentcloud.org]].  The software to do this is open source, and available at https://github.com/documentcloud.
+Their system uses the (currently free) journalist source document system [[documentcloud.org|http://documentcloud.org]].  The software to do this is open source, and available at [[https://github.com/documentcloud]].
 
 The main components are:
 
