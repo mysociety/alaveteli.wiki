@@ -9,7 +9,7 @@ The system works pretty well, except for some occasional bugs in the conversion 
 # Problems
 
 * Conversion software bugs leading to corrupt data
-* Conversions not pretty (e.g. preserving images in documents nicely, etc)
+* Conversions not pretty (e.g. preserving images in documents nicely, etc =-- see samples below)
 * Quite limited range of supported source conversions (but 99% of those used *are* supported, i.e. doc and pdf)
 * No ability to annotate inline
 
