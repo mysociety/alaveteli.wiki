@@ -16,17 +16,17 @@ https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae6
 However, the way that the routes are currently configured, there would be extra work to localise every URL part (because the final part is often a function call at the moment).  For example, 
 
 ```ruby
- help.help_general '/help/:action', :action => :action
- ```
+    help.help_general '/help/:action', :action => :action
+   ```
 
 
 will need to be decomposed into 
 
 ```ruby
- help.help_about '/help/about', :action => 'help'
- help.help_about '/help/contact', :action => 'contact'
- # ...etc...
- ``` 
+    help.help_about '/help/about', :action => 'help'
+    help.help_about '/help/contact', :action => 'contact'
+    # ...etc...
+   ``` 
 
 # i18n framework
 
