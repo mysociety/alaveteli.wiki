@@ -17,6 +17,7 @@ However, the way that the routes are currently configured, there would be extra 
 
 ```ruby
  help.help_general '/help/:action', :action => :action
+
 ``` 
 
 will need to be decomposed into 
@@ -25,6 +26,7 @@ will need to be decomposed into
  help.help_about '/help/about', :action => 'help'
  help.help_about '/help/contact', :action => 'contact'
  # ...etc...
+
 ``` 
 
 # i18n framework
