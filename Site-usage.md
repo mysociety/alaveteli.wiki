@@ -13,3 +13,7 @@ Of the search engine referrals, 6% were for phrases like "whatdotheyknow",  2% f
 Of the referrals, 52% were from Twitter.  The second highest referrer was the BBC at 5%.
 
 The site bounce rate is 69% for website referrals, 65% for search engine referrals, and 58% for direct access.
+
+The 60,000 requests have resulted in about 19Gb of data across 66,000 documents.  Document type breaks down as follows:
+
+[[//doctypes.png|frame]]
