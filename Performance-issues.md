@@ -8,6 +8,8 @@ The software is CPU-bound.  There are 4 cores on the current WDTK server.  These
 
 Use AWS or similar for high-intensity operations, e.g. https://github.com/documentcloud/cloud-crowd/wiki/Getting-Started
 
+Specifically, use DocumentCloud service for document conversion and hosting.
+
 Reduce storing the number of bogus post redirects that aren't people
 
 Receiving email can be resource drain starting app instance each time - use daemon instead
