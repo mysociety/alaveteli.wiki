@@ -16,4 +16,4 @@ The site bounce rate is 69% for website referrals, 65% for search engine referra
 
 The 60,000 requests have resulted in about 19Gb of data across 66,000 documents.  Document type breaks down as follows:
 
-[[//doctypes.png|frame]]
+[[/doctypes.png|frame]]
