@@ -16,7 +16,7 @@ The system works pretty well, except for some occasional bugs in the conversion 
 # Alternative
 There's an alternative system used by US FOI site MuckRock, which [[displays the documents|http://www.muckrock.com/foi/view/massachusetts/all-newspaper-contracts-between-organizations-and-mbta/332/]] in a nice viewer.
 
-Their system uses the (currently free) journalist source document system [[documentcloud.org|http://documentcloud.org]].  The software to do this is open source, and available at [[https://github.com/documentcloud]].
+Their system uses the (currently free) journalist source document system [[documentcloud.org|http://documentcloud.org]].  The software to do this is open source, and available at [[https://github.com/documentcloud]].  Alternatively, we could use the DocumentCloud service, which (currently, at least) is free.
 
 The main components are:
 
@@ -31,6 +31,7 @@ The main components are:
 * Full support for all supported OpenOffice formats
 * All documents converted to PDF as part of process
 * Annotations possible
+* Could use the DocumentCloud service, thus dramatically reducing maintenance and hosting overheads
 * Thumbnails of documents suitable for including in request thread (see below)
 
 [[/muckrock-docview.png|frame|alt=Presentation of a document as a thumbnail within a request thread, with download links below, and a summary next to it]]
@@ -40,7 +41,7 @@ The main components are:
 **Drawbacks:**
 
 * Requires new code
-* Likely to be higher processing overheads (needs a running headless OpenOffice, and always requires PDF extraction step)
+* If we implement locally, likely to be higher processing overheads (needs a running headless OpenOffice, and always requires PDF extraction step)
 * Is it indexable by search engines?  The [[NYT blog post|http://open.blogs.nytimes.com/2010/03/27/a-new-view-introducing-doc-viewer-2-0/]] promises to fix this.
 
 
