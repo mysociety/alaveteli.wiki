@@ -1,7 +1,7 @@
 * [[Rules engine for statuses]]
 * [[i18n approach]]
-* [[better packaging]]
 * [[upgrade rails and ruby]]
+* [[automate metadata with OpenCalais]]
 
 # Based on comparison with MuckRock.com
 
