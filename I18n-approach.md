@@ -66,6 +66,7 @@ Not one I've looked at in great depth yet.  I think the ```Globalize2``` plugin 
 
 Much of the application data will also need localising.  For example, a request in Kosovo may be in or Albanian, English or Serbian.  At the least, the software should support tagging such content (requests, incoming and outgoing messages, comments, and public bodies) with its locale.  Preferably, the software should also support multiple translations of the same content, potentially with a facility to request a translation.
 
+Two options are [[http://iain.nl/2008/09/plugin-translatable_columns/]] and [[https://github.com/joshmh/globalize2]]
 
 # Scope of work
 

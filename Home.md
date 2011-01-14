@@ -7,9 +7,13 @@ Partly funded by the [[Open Society Institute|http://soros.org]], we are now wor
 * The software would currently (Jan 2011) require a lot of work to get it running in your own jurisdiction.  Getting a running system is quite hard work (but get on the mailing list and we'll try to help!), and there's no localisation features yet.
 * In order to produce software that will work in different contexts, we need to support different jurisdictions and different languages.  A single country may have several jurisdictions and/or languages.  To understand what's needed, we are maintaining an overview of [[legislation in different jurisdictions]].  Please add notes about your country here.
 * Here's what we think needs doing to support multiple languages and jurisdictions:
-  * an FOI request can go through several different states, which may vary by jurisdiction.  This is currently hard coded.  It should be configurable through an admin interface.  See [[rules engine for statuses]] for a discussion.
-  * We need to support multiple languages, often within a single country. See [[i18n approach]] for a discussion.
-  * We need to make sure it's easy to skin a site, i.e. give it your own branding, etc
+  * an FOI request can go through several different states, which may vary by jurisdiction.  This is currently hard coded.  It should be configurable through an admin interface.  See [[rules engine for statuses]] for a discussion. (est. 6d work)
+  * We need to support multiple languages, often within a single country. See [[i18n approach]] for a discussion. (est. 20d work)
+  * We need to make sure it's easy to skin a site, i.e. give it your own branding, etc (est. 4d work)
+  * To make the software easier to run and support:
+    * Upgrade to Rails 3 (est. 10d)
+    * Document the system better, especially caching, email, hosting etc (est. 3d)
+    * Consider migrating document storage and conversion to [[DocumentCloud|Improved-document-conversion]] (est. 7d)
 
 # Developer orientation
 * The software is written in Ruby on Rails.  We support postgresql as the backend database.  A configured MTA like exim, postfix or sendmail is necessary to parse incoming emails.  We've deployed successfully on Debian and Ubuntu (10.1).  We use memcached and we deploy behind Varnish.
