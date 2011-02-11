@@ -2,8 +2,7 @@
 
 We use the Globalize plugin to localize model fields.  Where column
 "foo" has been marked in the model as ```:translates```, globalize
-overrides ```foo.baz = 12``` to actually set the value in column
-```baz``` of table ```foo_translations```.
+overrides ```foo.baz = 12``` to actually set the value in column ```baz``` of table ```foo_translations```.
 
 A side effect of the way it does this is that if you wish to override
 a specific attribute setter, you will need to explicitly call the

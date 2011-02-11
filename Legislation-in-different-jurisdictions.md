@@ -30,6 +30,8 @@ It was only introduced in code for bodies which are subject to EIR only (not FOI
 
 In short, the distinction in the UK could be dropped altogether, in favour of letting authorities reject something as not being something they are subject to.  If we wanted to fully support it, we could model it in the data as a many-to-many relationship between laws and authorities, but **wouldn't want to expose this to the end user as a choice, ever**
 
+There is no official language in the UK, but Welsh and Scottish Gaelic are the two most commonly used languages in official translations.
+
 ## Ireland
 In ROI, FOI requests are chargeable, but EIRs are not. Having said this, John Handelaar is of the opinion that we shouldn't support chargeable FOI requests on principle. *Well, he actually thinks that but has a more pressing concern that he'd have to manually sift all requests into chargeables and not-chargeables, requiring an entire moderation system just for Ireland, and that this isn't worth anyone's time or money. And there's a 90% chance the charges will be un-done by Easter 2011 anyway -- jh*
 
@@ -41,7 +43,10 @@ Rowan needed to add in "law" and "category" entities to support his requirements
 There's no substantive differences between the laws other than the name. There may be some quibbling about people not making it explicit what they're requesting the information under, but I'd prefer to assume that will be unlikely.
 
 ##Kosovo
-There was new legislation being proposed, but the government collapsed and new elections are due.  So the previous law is currently applicable, and is:
+
+...
+
+The official languages in Kosovo are English, Albanian and Serbian.
 
 ##Aarhus Convention countries
 There will be some common elements in legislation relating to requests for environmental information in countries which are parties to the [[Aarhus Convention|http://www.unece.org/env/pp/treatytext.htm]] on account of Article 4. The list of [[parties to the Aarhus Convention|http://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-13&chapter=27&lang=en#1]] includes over 40 countries and the European Union itself.
