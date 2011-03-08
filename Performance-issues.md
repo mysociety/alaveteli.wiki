@@ -20,7 +20,7 @@ Cache /body/list/a
 Cache parts of /body/xxxxx
 Cache parts of /user/xxxxx
 
-Finish migration to Rails 1.9 - for uncached requests, seems to be twice as fast.
+Finish migration to Ruby 1.9 - for uncached requests, seems to be twice as fast.
 
 Regular expression library - change to faster one. Oniguruma isn't enough.
 This shows slowness:
