@@ -2,7 +2,7 @@ This guided tour should be read in parallel with the the schema for the Rails mo
 
 The main entity is InfoRequest, which represents a request for information by a User to a PublicBody.  A new InfoRequest results in an initial OutgoingMessage, which represents the initial email.
 
-Once an InfoRequest is made, its state is tracked using InfoRequestEvents.  For example, a new InfoRequest has an initial state of ```awaiting_response``` and an associated OutgoingMessage of type ```initial_request```.
+Once an InfoRequest is made, its state is tracked using InfoRequestEvents.  For example, a new InfoRequest has an initial state of ```awaiting_response``` and an associated InfoRequestEvent of type ```initial_request```. An InfoRequest event can have an OutgoingMessage or an IncomingMessage or neither associated with it.
 
 Replies are received by the system by piping raw emails from the MTA to a script at ```scripts/mailin```.  This parses the email, tries to identify the associated InfoRequest, and then generates an IncomingMessage which references both the RawEmail and the InfoRequest.
 
