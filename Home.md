@@ -21,6 +21,6 @@ Partly funded by the [[Open Society Institute|http://soros.org]], we are now wor
 * There's also a page about [[Understanding the code]]
 * When deploying for production, you may find that the software experiences quite a few [[performance issues]].  There are things that can be done about this in the software, given some developer attention.  You can see some WhatDoTheyKnow data on our page about [[Site usage]].
 * [[proposals for enhancements]] 
-
+* [[Caching currently implemented]]
 
 
