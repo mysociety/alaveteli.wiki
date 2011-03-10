@@ -48,12 +48,12 @@ New law on Access to Public Documents is applicable from 10th of December 2010.
 Law in English: http://www.assembly-kosova.org/common/docs/ligjet/2010-215-eng.pdf
  
 * All Public Institutions shall assign unit(s) or officer(s) who will be responsible for receiving and conducting an initial review of applications for access to documents.
-* A decision for Requests for documents shall be issued within seven (7) working days, either granting access to the document requested or stating the reasons for total or partial refusal.
- Public Institution may extend this limit for additional 8 working days if:
-information or document needs to be requested outside of the respective Public Institution
+* A decision for Requests for documents shall be issued within seven (7) working days, either granting access to the document requested or stating the reasons for total or partial refusal. Public Institution may extend this limit for additional 8 working days if:
+** Information or document needs to be requested outside of the respective 
+** Public Institution
 within one request several information or documents are requested.
 * Public institution which in contradiction with the provisions of this Law, disables, detains or restricts realization of the rights in access to public document and information, shall be fined from five thousand (5.000) to ten thousand (10.000) euros.
-The responsible person of Public Institution shall be fined with the amount from five hundred (500) to one thousand (1.000) euros.
+** The responsible person of Public Institution shall be fined with the amount from five hundred (500) to one thousand (1.000) euros.
 
 The official languages in Kosovo are Albanian, Serbian and English.
 
