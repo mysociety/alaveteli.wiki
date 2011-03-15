@@ -27,6 +27,10 @@ WhatDoTheyKnow has the following states:
 * The default initial state
 * Can't transition here from internal_review
 
+**waiting_classification**: Waiting for a classification of a response 
+
+* The default state after receiving a response 
+
 **waiting_response_overdue**: Waiting for a reply for too long
 
 * Automatic, if today's date is after the request date + holidays + 20 days
