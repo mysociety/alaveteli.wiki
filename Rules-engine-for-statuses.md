@@ -187,7 +187,7 @@ InformataZyrtare.org has the following states:
 
 * If the Authority has requested deadline extension. 
 
-**partial_rejected**
+**partial_rejected**: TBD
 
 * Only part of the request has being refused but the successful request to an information has not been attached
 
