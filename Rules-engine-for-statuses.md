@@ -127,3 +127,70 @@ Successfully finished request
 
 **Partially Completed**
 Finished request, partly successful
+
+# InformataZyrtare.org (Kosovo)
+
+InformataZyrtare.org has the following states:
+
+**waiting_classification**
+
+* The default state after receiving a response
+
+**waiting_response**: Waiting for the public authority to reply
+
+* The default initial state
+* Can't transition here from internal_review
+
+**waiting_response_overdue**: Waiting for a reply for too long
+
+* Automatic, if today's date is after the request date + holidays + 20 days
+* When a user updates / visits an item in this state, thank user and tell them how long they should have to wait
+* Alert user by email when something becomes overdue
+
+**waiting_clarification**: The public authority would like part of the request explained
+
+* Prompt user to write followup
+* If a user sends an outgoing message on a request in this state, automatically transitions to {{waiting_response}}
+* Three days after this state change occurs, send reminder to user to action it (assuming user isn't banned)
+* Can't transition here from internal_review
+
+**not_held**: The public authority does not have the information requested
+
+* Suggest user might want to try a different authority, or complain
+
+**rejected**: The request was refused by the public authority
+
+* Show page of possible next steps
+
+**successful**: All of the information requested has been received
+
+* Suggest they add annotations or make a donation
+
+**partially_successful**: Some of the information requested has been received
+
+* Suggest they make a donation; give ideas what to do next
+
+**error_message**: Received an error message, such as delivery failure.
+
+* Thank user for reporting, and suggest they use a form to give new email address for authority if that was the problem
+* Mark as needs admin attention
+
+**requires_admin**: A strange response, required attention by the WhatDoTheyKnow team 
+
+* A user is confused and doesn't know what state to set, so an admin can intervene 
+* Redirect to form to ask for more information 
+* Mark as needs admin attention
+
+**user_withdrawn**: The requester has abandoned this request for some reason
+
+**deadline_extended**
+
+* If the Authority has requested deadline extension. 
+
+**partial_rejected**
+
+* Only part of the request has being refused but the successful request to an information has not been attached
+
+**wrong_response** 
+
+* Authority has replied but the response does not correspond to the request
