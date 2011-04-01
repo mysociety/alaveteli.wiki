@@ -5,7 +5,7 @@ However, this is quite a lot of work.  Stable debian/ubuntu releases are still o
 # What are the benefits?
 
 * Ruby upgrade: apparently it's much faster.  Also, sane m17n.
-* Rails upgrade: 
+* Rails upgrade: the version of TMail used in Rails 2.3.11 has a bug whereby it only returns the last "to" address of an incoming mail if it is addressed to multiple recipients. Rails 3 uses different mail-handling code, provided by the "mail" gem [[https://github.com/mikel/mail]].
 
 # Process for upgrading Rails
 ```bash
