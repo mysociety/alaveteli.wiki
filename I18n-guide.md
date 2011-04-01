@@ -68,11 +68,34 @@ help in continuing to add i18n strings to the source:
 
 Similar rules can apply to strings in the python source code, as long as you import ```_```, ```n_```, etc.
 
-## Overriding model field setters
+## Programmatic access of translated PublicBodies
 
-We use the Globalize plugin to localize model fields.  Where column
-"foo" has been marked in the model as ```:translates```, globalize
-overrides ```foo.baz = 12``` to actually set the value in column ```baz``` of table ```foo_translations```.
+Apart from the templates, the only other area of i18n currently
+implemented is in the PublicBodies.
+
+The implementation allows for getting different locales of a
+PublicBody like so:
+
+```ruby
+    PublicBody.with_locale("es") do
+      puts PublicBody.find(230).name
+    end
+```
+
+Usually, that's all the code you need to know about.  There's a method
+```self.locale_from_params()``` available on all models which returns
+a locale specified as ```locale=xx``` in the query string, and which
+falls back to the default locale, that you can use in conjunction with
+the ```with_locale``` method above.  All the joining on internal
+translation tables should usually be handled automagically -- but
+there are some exceptions, that follow below.
+
+### Overriding model field setters
+
+Internally, we use the Globalize plugin (q.v.) to localize model fields.
+Where column "foo" has been marked in the model as ```:translates```,
+globalize overrides ```foo.baz = 12``` to actually set the value in
+column ```baz``` of table ```foo_translations```.
 
 A side effect of the way it does this is that if you wish to override
 a specific attribute setter, you will need to explicitly call the
@@ -86,7 +109,7 @@ Globalize machinery; something like:
     end
 ```
 
-## Searching
+### Searching
 
 The ```find_first_by_<attr>``` and ```find_all_by_<attr>``` magic
 methods should work.  If you want to do a more programmatic search,
@@ -102,3 +125,8 @@ you will need to join on the translation table.  For example:
             :readonly => false
           )
 ```
+
+You may also need to do some lower-level SQL joins or conditions.  See
+```PublicBodyController.list``` for an example of a query that has a
+condition that is explicitly locale-aware (look for the
+```locale_condition``` variable)
