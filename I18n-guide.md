@@ -3,12 +3,12 @@
 Deployed translations for the project live in ``locale/``.
 
 Translations live in the project page at
-[https://www.transifex.net/projects/p/alaveteli/ Transifex] and should
+[Transifex](https://www.transifex.net/projects/p/alaveteli/) and should
 be submitted there.
 
 To deploy, say, English and Spanish translations at once:
 
- * Ensure their PO files are at ```locale/en/app.po``` and ```locale/es/app.po```
+ * Ensure their PO files are at ```locale/en/app.po``` and ```locale/es/app.po``` (e.g. by downloading them from Transifex, at least for the time being)
  * Add ```define('OPTION_AVAILABLE_LOCALES', 'en es')``` to ```general/config```
  
 The ``pot``-file at ``locale/app.pot`` acts as the template for PO
@@ -31,8 +31,7 @@ more details.
 ## I18n in URLs
 
 We use the translate_routes plugin to localize URLs.  This looks up
-URL segments as translation strings in a YAML file at
-```config/i18n-routes.yml```.
+URL segments as translation strings in a YAML file at```config/i18n-routes.yml```.
 
 For the plugin to work correctly, it needs a single, named route for
 each possible route, meaning that routes like ```help.help_general
@@ -42,13 +41,9 @@ portion dynamically selects a controller action.
 To see how the plugin sets up translatable routes, run the ```rake
 routes``` tasks.  You'll see that for each named route in the routing
 table, there is a new, named route corresponding to each active
-locale; for example, if you are using Spanish and English, the
-```admin_user_update``` route becomes two routes,
-```admin_user_update_es``` and ```admin_user_update_en```.
+locale; for example, if you are using Spanish and English, the ```admin_user_update``` route becomes two routes, ```admin_user_update_es``` and ```admin_user_update_en```.
 
-To create a new YAML template when your routes have changed, run
-```rake translate_routes:update_yaml["es"]``` and then update
-```i18n-routes.yml``` correspondingly.
+To create a new YAML template when your routes have changed, run ```rake translate_routes:update_yaml["es"]``` and then update ```i18n-routes.yml``` correspondingly.
 
 Note that this workflow needs improving!  We should probably keep each
 locale's routes in a separate YAML file and only load the ones we need
