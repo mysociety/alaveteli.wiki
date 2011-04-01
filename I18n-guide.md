@@ -77,8 +77,7 @@ PublicBody like so:
     end
 ```
 
-Usually, that's all the code you need to know about.  There's a method
-```self.locale_from_params()``` available on all models which returns
+Usually, that's all the code you need to know about.  There's a method ```self.locale_from_params()``` available on all models which returns
 a locale specified as ```locale=xx``` in the query string, and which
 falls back to the default locale, that you can use in conjunction with
 the ```with_locale``` method above.  All the joining on internal
