@@ -53,8 +53,9 @@ file.
 
 ## I18n in templates
 
-Only parts of the templates are i18n-aware.  These notes may be of
-help in continuing to add i18n strings to the source:
+Only parts of the templates are i18n-aware (e.g. Home page, some
+search pages).  Please help get them all that way! These notes may be
+of help in continuing to add i18n strings to the source:
 
 * Simple strings: ```<% = _("String to translate") %>```
 * Strings that include variables: give the translator a hand by inserting strings that can be interpolated, so the variable has meaning.  For example, ```<%= "Nothing found for '" + h(@query) + "'" %>``` might become ```<%= _("Nothing found for '{{search_terms}}'", :search_terms => h(@query)) %>```
