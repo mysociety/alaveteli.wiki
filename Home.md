@@ -1,5 +1,18 @@
 This is an open source project to create a standard, internationalised platform for making Freedom of Information (FOI) requests in different countries around the world. The software started off life as [[WhatDoTheyKnow|http://www.whatdotheyknow/]], a website produced by [[mySociety|http://mysociety.org]]  for making FOI requests in the UK.
 
+Alaveteli is essentially a system for storing and cataloguing FOI requests in public, to ensure maximum transparency for the process and maximum exposure for information released under FOI.  Because the process happens in public, it is also an advocacy tool for activists who wish to highlight how the system is (or isn't) working.
+
+The features of the software include:
+
+* Search for public authorities which are subject to FOI laws (by text search, tags, etc)
+* Search previous requests, clearly marked by if they were successful or unsuccessful
+* Set up email alerts for requests on specific topics, made by specific users, addressed to specific public authorities, etc
+* A permanent, threaded archive of all email correspondence between two parties regarding each request
+** All emails between the two parties are automatically routed via the website, with identities protected where necessary
+* Ability for users to annotate requests with supporting information
+* Back-office moderation features, including censor/redacting rules, facility for assigning incoming emails manually to authorities, etc
+
+
 Partly funded by the [[Open Society Institute|http://soros.org]], we are now working on a version of the software than can be deployed in multiple countries. Currently, the project is only suitable for developers, as the code is quite hard to install (we're working on that!)
 
 # Project orientation
