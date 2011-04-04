@@ -8,7 +8,8 @@ The features of the software include:
 * Search previous requests, clearly marked by if they were successful or unsuccessful
 * Set up email alerts for requests on specific topics, made by specific users, addressed to specific public authorities, etc
 * A permanent, threaded archive of all email correspondence between two parties regarding each request
-** All emails between the two parties are automatically routed via the website, with identities protected where necessary
+  * All emails between the two parties are automatically routed via the website, with identities protected where necessary
+* Track which requests are beyond their legally-defined must-be-responded-to date
 * Ability for users to annotate requests with supporting information
 * Back-office moderation features, including censor/redacting rules, facility for assigning incoming emails manually to authorities, etc
 
