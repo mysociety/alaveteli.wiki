@@ -1,5 +1,7 @@
 *Note that [[Legislationline|http://www.legislationline.org/topics/topic/3]] has translations of various FOI laws.  Not Kosovo though!*
-https://github.com/sebbacon/alaveteli/wiki/Legislation-in-different-jurisdictions/_edit
+
+*The World Bank has just published a [[comparative database of FOI legislation|https://www.agidata.org/pam/ProfileListByAbc.aspx]].  No Kosovo either!*
+
 # Question: How do "overdue" and other parameters vary between jurisdictions?
 ##United Kingdom
 
