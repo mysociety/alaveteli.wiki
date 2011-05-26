@@ -176,6 +176,8 @@ Some users persistently misuse the website.  An alaveteli site should
 have a policy on banning users, for example giving them a first
 warning, informing them about moderation policy, etc.
 
+## Mail import errors
 
+These are currently occurring at a rate of about two a month. Sometimes the root cause seems to be blocking in the database when two mails are received for the same request at about the same time, sometimes it just seems to be IO timeout if the server is busy. When a mail import error occurs, the mail handler (Exim) is sent an exit code of 75 and so should try to deliver the mail again. A mail is sent to the support address for the site, indicating that an error occurred, with the error and the incoming mail as attachments.  Usually Exim will redeliver the mail to the application. On the rare occasion it doesn't, you can import it manually, by putting the raw mail (as attached to the error send to the site support address) in a file without the first "From" line, and piping the contents of that file into the mail handling script. e.g. ```cat missing_mail.txt | script/mailin```
 
 
