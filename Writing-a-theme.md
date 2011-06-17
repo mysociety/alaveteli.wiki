@@ -1,6 +1,6 @@
 A theme is a set of customisations to the user interface, packaged so you don't have to change the core code to make them work.
 
-There's an [example theme](https://github.com/sebbacon/alavetelitheme) which can be used as a templat, and you could also look at the standard [WhatDoTheyKnow](https://github.com/mysociety/whatdotheyknow-theme)
+There's an [example theme](https://github.com/sebbacon/alavetelitheme) which can be used as a template, and you could also look at the standard [WhatDoTheyKnow](https://github.com/mysociety/whatdotheyknow-theme)
 
 As described in the README in the template theme, you can install these themes (they look quite similar!) with the commands
 
