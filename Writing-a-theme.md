@@ -4,11 +4,11 @@ There's an [example theme](https://github.com/sebbacon/alavetelitheme) which can
 
 As described in the README in the template theme, you can install these themes (they look quite similar!) with the commands
 
-  ./script/plugin install git://github.com/sebbacon/alavetelitheme.git
+    ./script/plugin install git://github.com/sebbacon/alavetelitheme.git
 
 Or 
 
- ./script/plugin install git://github.com/mysociety/whatdotheyknow-theme.git
+    ./script/plugin install git://github.com/mysociety/whatdotheyknow-theme.git
 
 The plugin install script downloads the theme from the specified URL and then puts it in `vendor/plugins`.
 
