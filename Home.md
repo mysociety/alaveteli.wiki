@@ -33,6 +33,7 @@ Partly funded by the [[Open Society Institute|http://soros.org]], we are now wor
 * The software is written in Ruby on Rails.  We support postgresql as the backend database.  A configured MTA like exim, postfix or sendmail is necessary to parse incoming emails.  We've deployed successfully on Debian and Ubuntu (10.1).  We use memcached and we deploy behind Varnish.
 * Installing the software is a major task at the moment.  The best documentation is currently in [[INSTALL.txt|https://github.com/sebbacon/alaveteli/blob/master/INSTALL.txt]].  
 * There's also a page about [[Understanding the code]]
+* A standard initial step for customising your deployment is [[Writing a theme]]
 * When deploying for production, you may find that the software experiences quite a few [[performance issues]].  There are things that can be done about this in the software, given some developer attention.  You can see some WhatDoTheyKnow data on our page about [[Site usage]].
 * [[proposals for enhancements]] 
 * [[notes about internationalizing the code]]
