@@ -4,6 +4,10 @@ The software is CPU-bound.  There are 4 cores on the current WDTK server.  These
 
 [[/sandwich-cpus.png]]
 
+# Why?
+
+Why is it CPU-bound? It is possible there are some performance snafus here, since some of the processes that are chewing up CPU cycles are performing tasks one would not expect to be computationally-intensive (e.g. sending out reminder emails). There are some details below, but more needs doing to understand the causes.
+
 # Possible solutions
 
 Use AWS or similar for high-intensity operations, e.g. https://github.com/documentcloud/cloud-crowd/wiki/Getting-Started
