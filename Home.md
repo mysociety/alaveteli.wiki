@@ -14,9 +14,10 @@ The features of the software include:
 * Back-office moderation features, including censor/redacting rules, facility for assigning incoming emails manually to authorities, etc
 
 
-Partly funded by the [[Open Society Institute|http://soros.org]], we are now working on a version of the software than can be deployed in multiple countries. Currently, the project is only suitable for developers, as the code is quite hard to install (we're working on that!)
+Funded by the [[Open Society Institute|http://soros.org]], and the [[Hivos Foundation|http://www.hivos.nl/]] we are now working on a version of the software than can be deployed in multiple countries. Currently, the project is only suitable for developers, as the code is quite hard to install (we're working on that!).  Funding runds for twelve months, from July 2011.
 
 # Project orientation
+* The beginnings of a [[Roadmap]] for July 2011 - July 2012
 * We're working on an [[adminstrator's manual]] which describes how a typical Alaveteli site is run.  It takes a fair bit of moderation, customer support and policy development to maintain a successful FOI site.
 * The software would currently (Jan 2011) require a lot of work to get it running in your own jurisdiction.  Getting a running system is quite hard work (but get on the mailing list and we'll try to help!), and there's no localisation features yet.
 * In order to produce software that will work in different contexts, we need to support different jurisdictions and different languages.  A single country may have several jurisdictions and/or languages.  To understand what's needed, we are maintaining an overview of [[legislation in different jurisdictions]].  Please add notes about your country here.
