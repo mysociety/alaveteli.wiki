@@ -2,6 +2,7 @@
 * [[i18n approach]]
 * [[upgrade rails and ruby]]
 * [[automate metadata with OpenCalais]]
+* [[factor out email-in-public parts]]
 
 # Based on comparison with MuckRock.com
 
