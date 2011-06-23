@@ -13,9 +13,9 @@ detecting quoted parts etc.
 * vacation messages 
 * REST api 
 * different algorithms to generate a unique id for sending emails 
-** email prefix with salt and mail number in "from" address: 
-<prefix><emailNum><hash>@domain 
-** email mixed up from lots of random 3 - 4 letter words. 
+    * email prefix with salt and mail number in "from" address: 
+```<prefix><emailNum><hash>@domain```
+    * email mixed up from lots of random 3 - 4 letter words. 
 
 Existing email parsing utilities etc:
 
