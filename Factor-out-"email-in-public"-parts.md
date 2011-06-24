@@ -24,3 +24,7 @@ Existing email parsing utilities etc:
 * https://bitbucket.org/dariusdamalakas/parasykjiems/src/55603c50c53d/pjutils/get_mail.py
 * https://github.com/sebbacon/PublicMail/
 * https://github.com/sunlightlabs/sarahs_inbox/ (maybe)
+
+Existing email parsing services:
+
+* http://wiki.sendgrid.com/doku.php?id=parse_api
