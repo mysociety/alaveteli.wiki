@@ -19,6 +19,7 @@ detecting quoted parts etc.
 
 Existing email parsing utilities etc:
 
+* https://github.com/mikel/mail/ (Ruby library)
 * https://github.com/stefanw/froide/blob/master/froide/helper/email_utils.py
 * http://www.ianlewis.org/en/parsing-email-attachments-python
 * https://bitbucket.org/dariusdamalakas/parasykjiems/src/55603c50c53d/pjutils/get_mail.py
