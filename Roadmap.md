@@ -24,8 +24,6 @@
 
 
 
-
-
 ### Phase 1 -- possibly contributing projects
 #### AskTheEU.eu
 Scope: for making FOI requests at the EU level.  
@@ -43,13 +41,17 @@ Localisation requirements: you can ask in any of 21 languages, but they can give
 #### Informata Zyrtare (Kosovo)
 Launch date: now!
 Team:
- * Valon Brestovci (project manager)
- * Faton Selishta (developer)
+
+* Valon Brestovci (project manager)
+* Faton Selishta (developer)
 
 #### (Bosnia)
- * Darko Brkan
- * Boris Brkan
- * (developer)
+
+Team:
+
+* Darko Brkan
+* Boris Brkan
+* (a developer)
 
 #### (Ukraine)
 Plans to launch beta version of FOI site by end August
