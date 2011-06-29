@@ -31,3 +31,10 @@ Privileges:
 * 50 points: ability to make identical request to multiple bodies
 * 100 points: move requests from holding pen
 * 200 points: full site sysadmin
+
+Other things we may wish to open up:
+
+* Updating the email address for an authority
+* Adding the URL for an authority's publication scheme
+* Adding a description for an authority
+* Adding a completely new authority
