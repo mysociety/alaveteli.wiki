@@ -8,8 +8,9 @@
 **England, Wales and Northern Ireland:** [[Environmental Information Regulations 2004|http://www.legislation.gov.uk/uksi/2004/3391/contents/made]] (EIR), [[Freedom of Information Act 2000|http://www.legislation.gov.uk/ukpga/2000/36/contents]]
 **Scotland:** [[Environmental Information (Scotland) Regulations 2004|http://www.legislation.gov.uk/ssi/2004/520/contents/made]] (EIRs), [[Freedom of Information (Scotland) Act 2002|http://www.legislation.gov.uk/asp/2002/13/contents]] (FOISA).
 
-
 Authorities must respond 'promptly' but in any case not later than [[20 working days|http://foiwiki.com/foiwiki/index.php/Freedom_of_Information_Act_2000#Timelines]] from the day the request was received, with some exceptions that we don't bother working around in the code.  There are [[differences between FOISA and FOI|http://www.itspublicknowledge.info/nmsruntime/saveasdialog.asp?lID=411&sID=105]], and [[differences between EIRs and FOISA|http://www.itspublicknowledge.info/Law/EIRs/EIRsDifferencesEIRSandFOISA.asp]] however these are not significant enough for the code to need changing.
+
+The definition of working days excludes a day that is a Bank Holidays in any part of the UK.
 
 In the software, we also have a concept of "very overdue", which we have set at 40 days for all bodies except schools, which have 60 days.
 
@@ -32,7 +33,7 @@ It was only introduced in code for bodies which are subject to EIR only (not FOI
 
 In short, the distinction in the UK could be dropped altogether, in favour of letting authorities reject something as not being something they are subject to.  If we wanted to fully support it, we could model it in the data as a many-to-many relationship between laws and authorities, but **wouldn't want to expose this to the end user as a choice, ever**
 
-There is no official language in the UK, but Welsh and Scottish Gaelic are the two most commonly used languages in official translations.
+There is no official language in the UK, English is the most widely used language and Welsh and Scottish Gaelic are the two most commonly used languages in official translations.
 
 ## Ireland
 In ROI, FOI requests are chargeable, but EIRs are not. Having said this, John Handelaar is of the opinion that we shouldn't support chargeable FOI requests on principle. *Well, he actually thinks that but has a more pressing concern that he'd have to manually sift all requests into chargeables and not-chargeables, requiring an entire moderation system just for Ireland, and that this isn't worth anyone's time or money. And there's a 90% chance the charges will be un-done by Easter 2011 anyway -- jh*
