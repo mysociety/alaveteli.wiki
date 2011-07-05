@@ -4,6 +4,7 @@
 * [[automate metadata with OpenCalais]]
 * [[factor out email-in-public parts]]
 * [[escalating privileges system]]
+* [[Embargo requests feature requirements]]
 
 
 # Based on comparison with MuckRock.com
