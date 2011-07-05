@@ -1,0 +1,38 @@
+The following is starting point for requirements for an embargo feature enhancement for Alaveteli.  This would allow requests to be kept hidden for a certain period until the information has been received and the requester no longer requires exclusivity over the request.  Usually required by journalists, and others such as campaign groups or MP’s researchers who mostly don’t use WhatDoTheyKnow because they want to be able to preserve their scoops. This means we don’t get as many FOI requests and responses in the site as we could otherwise have.
+
+Please update this page with any further suggested features!
+
+
+Some previously received suggestions for implementing this:
+
+* "dead mans switch" option, where the request would automatically be made public after XX days (eg 60/90) of the request being sent out / reply received, unless the user specifically extended it (or asked us to extend and we agree)
+* grant full control to embargo users to allow them to hide/show their own requests
+* credit limit to allow users to have restricted number of embargoed requests (eg set to -1 for unlimited, 0 for none and xx for a set amt), eg for a PAYG charging mechanism
+
+What embargo users would want to be able to see:
+
+* My embargoed requests - separate sortable list of requests (eg by date) 
+* No of credits remaining
+
+What embargo users would want to be able to do:
+
+* New request workflow to have an embargo flag & release date option
+* Toggle visibility of own embargoed requests
+* Extend the auto-visibility date own embargoed requests
+* Share embargoed requests with other wdtk users who would gain visibility
+* Request more embargo credits or email alerts for credit expiry
+
+What normal users would see:
+
+* "xx embargoed requests have been made to this authority" or a placeholder stub link (eg using the request id for url)
+* "This request will be made visible on dd/mm/yyyy"
+* "Notify me when this request is published" Email/RSS
+* search feature for previously or currently embargoed requests
+
+Admin features:
+
+* View/Edit user status to grant or revoke embargo rights (& credits)
+* Revoke embargo rights to potentially reveal all embargoed requests
+* Override and/or embargoed request visibilty and auto-reveal date via Admin Request page
+* subset of admin request list page to show just embargoed requests
+* main admin request list page to show embargo flag & expiry date in table 
