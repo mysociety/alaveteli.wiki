@@ -38,3 +38,13 @@ Other things we may wish to open up:
 * Adding the URL for an authority's publication scheme
 * Adding a description for an authority
 * Adding a completely new authority
+
+These admin privs should probably fall out of scope for "full site sysadmin" granted via game playing, mainly to help the site owners abide by data protection or defamation laws:
+
+* Editing user page or viewing users's private details: ban status, email addresses, personal statement or photo
+* viewing others' requester-only / hidden requests
+* setting request visibility status or permanently destroying requests
+* editing or amending visibility of annotations
+* editing outbound emails or title of requests
+* adding / editing / deleting censor rules 
+
