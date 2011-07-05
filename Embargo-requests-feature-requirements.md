@@ -1,4 +1,4 @@
-The following is starting point for requirements for an embargo feature enhancement for Alaveteli.  This would allow requests to be kept hidden for a certain period until the information has been received and the requester no longer requires exclusivity over the request.  Usually required by journalists, and others such as campaign groups or MP’s researchers who mostly don’t use WhatDoTheyKnow because they want to be able to preserve their scoops. This means we don’t get as many FOI requests and responses in the site as we could otherwise have.
+The following is a starting point for requirements for an embargo feature enhancement for Alaveteli.  This would allow requests to be kept hidden for a certain period until the information has been received and the requester no longer requires exclusivity over the request.  Usually required by journalists, and others such as campaign groups or MP’s researchers who mostly don’t use WhatDoTheyKnow because they want to be able to preserve their scoops. This means we don’t get as many FOI requests and responses in the site as we could otherwise have.
 
 Please update this page with any further suggested features!
 
@@ -18,21 +18,20 @@ What embargo users would want to be able to do:
 
 * New request workflow to have an embargo flag & release date option
 * Toggle visibility of own embargoed requests
-* Extend the auto-visibility date own embargoed requests
+* Extend the auto-visibility date of own embargoed requests
 * Share embargoed requests with other wdtk users who would gain visibility
 * Request more embargo credits or email alerts for credit expiry
 
 What normal users would see:
 
 * "xx embargoed requests have been made to this authority" or a placeholder stub link (eg using the request id for url)
-* "This request will be made visible on dd/mm/yyyy"
-* "Notify me when this request is published" Email/RSS
-* search feature for previously or currently embargoed requests
+* stub request page, with "This request will be made visible on dd/mm/yyyy", "Notify me when this request is published" Email/RSS, etc
+* search feature for previously or currently embargoed requests - tags could be used for this?
 
 Admin features:
 
 * View/Edit user status to grant or revoke embargo rights (& credits)
-* Revoke embargo rights to potentially reveal all embargoed requests
+* Revoke embargo rights to bulk reveal all embargoed requests and/or leave them as they are
 * Override and/or embargoed request visibilty and auto-reveal date via Admin Request page
 * subset of admin request list page to show just embargoed requests
 * main admin request list page to show embargo flag & expiry date in table 
