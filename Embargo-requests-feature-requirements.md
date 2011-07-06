@@ -6,6 +6,8 @@ Please update this page with any further suggested features!
 Some previously received suggestions for implementing this:
 
 * "dead mans switch" option, where the request would automatically be made public after XX days (eg 60/90) of the request being sent out / reply received, unless the user specifically extended it (or asked us to extend and we agree)
+    * This could have decreasing time periods for each reset, e.g. initially 30 days, then 20, 10, and then 5 each time
+    * Or when they make the request, ask "what date do you estimate you will publish your story?" and then pester them after this date (and never allow it to be more than 30 days in the future).
 * grant full control to embargo users to allow them to hide/show their own requests
 * credit limit to allow users to have restricted number of embargoed requests (eg set to -1 for unlimited, 0 for none and xx for a set amt), eg for a PAYG charging mechanism
 
