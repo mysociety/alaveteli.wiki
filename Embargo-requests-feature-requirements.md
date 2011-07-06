@@ -23,6 +23,7 @@ What embargo users would want to be able to do:
 * Extend the auto-visibility date of own embargoed requests
 * Share embargoed requests with other wdtk users who would gain visibility
     * *I'm not sure the amount this would get use would warrant the extra work -- or I don't fully understand the use case --- Seb*
+    * *This would be allow journos to share their requests with colleagues from the same company, or eg if they're collaborating on a data-led project with a scraperwiki dev -- Alex*
 * Request more embargo credits or email alerts for credit expiry
 
 What normal users would see:
@@ -30,6 +31,7 @@ What normal users would see:
 * "xx embargoed requests have been made to this authority" or a placeholder stub link (eg using the request id for url)
 * stub request page, with "This request will be made visible on dd/mm/yyyy", "Notify me when this request is published" Email/RSS, etc
    * *As currently implemented, the request URL would give away information -- perhaps just keep it completely hidden?  Not sure the use of a stub page which has no useful information on it.  Also a journo might consider the very fact that they've made a request to be secret -- Seb*
+   * *I think there needs to be a little visibility of the fact that embargoed requests are being made.  The request URLs would be in the form /request/info_request.id rather than request/info_request.url.  We'd need to switch off the redirect function though.  The stub page would be used to subscribe to it @ request level.  We could also use the blank space to advertise the embargo feature, or even sell the space for adverts about the embargoer's company.  -- Alex*
 * search feature for previously or currently embargoed requests - tags could be used for this?
    * *Or just a feed of recently unembargoed requests -- Seb*
 
