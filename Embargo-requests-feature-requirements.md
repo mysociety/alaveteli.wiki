@@ -6,8 +6,8 @@ Please update this page with any further suggested features!
 Some previously received suggestions for implementing this:
 
 * "dead mans switch" option, where the request would automatically be made public after XX days (eg 60/90) of the request being sent out / reply received, unless the user specifically extended it (or asked us to extend and we agree)
-    * This could have decreasing time periods for each reset, e.g. initially 30 days, then 20, 10, and then 5 each time
-    * Or when they make the request, ask "what date do you estimate you will publish your story?" and then pester them after this date (and never allow it to be more than 30 days in the future).
+    * *This could have decreasing time periods for each reset, e.g. initially 30 days, then 20, 10, and then 5 each time -- Seb*
+    * *Or when they make the request, ask "what date do you estimate you will publish your story?" and then pester them after this date (and never allow it to be more than 30 days in the future). -- Seb*
 * grant full control to embargo users to allow them to hide/show their own requests
 * credit limit to allow users to have restricted number of embargoed requests (eg set to -1 for unlimited, 0 for none and xx for a set amt), eg for a PAYG charging mechanism
 
@@ -22,13 +22,16 @@ What embargo users would want to be able to do:
 * Toggle visibility of own embargoed requests
 * Extend the auto-visibility date of own embargoed requests
 * Share embargoed requests with other wdtk users who would gain visibility
+    * *I'm not sure the amount this would get use would warrant the extra work -- or I don't fully understand the use case --- Seb*
 * Request more embargo credits or email alerts for credit expiry
 
 What normal users would see:
 
 * "xx embargoed requests have been made to this authority" or a placeholder stub link (eg using the request id for url)
 * stub request page, with "This request will be made visible on dd/mm/yyyy", "Notify me when this request is published" Email/RSS, etc
+   * *As currently implemented, the request URL would give away information -- perhaps just keep it completely hidden?  Not sure the use of a stub page which has no useful information on it.  Also a journo might consider the very fact that they've made a request to be secret -- Seb*
 * search feature for previously or currently embargoed requests - tags could be used for this?
+   * *Or just a feed of recently unembargoed requests -- Seb*
 
 Admin features:
 
