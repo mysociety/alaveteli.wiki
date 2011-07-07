@@ -5,6 +5,7 @@
 * [[factor out email-in-public parts]]
 * [[escalating privileges system]]
 * [[Embargo requests feature requirements]]
+* [[fine-grained user roles and permissions]]
 
 
 # Based on comparison with MuckRock.com
