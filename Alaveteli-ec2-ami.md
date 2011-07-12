@@ -2,11 +2,11 @@ We try to maintain an up-to-date, out-of-the-box version of the software as an A
 
 This means you can use Amazon's EC2 service to get started very quickly with hosting the software.  For new users, you can get a "micro" EC2 instance [free for a year](http://aws.amazon.com/free/).  However, you should note that a micro instance will only be suitable for running the lowest-traffic of sites; and there are cheaper hosting options than EC2's larger instances.
 
-The most recent AMI's id is `ami-11e92d78`.  To get started, follow one of the many online tutorials, such as [this one](http://paulstamatiou.com/how-to-getting-started-with-amazon-ec2).  (Note that you won't necessarily need a static IP address to start with; they cost you (a tiny amount of) money).
+The most recent AMI's id is `ami-d3e92dba`.  To get started with EC2, follow one of the many online tutorials, such as [this one](http://paulstamatiou.com/how-to-getting-started-with-amazon-ec2).  (Note that you won't necessarily need a static IP address to start with; they cost you (a tiny amount of) money).
 
 When you log into the server, it automatically calls (via `/etc/rc.local`) a script at `/home/alaveteli/ec2-update-domain.sh`.  It looks up the current domain name for this instance (usually something like `ec2-50-19-48-171.compute-1.amazonaws.com`) and sets that as the hostname in various configuration files, in order to make the software work correctly.
 
-Once the instance is booted, you should be able to access it at its Amazon host name (i.e. http://ec2-50-19-48-171.compute-1.amazonaws.com).
+Once the instance is booted, you should be able to access it at its Amazon host name (e.g. http://ec2-50-19-48-171.compute-1.amazonaws.com).
 
 It is set up using Apache + mod_rails, memcached, and exim for local delivery.
 
