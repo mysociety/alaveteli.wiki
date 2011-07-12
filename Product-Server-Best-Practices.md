@@ -1,4 +1,6 @@
 ## Hosting options
+* Cloud Server
+* Virtual Private Server
 
 ## General Server configuration
 ### Cron job
@@ -11,3 +13,5 @@
 ### Spam control
 ###
 
+## Backup
+### Database backup
