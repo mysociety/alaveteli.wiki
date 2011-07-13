@@ -4,6 +4,12 @@ This means you can use Amazon's EC2 service to get started very quickly with hos
 
 The most recent AMI's id is `ami-d3e92dba`.  To get started with EC2, follow one of the many online tutorials, such as [this one](http://paulstamatiou.com/how-to-getting-started-with-amazon-ec2).  (Note that you won't necessarily need a static IP address to start with; they cost you (a tiny amount of) money).
 
+Once you have set up and started an instance, you can log in as user `ubuntu`.  The software is owned by a user `alaveteli` and lives in `/home/alaveteli/alaveteli/`.  If you want to upgrade to the latest version of Alaveteli, you should:
+
+    $ cd ~/alaveteli
+    $ git pull
+    $ ./script/rails-post-deploy
+
 When you log into the server, it automatically calls (via `/etc/rc.local`) a script at `/home/alaveteli/ec2-update-domain.sh`.  It looks up the current domain name for this instance (usually something like `ec2-50-19-48-171.compute-1.amazonaws.com`) and sets that as the hostname in various configuration files, in order to make the software work correctly.
 
 Once the instance is booted, you should be able to access it at its Amazon host name (e.g. http://ec2-50-19-48-171.compute-1.amazonaws.com).
