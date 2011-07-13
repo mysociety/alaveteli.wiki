@@ -31,7 +31,7 @@ Funded by the [[Open Society Institute|http://soros.org]], and the [[Hivos Found
     * Consider migrating document storage and conversion to [[DocumentCloud|Improved-document-conversion]] (est. 7d)
 
 # Developer orientation
-* The software is written in Ruby on Rails.  We support postgresql as the backend database.  A configured MTA like exim, postfix or sendmail is necessary to parse incoming emails.  We've deployed successfully on Debian and Ubuntu (10.1).  We use memcached and we deploy behind Varnish.  There is an Amazon EC2 AMI (id ami-0fe92d66) that might help you get up and running quickly.  See [[Alaveteli EC2 AMI]] for more info.
+* The software is written in Ruby on Rails.  We support postgresql as the backend database.  A configured MTA like exim, postfix or sendmail is necessary to parse incoming emails.  We've deployed successfully on Debian and Ubuntu (10.1).  We use memcached and we deploy behind Varnish.  There is an [[Alaveteli EC2 AMI]] that might help you get up and running quickly.
 * Installing the software is a major task at the moment.  The best documentation is currently in [[INSTALL.md|https://github.com/sebbacon/alaveteli/blob/master/doc/INSTALL.md]].  
 * There's also a page about [[Understanding the code]]
 * A standard initial step for customising your deployment is [[Writing a theme]]
