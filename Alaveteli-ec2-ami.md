@@ -2,7 +2,7 @@ We try to maintain an up-to-date, out-of-the-box version of the software as an A
 
 This means you can use Amazon's EC2 service to get started very quickly with hosting the software.  For new users, you can get a "micro" EC2 instance [free for a year](http://aws.amazon.com/free/).  However, you should note that a micro instance will only be suitable for running the lowest-traffic of sites; and there are cheaper hosting options than EC2's larger instances.
 
-The id of the most recent AMI is `ami-5df83c34`.  To get started with EC2, follow one of the many online tutorials, such as [this one](http://paulstamatiou.com/how-to-getting-started-with-amazon-ec2).  (Note that you won't necessarily need a static IP address to start with; they cost you (a tiny amount of) money).
+The id of the most recent AMI is `ami-212ee848`.  To get started with EC2, follow one of the many online tutorials, such as [this one](http://paulstamatiou.com/how-to-getting-started-with-amazon-ec2).  (Note that you won't necessarily need a static IP address to start with; they cost you (a tiny amount of) money).
 
 Once you have set up and started an instance, you can log in as user `ubuntu`.  The software is owned by a user `alaveteli` and lives in `/home/alaveteli/alaveteli/`.  If you want to upgrade to the latest version of Alaveteli, you should:
 
@@ -16,7 +16,7 @@ Once the instance is booted, you should be able to access it at its Amazon host 
 
     $ ec2-authorize default -p 80
 
-It is set up using Apache + mod_rails, memcached, and exim for local delivery.
+It is set up using Varnish listening on port 80 on the external interface (see `/etc/varnish/default.vcl`, forwarding to Apache + Passenger listening on port 80 on localhost (see `/etc/apache2/sites-enabled/alaveteli`), memcached, and exim for local delivery.
 
 When testing, you should probably check your spam folder if you're expecting to receive emails (see below for notes about SPF and deliverability).
 
