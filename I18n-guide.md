@@ -18,7 +18,7 @@ looks for new translatable strings in the source and creates entries
 in the pot file.  
 
 
-See [`TRANSLATE.md`]([https://github.com/sebbacon/alaveteli/blob/master/doc/TRANSLATE.md) in the docs for more details.
+See [`TRANSLATE.md`]([../../../blob/master/doc/TRANSLATE.md) in the docs for more details.
 
 
 
