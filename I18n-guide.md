@@ -15,16 +15,14 @@ The ``pot``-file at ``locale/app.pot`` acts as the template for PO
 files.  When new translation strings have been added to the source, it
 can be updated using the script at ``script/generate_pot.sh``.  This
 looks for new translatable strings in the source and creates entries
-in the pot file.
+in the pot file.  
 
-Further down the line we should:
 
- * Write a script to pull translations from Transifex and commit them
-   to the main Alaveteli repository
- * Write a script to push a new ```app.pot``` to Transifex
+See [`TRANSLATE.md`]([https://github.com/sebbacon/alaveteli/blob/master/doc/TRANSLATE.md) in the docs for more details.
 
-URL translations live in ```config/i18n-routes.yml```; see below for
-more details.
+
+
+
 
 # Technical implementation details
 
