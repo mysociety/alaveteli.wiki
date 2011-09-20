@@ -1,12 +1,12 @@
 Our goal is to increase transparency in official information channels
-areound the world.  
+around the world.  
 
 This is an open source project to create a standard, internationalised
 platform for making Freedom of Information (FOI) requests in different
 countries and languages.
 
 The software is still quite young, but is already running
-in five languages and three jurisdictions around the world.
+in five languages and three jurisdictions.
 
 Alaveteli is usually installed and run by groups who campaign on
 Freedom of Information. Our goal is to support groups to get an
@@ -18,7 +18,7 @@ preferably on the project mailing list, but you can also contact the
 project lead directly if you're shy!
 
 * [[Features]]
-* [[Getting started guide]]
+* [[Getting started]] guide
 * [[Developers guide]]
 * [[Current project status]]
 
