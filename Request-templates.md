@@ -1,5 +1,12 @@
 MuckRock.com uses "request templates" to facilitate making requests.
 
+They said:
+
+> This was the number one problem we ran into early on with MuckRock:
+> Showing what users could request.  We created a fairly complex
+> template system, but I think far more effective were highlighting
+> other successful requests.
+
 In the US, this is particularly helpful as pretty much any request
 should be accompanied by a preamble requesting that fees be waived in
 the public interest (and this may vary by state).

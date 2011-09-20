@@ -17,12 +17,9 @@ can be updated using the script at ``script/generate_pot.sh``.  This
 looks for new translatable strings in the source and creates entries
 in the pot file.  
 
-
 See [`TRANSLATE.md`]([../../../blob/master/doc/TRANSLATE.md) in the docs for more details.
 
-
-
-
+Historical background for some of the rationale behind the current i18n implementation is discussed at [[i18n approach]].
 
 # Technical implementation details
 

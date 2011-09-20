@@ -1,0 +1,10 @@
+* The software is written in Ruby on Rails 2.3.x.  We support postgresql as the backend database.  A configured MTA like exim, postfix or sendmail is necessary to parse incoming emails.  We have production sites deployed on Debian Squeeze and Ubuntu (10.04 LTS).  For performance reasons, we recommend the use of memcached and Varnish.
+* There's a page about [[Understanding the code]] with a diagram of the models, etc.
+* We use the [[git flow branching model|http://nvie.com/posts/a-successful-git-branching-model/]], which means that the latest development version is always found on the [[develop branch|]], and the latest stable version is always on the [[master branch|]].  If you plan to collaborate on the software, you may find the [[git flow extensions|https://github.com/nvie/gitflow]] useful.
+* Installing the software is a little involved, though it's getting easier.  If you stick to Debian or Ubuntu, it should be possible to get a running version within a few hours.  The documentation is in [[INSTALL.md|https://github.com/sebbacon/alaveteli/blob/develop/doc/INSTALL.md]].  There is an [[Alaveteli EC2 AMI]] that might help you get up and running quickly (though it is not always up to date with the latest version).  [[Get in touch|http://www.alaveteli.org/contact/]] on the project mailing list or IRC for help.
+* A standard initial step for customising your deployment is [[Writing a theme]]
+* Like many RoR sites, the software is not hugely performant (see some notes about [[performance issues]] gathered over time with WhatDoTheyKnow). The site will run on a server with 512MB RAM but at least 2GB is recommended.  Deployment behind Varnish is also fairly essential.
+* We use gettext for i18n.  See [[I18n guide]] for notes about its use in the software.
+* There's a number of [[proposals for enhancements]], such as upgrading to Rails 3, and more user-focused features
+* [[Production Server Best Practices]]
+

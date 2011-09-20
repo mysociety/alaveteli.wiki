@@ -1,5 +1,4 @@
 * [[Rules engine for statuses]]
-* [[i18n approach]]
 * [[upgrade rails and ruby]]
 * [[automate metadata with OpenCalais]]
 * [[factor out email-in-public parts]]
@@ -15,3 +14,7 @@ MuckRock.com is an FOI website in the US, based on Django and DocumentCloud.  So
 * [[improved document conversion]] (including annotations)
 * [[request templates]]
 * Implement [[comments as trackbacks|http://www.muckrock.com/blog/the-link-economy-why-weve-replaced-comments-with-trackbacks/]]
+
+# Obsolete or implemented proposals
+
+* [[i18n approach]]
