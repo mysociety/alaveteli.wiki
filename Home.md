@@ -6,7 +6,7 @@ platform for making Freedom of Information (FOI) requests in different
 countries and languages.
 
 The software is still quite young, but is already running
-in five languages and three jurisdictions around the world.
+in five languages and three jurisdictions.
 
 Alaveteli is usually installed and run by groups who campaign on
 Freedom of Information. Our goal is to support groups to get an
