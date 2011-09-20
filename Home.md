@@ -1,5 +1,5 @@
 Our goal is to increase transparency in official information channels
-areound the world.  
+around the world.  
 
 This is an open source project to create a standard, internationalised
 platform for making Freedom of Information (FOI) requests in different
