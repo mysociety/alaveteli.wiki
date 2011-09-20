@@ -14,7 +14,7 @@ low-volume sites for two or three partners.  However, you will have no
 service level agreement, no warranties, and no guarantee on our time:
 if the website goes down when we're on holiday, you'll have to wait
 until we're back!  If you want to try this route, please
-[[get in touch|mailto:seb.bacon@gmail.com]] to find out if we have
+[[get in touch|http://alaveteli.org/contact-us]] to find out if we have
 capacity.
 
 ## Install your own copy
@@ -130,6 +130,7 @@ The default help pages in Alaveteli are taken from WhatDoTheyKnow, and
 are therefore relevant only to the UK.  You should take these pages as
 inspiration, but review their content with a view to your
 jurisdiction.  The important pages to translate are:
+
 * [[About|https://github.com/sebbacon/alaveteli/blob/develop/app/views/help/about.rhtml]]: why the website exists, why it works, etc
 * [[contact|https://github.com/sebbacon/alaveteli/blob/develop/app/views/help/contact.rhtml]]: how to get in touch
 * [[credits|https://github.com/sebbacon/alaveteli/blob/develop/app/views/help/credits.rhtml]]: who is involved in the site.  Importantly, includes a section on how users can help the project.
@@ -224,7 +225,7 @@ who will manage the website.  All site user queries will go here, as
 will automatic notifications from Alaveteli.  A group address is
 really useful for helping coordinate responses, discuss policy, etc.
 
-There's the beginnings of an [[administrator's manual]], describing
+There's the beginnings of an [[adminstrator's manual]], describing
 typical tasks.
 
 ## What else?
