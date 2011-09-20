@@ -18,7 +18,7 @@ preferably on the project mailing list, but you can also contact the
 project lead directly if you're shy!
 
 * [[Features]]
-* [[Getting started guide]]
+* [[Getting started]] guide
 * [[Developers guide]]
 * [[Current project status]]
 
