@@ -1,3 +1,11 @@
+This guide is aimed at people who are thinking about setting up their own Alaveteli website in a new jurisdiction.
+
+For inspiration, take a look at some of the existing Alaveteli websites, like [Informata Zyrtare](http://informatazyrtare.org) (Kosovo), [AskTheEU](http://asktheeu.org) (EU), or [WhatDoTheyKnow](http://www.whatdotheyknow.com) (UK).  These sites all use the Alaveteli software, plus their own custom themes installed on top to make them look different.
+
+You don't even need to make a custom theme to get started.  You can have a website that looks like [the test website](http://test.alaveteli.org) and simply drop in your own logo.
+
+The process of getting your own Alaveteli website up and running could take anywhere from 1 day to 2 months, depending on the scale of your ambition for customising the software, your access to technical skills, and your available time.  Here's how we suggest going about it:
+
 # Step one: get a working, uncustomised version running
 
 You have two options here: install your own copy, or ask the Alaveteli
