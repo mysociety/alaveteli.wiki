@@ -6,6 +6,7 @@ The id of the most recent AMI is `ami-212ee848`.  To get started with EC2, follo
 
 Once you have set up and started an instance, you can log in as user `ubuntu`.  The software is owned by a user `alaveteli` and lives in `/home/alaveteli/alaveteli/`.  If you want to upgrade to the latest version of Alaveteli, you should:
 
+    $ sudo su - alaveteli
     $ cd ~/alaveteli
     $ git pull
     $ ./script/rails-post-deploy
@@ -18,7 +19,7 @@ Once the instance is booted, you should be able to access it at its Amazon host 
 
 It is set up using Varnish listening on port 80 on the external interface (see `/etc/varnish/default.vcl`, forwarding to Apache + Passenger listening on port 80 on localhost (see `/etc/apache2/sites-enabled/alaveteli`), memcached, and exim for local delivery.
 
-When testing, you should probably check your spam folder if you're expecting to receive emails (see below for notes about SPF and deliverability).
+When testing, you should probably check your spam folder if you're expecting to receive emails (and see below for notes about SPF and deliverability -- some domain reject all email originating from Amazon Web Services).
 
 If you were to use it as the basis for a live host, you would want to:
 
@@ -26,4 +27,4 @@ If you were to use it as the basis for a live host, you would want to:
 * Create DNS records pointing to that IP
 * Disable the `ec2-update-domain.sh` script and set up your new domain name in the places that script goes
 * Set up SPF records for the domain
-* Consider using an external SMTP server, rather than the local one, as anecdotally email from within the AWS infrastructure has low deliverability rates
+* Use an external SMTP server, rather than the local one, because email from within the AWS infrastructure has low deliverability rates.  For example, trying to send to Gmail from AWS will result in your mail being rejected.  One reasonable way of dealing with this is to set up your local MTA to use Amazon's SES (Simple Email Service); there's no official documentation for Exim, but [someone has written a guide here](http://www.debian-administration.org/users/lee/weblog/42).
