@@ -8,6 +8,7 @@ What might the system look like?  As a starting point for discussion (points sys
 
 Earn points:
 
+* fill in your profile (+1)
 * make requests (+1 each for first 5)
 * have a request enter a "finished" state (e.g. request successful, unsuccessful) (+3 each)
 * have requests voted up (+5 each)
