@@ -89,7 +89,7 @@ kind of spreadsheet) to create or edit authorities.
 # Step three: customise the site
 
 ## Name and social media
-Obviously, you'll want to put your own stamp on the site, visually.
+Obviously, you'll want to put your own visual stamp on the site.
 Once you have a name for your project (e.g. WhatDoTheyKnow in the UK,
 AskTheEU in the EU, InformateZyrtare in Kosovo), register a twitter
 username, and a domain name.  Alaveteli relies on you keeping a blog
