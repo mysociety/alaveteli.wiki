@@ -4,7 +4,7 @@ For inspiration, take a look at some of the existing Alaveteli websites, like [I
 
 You don't even need to make a custom theme to get started.  You can have a website that looks like [the test website](http://test.alaveteli.org) and simply drop in your own logo.
 
-The process of getting your own Alaveteli website up and running could take anywhere from 1 day to 2 months, depending on the scale of your ambition for customising the software, your access to technical skills, and your available time.  Here's how we suggest going about it:
+The process of getting your own Alaveteli website up and running could take anywhere from 1 day to 3 months, depending on the scale of your ambition for customising the software, your access to technical skills, and your available time.  Here's how we suggest going about it:
 
 # Step one: get a working, uncustomised version running
 
@@ -151,6 +151,16 @@ jurisdiction.  The important pages to translate are:
 The help pages contain some HTML.  Your tech person should be able to advise on this.
 
 Once the pages are written, ask your tech person to add them to your theme.
+
+## Other software customisations
+
+Perhaps you would like a new usability-related feature not in Alaveteli already, like the automated language detection for multi-language websites; or Facebook integration; or an iPhone app.
+
+Perhaps you've found an area relating to translations that Alaveteli doesn't yet support fully (for example, we've not yet needed to implement a site with a language written right-to-left).  
+
+Perhaps your jurisdiction *requires* a new feature not in Alaveteli -- for example, it may need a user to pay a fee to make requests.
+
+In these cases, you will need to get your tech person (or some other software developer) to make these changes for you.  This can be time consuming; new software development, testing, and deployment is often complex.  You should get expert advice on the amount of extra time this will require.  Typically, changes like these could add between one and three months onto the project schedule.
 
 # Step four: translate everything
 
