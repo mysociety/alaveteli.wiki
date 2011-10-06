@@ -109,7 +109,7 @@ you customise the site, the harder it is to upgrade in the future; and
 you'll need a developer and/or designer to help do these
 customisations.  We call the custom set of colours, fonts, logos etc a
 "theme"; there are some notes for developers about
-[[writing a theme]].
+[[writing a theme]].  You might spend anywhere between 1 and 15 days on this.
 
 ## Legislative differences
 
@@ -130,7 +130,7 @@ request can go through, it is possible to do this to some degree
 within your theme.  Have a think about what is required, and then send
 a message to the Alaveteli mailing list for feedback and discussion.
 Then you'll need to ask your developer to implement the new states.
-It's usually no more than a couple of days' work, often less.
+It's usually no more than a couple of days' work, often less.  But complicated workflows might take a bit longer.
 
 ## Write the help pages
 
