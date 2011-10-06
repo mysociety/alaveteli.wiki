@@ -243,7 +243,18 @@ who will manage the website.  All site user queries will go here, as
 will automatic notifications from Alaveteli.  A group address is
 really useful for helping coordinate responses, discuss policy, etc.
 
-There's the beginnings of an [[adminstrator's manual]], describing
+You could get by with just 1 or 2 hours per week.  This means keeping an eye on the "holding pen" of the website, where incoming messages that the site doesn't know how to handle are stored (things like spam, misaddressed messages, etc).  However, the more effort you put into this, the more successful your website is.  To ensure its success, you should be doing things like:
+
+* Responding to user help enquiries by email
+* Monitoring new requests, looking for people who might need help, posting encouraging comments on their requests
+* Monitoring responses from authorities, looking for ones who are trying to refuse to answer, offering advice to the person who made the request, possibly coming up with publicity to "shame" the authority into answering
+* Tweeting about interesting requests and responses
+* Writing blog posts about the progress of the project
+* Communicating with journalists about potentially interesting stories
+* Recruiting volunteers to help with the site
+* Categorising uncategorised requests
+
+There's the beginnings of an [[adminstrator's manual]], describing some of the 
 typical tasks.
 
 ## What else?
