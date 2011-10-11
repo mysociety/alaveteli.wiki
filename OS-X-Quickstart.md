@@ -5,14 +5,14 @@ Follow these instructions to get Alaveteli running locally on an OS X machine.
     /usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"
     brew install catdoc elinks imagemagick libmagic libyaml poppler wkhtmltopdf wv xapian
 
-## Install memcached
+## Install `memcached`
 
     brew install memcached
     mkdir -p ~/Library/LaunchAgents
     cp /usr/local/Cellar/memcached/1.4.6/com.danga.memcached.plist ~/Library/LaunchAgents/
     launchctl load -w ~/Library/LaunchAgents/com.danga.memcached.plist
 
-## Install postgresql
+## Install `postgresql`
 
     brew install postgresql
     initdb /usr/local/var/postgres
@@ -22,7 +22,7 @@ Follow these instructions to get Alaveteli running locally on an OS X machine.
 
 # Ruby
 
-## Install rvm
+## Install `rvm`
 
 The following assumes you are using the Bash shell.
 
@@ -35,7 +35,7 @@ The following assumes you are using the Bash shell.
     rvm install 1.9.2
     rvm use 1.9.2 --default
 
-## Install mahoro and pg with flags
+## Install `mahoro` and `pg` with flags
 
 Rubygems must be downgraded to 1.6.2 to avoid deprecation warnings.
 
