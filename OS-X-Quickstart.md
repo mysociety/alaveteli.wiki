@@ -1,9 +1,18 @@
 Follow these instructions to get Alaveteli running locally on an OS X machine.
 
+**Note:** This guide is currently incomplete. Please help by posting issues to the [alaveteli-dev Google group](https://groups.google.com/group/alaveteli-dev) or by submitting pull requests.
+
+# Known issues
+
+## Missing installation instructions
+
+* unrtf
+* wdg-html-validator
+
 # Homebrew
 
     /usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"
-    brew install catdoc elinks imagemagick libmagic libyaml poppler wkhtmltopdf wv xapian
+    brew install catdoc elinks gnuplot gs imagemagick libmagic libyaml links mutt poppler tnef wkhtmltopdf wv xapian
 
 ## Install `memcached`
 
