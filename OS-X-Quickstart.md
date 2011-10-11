@@ -48,9 +48,21 @@ Rubygems must be downgraded to 1.6.2 to avoid deprecation warnings.
 
 The following is mostly from [INSTALL.md](https://github.com/sebbacon/alaveteli/blob/develop/doc/INSTALL.md).
 
+## Configure database
+
+    echo "CREATE DATABASE foi_development encoding = 'UTF8';
+    CREATE DATABASE foi_test encoding = 'UTF8';
+    CREATE USER foi WITH CREATEUSER;
+    ALTER USER foi WITH PASSWORD 'foi';
+    ALTER USER foi WITH CREATEDB;
+    GRANT ALL PRIVILEGES ON DATABASE foi_development TO foi;
+    GRANT ALL PRIVILEGES ON DATABASE foi_test TO foi;       
+    ALTER DATABASE foi_development OWNER TO foi;
+    ALTER DATABASE foi_test OWNER TO foi;" | psql -h localhost template1
+
 ## Clone Alaveteli
 
-We don't want to vendor Rails, as it causes problems locally.
+We don't want to vendor Rails, as it causes problems locally. (Note that due to Markdown bugs, the first `sed` command does not display properly. It should read <tt>sed -i~ 's/\\&#91;submodule "vendor\/rails"\\&#93;//' .git/config</tt>) `&#93;`
 
     git clone https://github.com/sebbacon/alaveteli.git
     git submodule init
@@ -67,18 +79,6 @@ We don't want to vendor Rails, as it causes problems locally.
     sed -i~ 's/<password>/foi/' config/database.yml
     sed -i~ 's/  port: 5432//' config/database.yml
     sed -i~ 's/ # PostgreSQL 8.1 pretty please//' config/database.yml
-
-## Configure database
-
-    echo "CREATE DATABASE foi_development encoding = 'UTF8';
-    CREATE DATABASE foi_test encoding = 'UTF8';
-    CREATE USER foi WITH CREATEUSER;
-    ALTER USER foi WITH PASSWORD 'foi';
-    ALTER USER foi WITH CREATEDB;
-    GRANT ALL PRIVILEGES ON DATABASE foi_development TO foi;
-    GRANT ALL PRIVILEGES ON DATABASE foi_test TO foi;       
-    ALTER DATABASE foi_development OWNER TO foi;
-    ALTER DATABASE foi_test OWNER TO foi;" | psql -h localhost template1
 
 ## Bundler
 
