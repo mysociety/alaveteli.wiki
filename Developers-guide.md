@@ -8,3 +8,6 @@
 * There's a number of [[proposals for enhancements]], such as upgrading to Rails 3, and more user-focused features
 * [[Production Server Best Practices]]
 
+# OS X
+
+If you are developing on OS X, please see the [[OS X Quickstart]] guide.
