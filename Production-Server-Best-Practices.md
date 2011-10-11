@@ -2,12 +2,26 @@
 * Cloud Server
 * Virtual Private Server
 
-## General Server configuration
-### Cron job
+## Cron jobs
+
+Don't forget to set up the cron jobs as outlined in `INSTALL.md`.  As of October 2011, they rely on a small program created by mySociety called `run-with-lockfile`.  A discussion of where the source for this can be found, and possible alternatives, lives in the issue tracker: https://github.com/sebbacon/alaveteli/issues/112
 
 ## Web server configuration
 
+We recommend running your site behind Apache + Passenger.  Refer to the section in `INSTALL.md` for notes about `PassengerMaxPoolSize`, which you should experiment with to match your available RAM.  It is very unlikely that you'll ever need a pool larger than 6.
+
 ## Security
+
+Ensure you've changed key-related settings in `general.yml` from their default values.  This includes (but may not be limited to!):
+
+* `INCOMING_EMAIL_SECRET`
+* `ADMIN_USERNAME`
+* `ADMIN_PASSWORD`
+* `COOKIE_STORE_SESSION_SECRET`
+* `RECAPTCHA_PUBLIC_KEY`
+* `RECAPTCHA_PRIVATE_KEY`
+
+You should consider running the admin part of the site over HTTPS.  This can be achieved with rewrite rules that redirect URLs beginning with `/admin`.
 
 ## Email configuration
 
