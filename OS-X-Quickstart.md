@@ -46,7 +46,7 @@ Rubygems must be downgraded to 1.6.2 to avoid deprecation warnings.
 
 # Alaveteli
 
-Mostly from INSTALL.md.
+The following is mostly from [INSTALL.md](https://github.com/sebbacon/alaveteli/blob/develop/doc/INSTALL.md).
 
 ## Clone Alaveteli
 
