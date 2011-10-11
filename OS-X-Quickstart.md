@@ -62,7 +62,11 @@ The following is mostly from [INSTALL.md](https://github.com/sebbacon/alaveteli/
 
 ## Clone Alaveteli
 
-We don't want to vendor Rails, as it causes problems locally. (Note that due to Markdown bugs, the first `sed` command does not display properly. It should read <tt>sed -i~ 's/\\&#91;submodule "vendor\/rails"\\&#93;//' .git/config</tt>) `&#93;`
+We don't want to vendor Rails, as it causes problems locally.
+
+**Note:** Due to Markdown bugs, the first `sed` command does not display properly. It should read:
+
+<tt>sed -i~ 's/\\&#91;submodule "vendor\/rails"\\&#93;//' .git/config</tt>
 
     git clone https://github.com/sebbacon/alaveteli.git
     git submodule init
