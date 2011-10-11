@@ -4,10 +4,14 @@ Follow these instructions to get Alaveteli running locally on an OS X machine.
 
 # Known issues
 
+The following issues are non-fatal, causing a warning at worst.
+
 ## Missing installation instructions
 
 * unrtf
 * wdg-html-validator
+
+        WARNING: HTML validation script /usr/bin/validate not found
 
 # Homebrew
 
