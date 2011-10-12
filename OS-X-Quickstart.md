@@ -96,9 +96,9 @@ We don't want to vendor Rails, as it causes problems locally.
 
 ## Configure Alaveteli
 
-    cp config/general.yml-example config/general.yml
-    cp config/memcached.yml-example config/memcached.yml
-    cp config/database.yml-example config/database.yml
+    cp -f config/general.yml-example config/general.yml
+    cp -f config/memcached.yml-example config/memcached.yml
+    cp -f config/database.yml-example config/database.yml
     sed -i~ 's/<username>/foi/' config/database.yml
     sed -i~ 's/<password>/foi/' config/database.yml
     sed -i~ 's/  port: 5432//' config/database.yml
