@@ -6,7 +6,7 @@ Follow these instructions to get Alaveteli running locally on an OS X machine.
 
 ## Missing packages
 
-We currently lack OS X installation instructions for the following packages. This may cause warnings and test failures. Example warnings are given.
+We currently lack installation instructions for the following packages. This may cause warnings or test failures. Example warnings are given.
 
 * unrtf
 * wdg-html-validator
@@ -15,17 +15,26 @@ We currently lack OS X installation instructions for the following packages. Thi
 
 # Homebrew
 
+Homebrew is a package manager for OS X. It is preferred over alternatives such as MacPorts and Fink. If you haven't already installed Homebrew, run the command:
+
     /usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"
+
+Next, install packages required by Alaveteli:
+
     brew install catdoc elinks gnuplot gs imagemagick libmagic libyaml links mutt poppler tnef wkhtmltopdf wv xapian
 
-## Install `memcached`
+## Install memcached
+
+Alaveteli uses `memcached`.
 
     brew install memcached
     mkdir -p ~/Library/LaunchAgents
     cp /usr/local/Cellar/memcached/1.4.6/com.danga.memcached.plist ~/Library/LaunchAgents/
     launchctl load -w ~/Library/LaunchAgents/com.danga.memcached.plist
 
-## Install `postgresql`
+## Install postgresql
+
+Alaveteli uses PostgreSQL by default. If you've tested Alaveteli with MySQL or SQLite, let us know in the [alaveteli-dev Google group](https://groups.google.com/group/alaveteli-dev).
 
     brew install postgresql
     initdb /usr/local/var/postgres
@@ -37,7 +46,7 @@ We currently lack OS X installation instructions for the following packages. Thi
 
 ## Install `rvm`
 
-The following assumes you are using the Bash shell.
+RVM is the preferred way to install multiple Ruby versions on OS X. Alaveteli uses Ruby 1.8.7. The following commands assume you are using the Bash shell.
 
     bash < <(curl -s https://rvm.beginrescueend.com/install/rvm)
     echo 'export CC=gcc-4.2' >> .bash_profile
@@ -48,9 +57,9 @@ The following assumes you are using the Bash shell.
     rvm install 1.9.2
     rvm use 1.9.2 --default
 
-## Install `mahoro` and `pg` with flags
+## Install mahoro and pg with flags
 
-Rubygems must be downgraded to 1.6.2 to avoid deprecation warnings.
+The `mahoro` and `pg` gems require special installation commands. Rubygems must be downgraded to 1.6.2 to avoid deprecation warnings when running tests.
 
     rvm 1.8.7
     gem update --system 1.6.2
@@ -62,6 +71,8 @@ Rubygems must be downgraded to 1.6.2 to avoid deprecation warnings.
 The following is mostly from [INSTALL.md](https://github.com/sebbacon/alaveteli/blob/develop/doc/INSTALL.md).
 
 ## Configure database
+
+Creates Alaveteli databases and an `foi` user with password `foi`.
 
     echo "CREATE DATABASE foi_development encoding = 'UTF8';
     CREATE DATABASE foi_test encoding = 'UTF8';
@@ -77,7 +88,7 @@ The following is mostly from [INSTALL.md](https://github.com/sebbacon/alaveteli/
 
 We don't want to vendor Rails, as it causes problems locally.
 
-**Note:** Due to Markdown bugs, the first `sed` command does not display properly. It should read:
+**Note:** Due to Markdown bugs, the first `sed` command below does not display properly. It should read:
 
 <tt>sed -i~ 's/\\&#91;submodule "vendor\/rails"\\&#93;//' .git/config</tt>
 
@@ -88,6 +99,8 @@ We don't want to vendor Rails, as it causes problems locally.
     git submodule update
 
 ## Configure Alaveteli
+
+Copy the example configuration files and configure `database.yml`.
 
     cp -f config/general.yml-example config/general.yml
     cp -f config/memcached.yml-example config/memcached.yml
@@ -134,7 +147,7 @@ Alaveteli doesn't currently use Bundler. However, you may use the following `Gem
 
 Then, follow the [instructions](http://gembundler.com/rails23.html) to use Bundler with Rails 2.3.
 
-Installing `xapian-full` may take several minutes.
+Finally, install the gems and finish setting up Alaveteli. Note that installing the `xapian-full` gem may take several minutes.
 
     rvm 1.8.7
     gem install bundler
