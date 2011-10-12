@@ -208,6 +208,8 @@ are added to the file.  Therefore, you need to keep an eye on
 
 # Step five: Test drive the site
 
+For launch, the tech person should review the [[Production Server Best Practices]].
+
 A low-key launch, where you tell just a few trusted people about the
 site, is a very good idea.  You can then track how things work, and
 gauge the responses of authorities.  Responses are likely to vary
