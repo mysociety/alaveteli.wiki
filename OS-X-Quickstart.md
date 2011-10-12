@@ -99,7 +99,7 @@ We don't want to vendor Rails, as it causes problems locally.
 
 ## Bundler
 
-Alaveteli doesn't currently use `bundler`. However, you may use the following `Gemfile` to install the gems.
+Alaveteli doesn't currently use Bundler. However, you may use the following `Gemfile` to install the gems.
 
     source :rubygems
     gem 'rails', '2.3.14'
@@ -131,6 +131,8 @@ Alaveteli doesn't currently use `bundler`. However, you may use the following `G
     gem 'xapian-full'
     gem 'xml-simple'
     gem 'zip'
+
+Then, follow the [instructions](http://gembundler.com/rails23.html) to use Bundler with Rails 2.3.
 
 Installing `xapian-full` may take several minutes.
 
