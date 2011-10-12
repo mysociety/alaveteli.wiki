@@ -4,9 +4,16 @@ Follow these instructions to get Alaveteli running locally on an OS X machine.
 
 # Known issues
 
-The following issues are non-fatal, causing a warning at worst.
+## Fatal errors
 
-## Missing installation instructions
+when running `elinks` command:
+
+    Error from  -eval 'set document.codepage.assume = "utf-8"' -dump-charset utf-8 -force-html -dump /path/to/tempfile:
+commonlib/rblib/external_command.rb:107:in `exec': Bad file descriptor -  (Errno::EBADF)
+
+## Warnings
+
+### Missing installation instructions
 
 * unrtf
 * wdg-html-validator
