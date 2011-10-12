@@ -6,7 +6,9 @@ Follow these instructions to get Alaveteli running locally on an OS X machine.
 
 ## Warnings
 
-### Missing installation instructions
+The following issues may cause warnings and test failures. Example warnings are given below.
+
+### Missing packages
 
 * unrtf
 * wdg-html-validator
