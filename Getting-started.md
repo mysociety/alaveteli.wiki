@@ -6,6 +6,10 @@ You don't even need to make a custom theme to get started.  You can have a websi
 
 The process of getting your own Alaveteli website up and running could take anywhere from 1 day to 3 months, depending on the scale of your ambition for customising the software, your access to technical skills, and your available time.  Here's how we suggest going about it:
 
+
+# Step zero: assemble your initial team
+You're unlikely to be able to get much done on your own.  You will need translators, people to hunt down email addresses of authorities, possibly a designer, and preferably a technical expert to help with customisations.  Read through this guide first, and think about the skills you will need to successfully launch and maintain the website.  It took about [ten people working for three days](http://groups.google.com/group/alaveteli-dev/msg/1bd4afd3091f8b4f) to launch [Queremos Saber](http://queremossaber.org.br/), a Brazilian version of Alaveteli.  [AskTheEU](http://asktheeu.org), a much more complete and polished version with a custom theme and several other customisations, took a team of 2 or 3 people about 3 months (part time) to complete.
+
 # Step one: get a working, uncustomised version running
 
 You have two options here: install your own copy, or ask the Alaveteli
