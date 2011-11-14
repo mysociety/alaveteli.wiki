@@ -238,7 +238,7 @@ a charity if only to take advantage of this programme.
 
 Running a successful Alaveteli website requires some regular, ongoing
 input.  This will be easier to do with a small team of people sharing
-jobs.
+jobs.  Hopefully you have been lucky enough to get funding to pay people to do these tasks.  However, you are also likely to have to rely on volunteers.  We've written [a blog post about the importance of volunteers](http://www.alaveteli.org/2011/07/you-need-volunteers-to-make-your-website-work/), which you should read.
 
 You'll need to set up a group email address for all the people
 who will manage the website.  All site user queries will go here, as
