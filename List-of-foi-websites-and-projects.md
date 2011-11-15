@@ -27,4 +27,5 @@
 * USA
 * Canada
 * Spain
+* Hungary
 
