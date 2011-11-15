@@ -10,7 +10,7 @@
 
 ## Request-and-answer websites not using Alaveteli
 
-[Frag den Staat](https://fragdenstaat.de/) in Germany. 2011.
+* [Frag den Staat](https://fragdenstaat.de/) in Germany. Launched 2011 by [Open Knowledge Foundation Deutschland](http://okfn.de/).  Uses [custom Django software](https://github.com/stefanw/froide).
 [Acceso Inteligente](https://www.accesointeligente.org/AccesoInteligente/) in Chile. 2011
 [Muckrock](http://www.muckrock.com/) in US. 2010.
 
