@@ -10,16 +10,15 @@
 
 ## Request-and-answer websites not using Alaveteli
 
-* [Frag den Staat](https://fragdenstaat.de/) in Germany. Launched 2011 by [Open Knowledge Foundation Deutschland](http://okfn.de/).  Uses [custom Django software](https://github.com/stefanw/froide).
-[Acceso Inteligente](https://www.accesointeligente.org/AccesoInteligente/) in Chile. 2011
-[Muckrock](http://www.muckrock.com/) in US. 2010.
-
-[InfoMex](https://www.infomex.org.mx/gobiernofederal/home.action) is an official government site in Mexico for Federal and state-level requests. 2008. (Older version 2003).
-[Portal de Transparencia IAIP](http://www.iaip.gob.hn/index.php?option=com_wrapper&view=wrapper&Itemid=297) is the official website of the Honduras information commission.
+* [Frag den Staat](https://fragdenstaat.de/) in Germany. Launched 2011 by [Open Knowledge Foundation Deutschland](http://okfn.de/).  Uses [custom open source Django software](https://github.com/stefanw/froide).
+* [Acceso Inteligente](https://www.accesointeligente.org/AccesoInteligente/) in Chile. Launched 2011 by [Fundación Ciudadano Inteligente](http://www.ciudadanointeligente.cl/).  Uses [custom open source Java software](https://github.com/ciudadanointeligente/accesointeligente)
+* [Muckrock](http://www.muckrock.com/) in US. Launched 2010, and aimed at journalists.
+* [InfoMex](https://www.infomex.org.mx/gobiernofederal/home.action) is an official government site in Mexico for Federal and state-level requests. Launched in 2008. (Older version 2003).
+* [Portal de Transparencia IAIP](http://www.iaip.gob.hn/index.php?option=com_wrapper&view=wrapper&Itemid=297) is the official website of the Honduras information commission.
 
 ## Other FOI-related tools
-[FOI letter generator](http://www.rcfp.org/foialetter/index.php) is a wizard / tool for helping compose FOI letters, launched 1996.
-[Spinfo](http://www.spinfo.org.mk/index.php?option=com_wrapper&view=wrapper&Itemid=572&lang=en) in Macedonia - not similar to Alaveteli, it's a wizard. 2011.
+[FOI letter generator](http://www.rcfp.org/foialetter/index.php) in the US. A wizard / tool for helping compose FOI letters, launched 1996.
+[Spinfo](http://www.spinfo.org.mk/index.php?option=com_wrapper&view=wrapper&Itemid=572&lang=en) in Macedonia, launched 2011. Another wizard / tool to help compose letters.
 
 # Alaveteli-based under development or consideration
 
