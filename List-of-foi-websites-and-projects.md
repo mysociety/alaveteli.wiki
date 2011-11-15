@@ -1,14 +1,31 @@
-# Alaveteli-based
+# Live websites
+
+## Alaveteli-based
 
 * [WhatDoTheyKnow?](http://whatdotheyknow.com): United Kingdom.  Launched in 2008 by [mySociety](http://mysociety.org).  Origin of the Alaveteli software.
 * [AskTheEu](http://asktheeu.org): European Union.  Launched 2011 by [Access Info Europe](http://accessinfo.org).
 * [InformataZyrtare](http://informatazyrtare.org): Kosovo.  Launched 2011 by [FLOSS Kosovo] (http://www.flossk.org/).
 * [Queremos Saber](http://queremossaber.org.br): Brazil.  Launched 2011 by [Open Knowledge Foundation Brazil](http://wiki.okfn.org/Chapter/Brazil/queremossaber)
-* [FYI](http://fyi.org.nz/) in New Zealand.
-# Other
+* [FYI](http://fyi.org.nz/) in New Zealand. 2010.
 
-[Frag den Staat](https://fragdenstaat.de/) in Germany.
-[Acceso Inteligente](https://www.accesointeligente.org/AccesoInteligente/) in Chile
-[Muckrock](http://www.muckrock.com/) in US
+## Request-and-answer websites not using Alaveteli
 
+[Frag den Staat](https://fragdenstaat.de/) in Germany. 2011.
+[Acceso Inteligente](https://www.accesointeligente.org/AccesoInteligente/) in Chile. 2011
+[Muckrock](http://www.muckrock.com/) in US. 2010.
+
+[InfoMex](https://www.infomex.org.mx/gobiernofederal/home.action) is an official government site in Mexico for Federal and state-level requests. 2008. (Older version 2003).
+[Portal de Transparencia IAIP](http://www.iaip.gob.hn/index.php?option=com_wrapper&view=wrapper&Itemid=297) is the official website of the Honduras information commission.
+
+## Other FOI-related tools
+[FOI letter generator](http://www.rcfp.org/foialetter/index.php) is a wizard / tool for helping compose FOI letters, launched 1996.
+[Spinfo](http://www.spinfo.org.mk/index.php?option=com_wrapper&view=wrapper&Itemid=572&lang=en) in Macedonia - not similar to Alaveteli, it's a wizard. 2011.
+
+# Alaveteli-based under development or consideration
+
+* Czech Republic
+* Bosnia
+* USA
+* Canada
+* Spain
 
