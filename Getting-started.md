@@ -8,7 +8,15 @@ The process of getting your own Alaveteli website up and running could take anyw
 
 
 # Step zero: assemble your initial team
-You're unlikely to be able to get much done on your own.  You will need translators, people to hunt down email addresses of authorities, possibly a designer, and preferably a technical expert to help with customisations.  Read through this guide first, and think about the skills you will need to successfully launch and maintain the website.  It took about [ten people working for three days](http://groups.google.com/group/alaveteli-dev/msg/1bd4afd3091f8b4f) to launch [Queremos Saber](http://queremossaber.org.br/), a Brazilian version of Alaveteli.  [AskTheEU](http://asktheeu.org), a much more complete and polished version with a custom theme and several other customisations, took a team of 2 or 3 people about 3 months (part time) to complete.
+You're unlikely to be able to get much done on your own.  You will need translators, people to hunt down email addresses of authorities, possibly a designer, and preferably a technical expert to help with customisations.  Read through this guide first, and think about the skills you will need to successfully launch and maintain the website.  
+
+It took about [ten people (including translators) working for three days](http://groups.google.com/group/alaveteli-dev/msg/1bd4afd3091f8b4f) to launch [Queremos Saber](http://queremossaber.org.br/), a Brazilian version of Alaveteli.  
+
+> It was really cool setting the site up. And even with some minor difficulties (most related to the fact that we had no one really experienced with both Ruby on Rails and Postfix) it was pretty quick and in less than a week we had a fully featured website!
+
+ -- _Pedro Markun, Queremos Saber_
+
+[AskTheEU](http://asktheeu.org), a much more complete and polished version with a custom theme and several other customisations, took a team of 2 or 3 people about 3 months (part time) to complete.
 
 # Step one: get a working, uncustomised version running
 
