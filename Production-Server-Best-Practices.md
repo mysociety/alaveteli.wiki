@@ -56,7 +56,7 @@ And then create a filter file at `ALAVETELI_HOME/config/exim.filter`, with somet
     unseen deliver "backup@mybackupdomain.org"
     endif 
 
-    if $sender_address: contains "test.alaveteli.org"
+    if $sender_address: contains "mydomain.org"
     then
     unseen deliver "backup@mybackupdomain.org"
     endif
