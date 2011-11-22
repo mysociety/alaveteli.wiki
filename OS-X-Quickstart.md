@@ -42,6 +42,10 @@ Alaveteli uses PostgreSQL by default. If you've tested Alaveteli with MySQL or S
     cp /usr/local/Cellar/postgresql/9.0.4/org.postgresql.postgres.plist ~/Library/LaunchAgents/
     launchctl load -w ~/Library/LaunchAgents/org.postgresql.postgres.plist
 
+# PDF Toolkit
+  You need install pdf toolkit, can download the dmg file
+  http://www.pdflabs.com/docs/install-pdftk/
+
 # Ruby
 
 ## Install `rvm`
