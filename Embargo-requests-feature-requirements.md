@@ -1,3 +1,5 @@
+[mailing list thread on this subject](https://groups.google.com/group/alaveteli-dev/browse_thread/thread/e745e27bd6367dcc)
+
 The following is a starting point for requirements for an embargo feature enhancement for Alaveteli.  This would allow requests to be kept hidden for a certain period until the information has been received and the requester no longer requires exclusivity over the request.  Usually required by journalists, and others such as campaign groups or MP’s researchers who mostly don’t use WhatDoTheyKnow because they want to be able to preserve their scoops. This means we don’t get as many FOI requests and responses in the site as we could otherwise have.
 
 Please update this page with any further suggested features!
