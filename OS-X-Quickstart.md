@@ -21,7 +21,7 @@ Homebrew is a package manager for OS X. It is preferred over alternatives such a
 
 Next, install packages required by Alaveteli:
 
-    brew install catdoc elinks gnuplot gs imagemagick libmagic libyaml links mutt poppler tnef wkhtmltopdf wv xapian
+    brew install catdoc elinks gnuplot gs imagemagick libmagic libyaml links mutt poppler tnef wkhtmltopdf wv xapian unrtf
 
 ## Install memcached
 
