@@ -47,6 +47,19 @@ There follows a breakdown of the most common kinds of user
 interaction.  It's intended for use as a guide to the kind of policies
 and training that a support team might need to develop.
 
+## Dealing with email that's not getting through to the authority
+
+Emails may not get through to the authority in the first place for a few reasons:
+
+* The recipient's domain has marked the email as spam and not sent it on
+* It's gone into the recipient's spam folder due to their own mail client setup
+* The recipient has a mail filter configured in their client that otherwise skips their inbox
+
+The first reason is the most common.  The solution is to send a standard email to the recipient's IT
+department to whitelist email from your service (and of course send a message to the original recipient about this).  The Alaveteli admin interface also has an option to "resend" any particular message.
+
+An Alaveteli administrator will typically only become aware of this when a request has become very overdue without any correspondence at all from the authority.  Sometimes the authority's mail server will bounce the email, in which case it appears in the administrative interface as "needs admin attention".
+
 ## Requests to take down information
 ### Legal action
 
