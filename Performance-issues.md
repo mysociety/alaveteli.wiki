@@ -35,7 +35,7 @@ This shows slowness:
     IncomingMessage.remove_quoted_sections(text, "")
 
 wvWare sometimes loops: https://github.com/sebbacon/alaveteli/issues/299
-pdftk sometimes loops: XXXX reproducible example needed XXXX
+pdftk sometimes loops: http://www.whatdotheyknow.com/request/87534/response/234022/attach/7/HC15.pdf
 
 This is slow:
 http://www.whatdotheyknow.com/request/renumeration_committee
