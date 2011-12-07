@@ -55,7 +55,7 @@ subject to legal action.  The scenario will vary wildly across
 different legal jurisdictions.  In the UK, this kind of request is
 most likely to be related to defamation.
 
-** Action **
+#### Action 
 
 * Get the notification by email to a central support email address, so there is a written record
 * Act according to standard legal advice (e.g. you may need to temporarily take down requests while you debate it, even if you think they should stay up; or you may be able to redact them temporarily rather than take them down)
@@ -66,12 +66,12 @@ most likely to be related to defamation.
 
 Public authorities who have not quite understood that their responses are public sometimes don't like this, and claim copyright.  Occasionally other copyright assertions are made about content, but this is the most common one.  "Commercially sensitive" data might also be considered private information.
 
-** Action **
+#### Action
 
 * In the case of threatened legal action, see above.
 * Otherwise, in the first instance, treat this as an advocacy case, on the basis that FOI requests can be made repeatedly by anyone, the data should be public anyway, and publishing it should actually save the authority money.
 
-** Example email to authority **
+#### Example email to authority
 
 >> As I'm sure you know, our Freedom of Information law is "applicant blind", so anyone in the world can request the same document and get a copy of it.
 >> To save tax payers' money by preventing duplicate requests, and for good public relations, we'd advise you not to ask us to take down the information or to apply for a license.
@@ -82,7 +82,7 @@ Public authorities who have not quite understood that their responses are public
 
 This includes everything from inadvertently revealed personal data such as personally identifying information about benefits claimants to the name of a user of the site who later develops "Google remorse".  
 
-** Action **
+#### Action
 
 * Assess request, with reference to local Data Protection laws.  Don't automatically presume in favour of taking something down, but weighing the nuisance/harm caused to the individual which would be relieved by taking the material down against the public interest in publishing / continuing to publish the material.  "Sensitive" personal data will typically require a much higher level of public interest.
   * [[WhatDoTheyKnow considers|http://www.whatdotheyknow.com/help/privacy#takedown]] there is a strong public interest in retaining the names of officers or servants of public authorities 
@@ -103,15 +103,15 @@ Emails that arrive at the support team address, but shouldn't have.  Two main ty
 * Users who think the site is a place to contact agencies directly (e.g. people going though immigration and asylum processes who want to contact the UK Borders Agency)
 * Users who email the support email address rather than using the online form; usually because they've replied to a system email rather than followed the link in the message
 
-** Action **
+### Action
 
 Respond to user and point them in the right direction
 
-**Example message:**
+#### Example message:
 
 > I like to know some information about my EEA2 application which i applied on july 2010.i do not get any response yet ...please let me know what i will do.
 
-**Example response: **
+#### Example response:
 
 > You have written to the team responsible for the WhatDoTheyKnow.com website;
 > we only run that website and are not part of the UK
@@ -127,13 +127,13 @@ Respond to user and point them in the right direction
 > local council or the Citizens Advice Bureau if there is an
 > immigration advice centre where you are.
 
-**Example message: **
+#### Example message:
 
 >     is the greenwaste collection paying for its self? .i suspect due to
 >     the low numbers of residents taking up the scheme, what is the true
 >     cost of these collections? is the scheme liable to be scrapped ?
 
-**Example response: **
+#### Example response:
 
 > You've written to the team responsible for the website WhatDoTheyKnow.com and not <authority_name>
 >
@@ -148,13 +148,13 @@ Two common examples are:
 * A user isn't sure where to direct their request
 * Wants to know the best way to ask an authority for all the personal data they hold about themselves
 
-**Example request: **
+#### Example request:
 
 >     I would like to know at this stage under the freedom act can ask
 >     directly to UK embassies or high commission abroad to disclose some
 >     information. or I have to contact FCO through this website. 
 
-**Example response: **
+#### Example response:
 
 > I would suggest making your request to the FCO as they are they body technically subject to the Freedom of Information Act. 
 >
