@@ -7,6 +7,7 @@
 * We use gettext for i18n.  See [[I18n guide]] for notes about its use in the software.
 * There's a number of [[proposals for enhancements]], such as upgrading to Rails 3, and more user-focused features
 * We try to ensure every commit has a corresponding issue in the issue tracker.  This makes changelogs easier as we can gather all the fixes for a particular release against a milestone in the issue tracker, [like this 0.4 release](https://github.com/sebbacon/alaveteli/issues?milestone=7&state=closed).
+* If you're experiencing memory issues, [this blog post about some strategies used in the past](http://www.mysociety.org/2009/09/17/whatdotheyknow-growing-pains-and-ruby-memory-leaks/) might be useful.
 
 # OS X
 
