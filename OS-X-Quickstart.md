@@ -8,7 +8,6 @@ Follow these instructions to get Alaveteli running locally on an OS X machine.
 
 We currently lack installation instructions for the following packages. This may cause warnings or test failures. Example warnings are given.
 
-* unrtf
 * wdg-html-validator
 
         WARNING: HTML validation script /usr/bin/validate not found
