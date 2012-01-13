@@ -28,7 +28,7 @@ Alaveteli uses `memcached`.
 
     brew install memcached
     mkdir -p ~/Library/LaunchAgents
-    cp /usr/local/Cellar/memcached/1.4.6/com.danga.memcached.plist ~/Library/LaunchAgents/
+    cp /usr/local/Cellar/memcached/*/com.danga.memcached.plist ~/Library/LaunchAgents/
     launchctl load -w ~/Library/LaunchAgents/com.danga.memcached.plist
 
 ## Install postgresql
