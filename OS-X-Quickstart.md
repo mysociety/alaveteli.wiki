@@ -66,7 +66,7 @@ The `mahoro` and `pg` gems require special installation commands. Rubygems must 
 
     rvm 1.8.7
     gem update --system 1.6.2
-    gem install mahoro -- --with-ldflags="-L/usr/local/Cellar/libmagic/5.04/lib" --with-cppflags="-I/usr/local/Cellar/libmagic/5.04/include"
+    gem install mahoro -- --with-ldflags="-L/usr/local/Cellar/libmagic/5.09/lib" --with-cppflags="-I/usr/local/Cellar/libmagic/5.09/include"
     env ARCHFLAGS="-arch x86_64" gem install pg
 
 # Alaveteli
