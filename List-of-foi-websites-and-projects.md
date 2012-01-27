@@ -23,10 +23,10 @@
 # Alaveteli-based under development or consideration
 
 * Czech Republic
-* Bosnia
+* Bosnia (http://www.pravodaznam.ba/)
 * USA
 * Canada
-* Spain
-* Hungary
+* Spain (http://tuderechoasaber.es/)
+* Hungary (http://atlatszo.hu)
 * Ukraine
 * Hawai'i
