@@ -25,8 +25,10 @@
 
 * Czech Republic
 * USA
+* Uruguay
 * Canada
 * Spain (http://tuderechoasaber.es/)
 * Hungary (http://atlatszo.hu)
 * Ukraine
 * Hawai'i
+* NATO
