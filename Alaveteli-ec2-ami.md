@@ -4,10 +4,11 @@ This means you can use Amazon's EC2 service to get started very quickly with hos
 
 The id of the most recent AMI is `ami-693ef300` (in the US-East (Virginia) region).  To get started with EC2, follow one of the many online tutorials, such as [this one](http://paulstamatiou.com/how-to-getting-started-with-amazon-ec2).  (Note that you won't necessarily need a static IP address to start with; they cost you (a tiny amount of) money).
 
-Once you have set up and started an instance, you can log in as user `ubuntu`.  The software is owned by a user `alaveteli` and lives in `/home/alaveteli/alaveteli/`.  If you want to upgrade to the latest version of Alaveteli, you should:
+Once you have set up and started an instance, you can log in as user `ubuntu`.  The software is owned by a user `alaveteli` and lives in `/home/alaveteli/alaveteli/`.  It is set up following the "develop" branch, which means it's the latest, bleeding-edge code (and may contain bugs!) If you want to upgrade to the latest stable version of Alaveteli, you should:
 
     $ sudo su - alaveteli
     $ cd ~/alaveteli
+    $ git checkout master
     $ git pull
     $ ./script/rails-post-deploy
 
