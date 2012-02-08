@@ -8,7 +8,7 @@ be submitted there.
 
 To deploy, say, English and Spanish translations at once:
 
- * Ensure their PO files are at ```locale/en/app.po``` and ```locale/es/app.po``` (e.g. by downloading them from Transifex, at least for the time being)
+ * Ensure their PO files are at ```locale/en/app.po``` and ```locale/es/app.po``` (e.g. by downloading them from Transifex)
  * Add ```define('OPTION_AVAILABLE_LOCALES', 'en es')``` to ```general/config```
  
 The ``pot``-file at ``locale/app.pot`` acts as the template for PO
@@ -23,34 +23,10 @@ Historical background for some of the rationale behind the current i18n implemen
 
 # Technical implementation details
 
-## I18n in URLs
-
-We use the translate_routes plugin to localize URLs.  This looks up
-URL segments as translation strings in a YAML file at```config/i18n-routes.yml```.
-
-For the plugin to work correctly, it needs a single, named route for
-each possible route, meaning that routes like ```help.help_general
-'/help/:action', :action => :action``` won't work -- because the URL
-portion dynamically selects a controller action.
-
-To see how the plugin sets up translatable routes, run the ```rake
-routes``` tasks.  You'll see that for each named route in the routing
-table, there is a new, named route corresponding to each active
-locale; for example, if you are using Spanish and English, the ```admin_user_update``` route becomes two routes, ```admin_user_update_es``` and ```admin_user_update_en```.
-
-To create a new YAML template when your routes have changed, run ```rake translate_routes:update_yaml["es"]``` and then update ```i18n-routes.yml``` correspondingly.
-
-Note that this workflow needs improving!  We should probably keep each
-locale's routes in a separate YAML file and only load the ones we need
-at runtime (right now everything in ```i18n-routes.yml``` is loaded).
-Ideally, we would also make the translations come from the locale's PO
-file.
 
 ## I18n in templates
 
-Only parts of the templates are i18n-aware (e.g. Home page, some
-search pages).  Please help get them all that way! These notes may be
-of help in continuing to add i18n strings to the source:
+How to add i18n strings to the source:
 
 * Simple strings: ```<% = _("String to translate") %>```
 * Strings that include variables: give the translator a hand by inserting strings that can be interpolated, so the variable has meaning.  For example, ```<%= "Nothing found for '" + h(@query) + "'" %>``` might become ```<%= _("Nothing found for '{{search_terms}}'", :search_terms => h(@query)) %>```
@@ -120,3 +96,27 @@ You may also need to do some lower-level SQL joins or conditions.  See
 ```PublicBodyController.list``` for an example of a query that has a
 condition that is explicitly locale-aware (look for the
 ```locale_condition``` variable)
+
+
+## I18n in URLs
+
+We have tried using the translate_routes plugin to localize URLs.  This looks up
+URL segments as translation strings in a YAML file at```config/i18n-routes.yml```.  However, we ditched it on the grounds that it was overly complex.  Notes retained here for reference:
+
+For the plugin to work correctly, it needs a single, named route for
+each possible route, meaning that routes like ```help.help_general
+'/help/:action', :action => :action``` won't work -- because the URL
+portion dynamically selects a controller action.
+
+To see how the plugin sets up translatable routes, run the ```rake
+routes``` tasks.  You'll see that for each named route in the routing
+table, there is a new, named route corresponding to each active
+locale; for example, if you are using Spanish and English, the ```admin_user_update``` route becomes two routes, ```admin_user_update_es``` and ```admin_user_update_en```.
+
+To create a new YAML template when your routes have changed, run ```rake translate_routes:update_yaml["es"]``` and then update ```i18n-routes.yml``` correspondingly.
+
+Note that this workflow needs improving!  We should probably keep each
+locale's routes in a separate YAML file and only load the ones we need
+at runtime (right now everything in ```i18n-routes.yml``` is loaded).
+Ideally, we would also make the translations come from the locale's PO
+file.
