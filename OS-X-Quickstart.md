@@ -1,4 +1,4 @@
-Follow these instructions to get Alaveteli running locally on an OS X machine.
+Follow these instructions to get Alaveteli running locally on an OS X machine. These instructions have been tested with Xcode 4.1.
 
 **Note:** This guide is currently incomplete. Please help by posting issues to the [alaveteli-dev Google group](https://groups.google.com/group/alaveteli-dev) or by submitting pull requests.
 
