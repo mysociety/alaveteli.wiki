@@ -1,6 +1,4 @@
-Follow these instructions to get Alaveteli running locally on an OS X machine.
-
-These instructions have been tested with Xcode 4.1 on OS X Lion (10.7).
+Follow these instructions to get Alaveteli running locally on an OS X machine. These instructions have been tested with Xcode 4.1 on OS X Lion (10.7). We do not recommend using OS X in production.
 
 **Note:** This guide is currently incomplete. Please help by posting issues to the [alaveteli-dev Google group](https://groups.google.com/group/alaveteli-dev) or by submitting pull requests.
 
@@ -45,7 +43,15 @@ Alaveteli uses PostgreSQL by default. If you've tested Alaveteli with MySQL or S
 
 # PDF Toolkit
 
-[Download the DMG file](http://www.pdflabs.com/docs/install-pdftk/) and install.
+[Download the DMG file](http://www.pdflabs.com/docs/install-pdftk/) and install. Pdftk has a bug that you are unlikely to encounter in development. However, to fix the bug, you must apply a patch. Pdftk's [build instructions](http://www.pdflabs.com/docs/build-pdftk/) for OS X depend on Fink.
+
+    curl -O http://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/pdftk-1.44-src.zip
+    unzip pdftk-1.44-src.zip
+    cd pdftk-1.44-dist
+    curl -O https://raw.github.com/gist/1451817/eca147cb0587385b8324487a4bc9ab295ff22fbc/pdftk.patch
+    patch -p1 < pdftk.patch
+    cd pdftk
+    # TODO compile pdftk
 
 # Ruby
 
