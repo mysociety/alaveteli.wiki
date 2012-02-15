@@ -91,15 +91,15 @@ Creates Alaveteli databases and an `foi` user with password `foi`.
 
 We don't want to vendor Rails, as it causes problems locally.
 
-**Note:** Due to Markdown bugs, the first `sed` command below does not display properly. It should read:
+    git clone https://github.com/sebbacon/alaveteli.git
+    git submodule init
 
 <tt>sed -i~ 's/\\&#91;submodule "vendor\/rails"\\&#93;//' .git/config</tt>
 
-    git clone https://github.com/sebbacon/alaveteli.git
-    git submodule init
-    sed -i~ 's/\[submodule "vendor\/rails"\]//' .git/config
     sed -i~ 's/url = git:\/\/github.com\/rails\/rails.git//' .git/config
     git submodule update
+
+**Note:** Due to Markdown bugs, the first `sed` command above does not display properly if it appears in blockquote.
 
 ## Configure Alaveteli
 
