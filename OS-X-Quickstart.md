@@ -56,6 +56,7 @@ The following instructions are an incomplete attempt to compile Pdftk on OS X wi
     patch -p1 < pdftk.patch
     curl -O https://raw.github.com/gist/1840053/99897c0ce3988718434e1d0fe5716b5efc39e462/pdftk-javac.patch
     patch -p1 < pdftk-javac.patch
+    curl -O https://github.com/jpmckinney/pdftk/raw/master/libgcj-4.4.3.jar
     cd pdftk
     make -f Makefile.OSX-10.6
 
