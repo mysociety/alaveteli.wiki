@@ -4,7 +4,7 @@ Follow these instructions to get Alaveteli running locally on an OS X machine. T
 
 # Known issues
 
-## Missing `wdg-html-validator`
+## Missing wdg-html-validator
 
 Without `wdg-html-validator`, you will not have a `validate` command, which will raise errors like:
 
@@ -79,7 +79,7 @@ Alaveteli uses PostgreSQL by default. If you've tested Alaveteli with MySQL or S
 
 # Ruby
 
-## Install `rvm`
+## Install RVM
 
 RVM is the preferred way to install multiple Ruby versions on OS X. Alaveteli uses Ruby 1.8.7. The following commands assume you are using the Bash shell.
 
