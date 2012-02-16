@@ -46,7 +46,7 @@ If you need to cleanup and start over, change to the `pdftk-1.44-dist` directory
 
 # Xcode
 
-If you are using OS X Lion, download Xcode from the App Store. The App Store will say that Xcode is "installed"; however, what you installed is just an installer. Run the installer (confusingly called "Xcode") to install Xcode.
+If you are using OS X Lion, download Xcode from the App Store. The App Store will say that Xcode is "installed"; however, what you installed is just an installer. Run the installer (called "Install Xcode") to install Xcode.
 
 **Note:** As of Xcode 4.2, a non-LLVM version of GCC is no longer included. [This breaks several Homebrew recipes](https://github.com/mxcl/homebrew/issues/6852). We are looking into a fix.
 
