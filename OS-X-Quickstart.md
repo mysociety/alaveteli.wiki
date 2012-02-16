@@ -22,7 +22,7 @@ It's conceivable to write a wrapper around this command to emulate the `validate
 
 ## PDF Toolkit bug
 
-Pdftk has a bug that you are unlikely to encounter in development. Nonetheness, to fix the bug, you must apply a patch. Pdftk's [build instructions](http://www.pdflabs.com/docs/build-pdftk/) for OS X depend on Fink, which you don't necessarily want to install.
+[PDF Toolkit](http://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) has a bug that you are unlikely to encounter in development. Nonetheness, to fix the bug, you must apply a patch. Pdftk's [build instructions](http://www.pdflabs.com/docs/build-pdftk/) for OS X depend on Fink, which you don't necessarily want to install.
 
 The following instructions are an incomplete attempt to compile Pdftk on OS X without installing GCJ, which requires recompiling GCC, which takes hours. First, install Pdftk as documented below to get `/opt/pdflabs/pdftk/lib/libgcj.11.dylib`. Then:
 
