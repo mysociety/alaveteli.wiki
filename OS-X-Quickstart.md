@@ -44,6 +44,10 @@ If you need to cleanup and start over, change to the `pdftk-1.44-dist` directory
     cd java
     make clean
 
+# Xcode
+
+If you are using OS X Lion, download Xcode from the App Store. Once you've got Xcode from the App Store, you will need to install it by running Xcode. If the installation is successful, you should have a non-LLVM version of GCC at `/usr/bin/gcc-4.2`.
+
 # Homebrew
 
 Homebrew is a package manager for OS X. It is preferred over alternatives such as MacPorts and Fink. If you haven't already installed Homebrew, run the command:
