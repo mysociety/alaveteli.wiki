@@ -37,12 +37,14 @@ The goals for later versions will be to help with the administrative burden.  Th
         * Having comments voted down (-1)
 * Seeding:
     * All current site admins have 200 points to start with
+    * All site users who have previously made a comment get the privilege to make comments anyway
 
 #Implementation
 * Put some thought into designing user authorization system: roles, permissions, groups?: 1d
 * Design the points earning data structure (around events, so we can explain them to users?): 1d
 * Wireframe / design new UI components: 1d
-    * earning new privileges (and losing them): flash for letting user know
+    * earning new privileges (and losing them): flash for letting user know it's happened
+    * encouraging earning new privileges: flash letting them know how to reach next level? (e.g. "if you earn [10 more points] you can post multiple requests per day"
     * badges or similar for listing privileges on user profile page
     * list points-earned-history for user profile page
     * flash for pointing out new features (e.g. highlighting new upvote/downvote buttons, etc)
