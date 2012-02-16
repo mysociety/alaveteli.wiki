@@ -1,4 +1,4 @@
-See also [[Escalating privileges - proposal for initial version]]
+See also [[Escalating privileges: proposal for initial version]]
 
 The administrative burden for running an Alaveteli website is high.
 
