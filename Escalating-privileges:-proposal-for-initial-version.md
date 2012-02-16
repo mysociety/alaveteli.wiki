@@ -1,7 +1,7 @@
 _See also more extensive vision-type proposal at [[Escalating privileges system]]_
 #Goals
 
-The goals for later versions will be to help with the administrative burden.  The initial version will be focused on improving the quality of requests.  We should:
+The goals for later versions will be to help with the administrative burden.  The initial version will be focused on improving the quality of requests. The idea is to:
 
 * Encourage good quality questions
     * ...but without censoring anything
