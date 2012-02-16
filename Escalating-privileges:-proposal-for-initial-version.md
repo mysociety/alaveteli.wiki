@@ -14,11 +14,11 @@ The goals for later versions will be to help with the administrative burden.  Th
 * Provide incentives to people to ask good quality questions in the form of privileges
 
 #Specifically
-* Provide upvote and downvote buttons for requests.  When a request is marked down, include a small "reasons" text field.
-    * On Authority pages and Search pages, list only requests with a score of more than 0 unless explicitly asked otherwise via some UI widget (TBC)
-    * On Home page, list only recent requests with a score of more than 1
-    * On requests with a score of less than 1, include a banner that says "This request has been marked down by other site users for the following reasons"
-        * and link to page that describes what makes a good quality question
+* Provide upvote and downvote buttons for requests.  When a button is clicked for the first time, ask people to check our "guidelines for a good request" first.
+    * On Authority pages and Search pages, list only requests with a score of 0 or more unless explicitly asked otherwise via some UI widget (TBC)
+    * Prominently highlight requests with a score of 1 or more
+    * On Home page, list only recent requests with a score of 1 or more
+    * On requests with a score of less than 0, include a banner that says "This request has been marked down by other site users because they feel it doesn't meet the [guidelines for a good request]"
 * Incentives: 
     * Privileges: privileges should be making multiple requests, the ability to vote, and the ability to comment
         * Users with negative points can't make any requests
@@ -38,6 +38,9 @@ The goals for later versions will be to help with the administrative burden.  Th
 * Seeding:
     * All current site admins have 200 points to start with
     * All site users who have previously made a comment get the privilege to make comments anyway
+    * All requests with more than one person following them count as if they have 1 upvote
+    * Anything else?  Hard to think of ways to classify 100,000 existing requests!
+        * Make a game to vote on requests by people who have made more than 1 request ever?
 
 #Implementation
 * Put some thought into designing user authorization system: roles, permissions, groups?: 1d
