@@ -40,7 +40,8 @@ The goals for later versions will be to help with the administrative burden.  Th
     * All site users who have previously made a comment get the privilege to make comments anyway
     * All requests with more than one person following them count as if they have 1 upvote
     * Anything else?  Hard to think of ways to classify 100,000 existing requests!
-        * Make a game to vote on requests by people who have made more than 1 request ever?
+        * Make a game to vote on requests
+        * Definitely go through a list of "power users" (> 10 requests?) and classify their requests, so they can continue to use the site as before (e.g. more than one request per day, etc)
 
 #Implementation
 * Put some thought into designing user authorization system: roles, permissions, groups?: 1d
@@ -62,7 +63,8 @@ The goals for later versions will be to help with the administrative burden.  Th
 * Implement request hiding / demoting / promoting: 3d
 * Implement user-profile related changes (list of privileges, history of points earned, etc): 5d
 * Integrate same into admin backend: 1d
+* Implement "game" to help classify old requests, in order of recent-power-user-ness: 3d
 * HTML mucking around: 3d
 * Testing, bug fixing, iterating: 10d
 
-Total: 41d
+Total: 44d
