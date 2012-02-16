@@ -19,7 +19,6 @@ The goals for later versions will be to help with the administrative burden.  Th
     * On Home page, list only recent requests with a score of more than 1
     * On requests with a score of less than 1, include a banner that says "This request has been marked down by other site users for the following reasons"
         * and link to page that describes what makes a good quality question
-* Feature one or two "recent interesting questions" on the homepage, with a photo, etc.  Like http://change.org
 * Incentives: 
     * Privileges: privileges should be making multiple requests, the ability to vote, and the ability to comment
         * Users with negative points can't make any requests
@@ -56,10 +55,9 @@ The goals for later versions will be to help with the administrative burden.  Th
     * integrate / refactor / migrate current admin permissions into new system
 * Implement upvote/downvote for requests: 6d
 * Implement request hiding / demoting / promoting: 3d
-* Implement "featured request" for homepage: 1d? (could just be a bit of HTML that admin edits, rather than anything complicated)
 * Implement user-profile related changes (list of privileges, history of points earned, etc): 5d
 * Integrate same into admin backend: 1d
 * HTML mucking around: 3d
 * Testing, bug fixing, iterating: 10d
 
-Total: 42d
+Total: 41d
