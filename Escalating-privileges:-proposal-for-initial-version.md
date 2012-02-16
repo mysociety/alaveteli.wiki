@@ -44,7 +44,7 @@ The goals for later versions will be to help with the administrative burden.  Th
         * Definitely go through a list of "power users" (> 10 requests?) and classify their requests, so they can continue to use the site as before (e.g. more than one request per day, etc)
 
 #Implementation
-* Put some thought into designing user authorization system: roles, permissions, groups?: 1d
+* Put some thought into designing user authorization system: roles, permissions, groups? (see [[Fine grained user roles and permissions]]): 1d
 * Design the points earning data structure (around events, so we can explain them to users?): 1d
 * Wireframe / design new UI components: 1d
     * earning new privileges (and losing them): flash for letting user know it's happened
