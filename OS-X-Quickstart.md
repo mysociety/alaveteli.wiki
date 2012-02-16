@@ -4,13 +4,45 @@ Follow these instructions to get Alaveteli running locally on an OS X machine. T
 
 # Known issues
 
-## Missing packages
+## Missing `wdg-html-validator`
 
-We currently lack installation instructions for the following packages. This may cause warnings or test failures. Example warnings are given.
+Without `wdg-html-validator`, you will not have a `validate` command, which will raise errors like:
 
-* wdg-html-validator
+    WARNING: HTML validation script /usr/bin/validate not found
 
-        WARNING: HTML validation script /usr/bin/validate not found
+Unless you are working on code that touches on HTML validation, you can safely ignore these warnings. If not, there may be a possibility of using [Validator S.A.C.](http://habilis.net/validator-sac/) instead. You can use its validator by running, for example:
+
+    /Applications/Validator-SAC.app/Contents/Resources/weblet http://alaveteli.org
+
+You can add parameters by running, for example:
+
+    /Applications/Validator-SAC.app/Contents/Resources/weblet 'uri=http://alaveteli.org/&output=soap12'
+
+It's conceivable to write a wrapper around this command to emulate the `validate` command from `wdg-html-validator`.
+
+## PDF Toolkit bug
+
+Pdftk has a bug that you are unlikely to encounter in development. Nonetheness, to fix the bug, you must apply a patch. Pdftk's [build instructions](http://www.pdflabs.com/docs/build-pdftk/) for OS X depend on Fink, which you don't necessarily want to install.
+
+The following instructions are an incomplete attempt to compile Pdftk on OS X without installing GCJ, which requires recompiling GCC, which takes hours. First, install Pdftk as documented below to get `/opt/pdflabs/pdftk/lib/libgcj.11.dylib`. Then:
+
+    curl -O http://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/pdftk-1.44-src.zip
+    unzip pdftk-1.44-src.zip
+    cd pdftk-1.44-dist
+    curl -O https://raw.github.com/gist/1451817/eca147cb0587385b8324487a4bc9ab295ff22fbc/pdftk.patch
+    patch -p1 < pdftk.patch
+    curl -O https://raw.github.com/gist/1840053/99897c0ce3988718434e1d0fe5716b5efc39e462/pdftk-javac.patch
+    patch -p1 < pdftk-javac.patch
+    curl -O https://github.com/jpmckinney/pdftk/raw/master/libgcj-4.4.3.jar
+    cd pdftk
+    make -f Makefile.OSX-10.6
+
+This will fail because the `pdftk` binary requires `pdftk.o`, which requires `java_lib.o`, which is compiled with the command `$(GCJ) $(GCJFLAGS) -c java_lib.jar`, for which I've found no substitute, because `javac` can't compile to object code.
+
+If you need to cleanup and start over, change to the `pdftk-1.44-dist` directory and run:
+
+    cd java
+    make clean
 
 # Homebrew
 
@@ -44,28 +76,6 @@ Alaveteli uses PostgreSQL by default. If you've tested Alaveteli with MySQL or S
 # PDF Toolkit
 
 [Download the DMG file](http://www.pdflabs.com/docs/install-pdftk/) and install.
-
-Pdftk has a bug that you are unlikely to encounter in development. Nonetheness, to fix the bug, you must apply a patch. Pdftk's [build instructions](http://www.pdflabs.com/docs/build-pdftk/) for OS X depend on Fink, which you don't necessarily want to install.
-
-The following instructions are an incomplete attempt to compile Pdftk on OS X without installing GCJ, which requires recompiling GCC, which takes hours. First, install Pdftk using the above DMG file to get `/opt/pdflabs/pdftk/lib/libgcj.11.dylib`. Then:
-
-    curl -O http://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/pdftk-1.44-src.zip
-    unzip pdftk-1.44-src.zip
-    cd pdftk-1.44-dist
-    curl -O https://raw.github.com/gist/1451817/eca147cb0587385b8324487a4bc9ab295ff22fbc/pdftk.patch
-    patch -p1 < pdftk.patch
-    curl -O https://raw.github.com/gist/1840053/99897c0ce3988718434e1d0fe5716b5efc39e462/pdftk-javac.patch
-    patch -p1 < pdftk-javac.patch
-    curl -O https://github.com/jpmckinney/pdftk/raw/master/libgcj-4.4.3.jar
-    cd pdftk
-    make -f Makefile.OSX-10.6
-
-This will fail because the `pdftk` binary requires `pdftk.o`, which requires `java_lib.o`, which is compiled with the command `$(GCJ) $(GCJFLAGS) -c java_lib.jar`, for which I've found no substitute, because `javac` can't compile to object code.
-
-If you need to cleanup and start over, change to the `pdftk-1.44-dist` directory and run:
-
-    cd java
-    make clean
 
 # Ruby
 
