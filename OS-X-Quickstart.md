@@ -48,7 +48,7 @@ If you need to cleanup and start over, change to the `pdftk-1.44-dist` directory
 
 If you are using OS X Lion, download Xcode from the App Store. The App Store will say that Xcode is "installed"; however, what you installed is just an installer. Run the installer (called "Install Xcode") to install Xcode.
 
-**Note:** As of Xcode 4.2, a non-LLVM version of GCC is no longer included. [This breaks several Homebrew recipes](https://github.com/mxcl/homebrew/issues/6852). The following instructions assume Xcode 4.1. We will be updating the documentation soon. For now, you can install GCC from Xcode 4.1 by running:
+**Note:** As of Xcode 4.2, a non-LLVM version of GCC is no longer included. [It looks like](https://github.com/mxcl/homebrew/issues/6852) Homebrew can deal with it. However, you may encounter errors installing RVM. *Please report these.* The following instructions have been tested with Xcode 4.1. If necessary, you can install GCC from Xcode 4.1 by running:
 
     brew install http://github.com/adamv/homebrew-alt/raw/master/duplicates/apple-gcc42.rb
 
