@@ -18,7 +18,7 @@ You can add parameters by running, for example:
 
     /Applications/Validator-SAC.app/Contents/Resources/weblet 'uri=http://alaveteli.org/&output=soap12'
 
-It's conceivable to write a wrapper around this command to emulate the `validate` command from `wdg-html-validator`.
+It's conceivable to [write a wrapper](http://xahlee.org/js/html_correctness.html) around this command to emulate the `validate` command from `wdg-html-validator`.
 
 ## PDF Toolkit bug
 
