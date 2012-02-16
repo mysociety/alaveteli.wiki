@@ -1,3 +1,5 @@
+See also [[Escalating privileges - proposal for initial version]]
+
 The administrative burden for running an Alaveteli website is high.
 
 At the same time, a number of features have been discussed which might require some kind of authorisation levels in the website.
