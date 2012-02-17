@@ -6,19 +6,24 @@ The goals for later versions will be to help with the administrative burden.  Th
 * Encourage good quality questions
     * ...but without censoring anything
 * Specify and implement a first version release promptly
-    * ...but ensure we provide solid foundation for future iterations
+    * ...but ensure we provide solid foundation for future iterations (and envisaged future features such as a public request queue, and a bulk request system to which access is limited, perhaps in part depending on privileges, or support/approval from those with privileges) 
+
+#Risks
+* Appearance of, or actually, turning using Alaveteli sites into a game where people make requests for the purpose of obtaining points on our site. Awareness of this risk ought lead to caution eg. with publicly displaying user's "scores" and in respect of any leader boards etc. 
 
 #Tactics
 * Make good quality questions stand out throughout the system
 * Conversely, make bad quality questions less visible
-* Provide incentives to people to ask good quality questions in the form of privileges
+* Provide incentives to people to ask good quality questions in the form of privileges  (" ask good quality questions" -> "make good quality requests for information")
 
 #Specifically
-* Provide upvote and downvote buttons for requests.  When a button is clicked for the first time, ask people to check our "guidelines for a good request" first.
+* Provide upvote and downvote buttons for requests.  When a button is clicked for the first time, ask people to check our "guidelines for a good request" first. 
+(An alternative to a binary up or down vote would be a score say 1-5 stars with possibly other options eg. -2 for contrary to site policies). Consider a "report to admin" button for use with subject access requests / personal info published, else people may wonder how to score such requests?  )
+
     * On Authority pages and Search pages, list only requests with a score of 0 or more unless explicitly asked otherwise via some UI widget (TBC)
     * Prominently highlight requests with a score of 1 or more
     * On Home page, list only recent requests with a score of 1 or more
-    * On requests with a score of less than 0, include a banner that says "This request has been marked down by other site users because they feel it doesn't meet the [guidelines for a good request]"
+    * On requests with a score of less than 0, include a banner that says "This request has been marked down by other site users because they feel it doesn't meet the [guidelines for a good request]"  (I'd rather the trigger for such a notice was of a higher magnitude eg. -3 - RT)
 * Incentives: 
     * Privileges: privileges should be making multiple requests, the ability to vote, and the ability to comment
         * Users with negative points can't make any requests
@@ -42,6 +47,10 @@ The goals for later versions will be to help with the administrative burden.  Th
     * Anything else?  Hard to think of ways to classify 100,000 existing requests!
         * Make a game to vote on requests
         * Definitely go through a list of "power users" (> 10 requests?) and classify their requests, so they can continue to use the site as before (e.g. more than one request per day, etc)
+        * Review unsuspended users who have had requests or annotations hidden. Perhaps score them down for this, if the reason for hiding was their fault?
+* Maintain current admin features eg. enabling a user to be suspended completely
+* Would we want to highlight controversial requests, ie those many people upvote and many people also downvote?
+
 
 #Implementation
 * Put some thought into designing user authorization system: roles, permissions, groups? (see [[Fine grained user roles and permissions]]): 1d
