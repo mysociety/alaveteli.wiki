@@ -138,6 +138,7 @@ Creates Alaveteli databases and an `foi` user with password `foi`.
 We don't want to vendor Rails, as it causes problems locally.
 
     git clone https://github.com/sebbacon/alaveteli.git
+    cd alaveteli
     git submodule init
 
 <tt>sed -i~ 's/\\&#91;submodule "vendor\/rails"\\&#93;//' .git/config</tt>
