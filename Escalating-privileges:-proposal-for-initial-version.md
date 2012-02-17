@@ -3,7 +3,7 @@ _See also more extensive vision-type proposal at [[Escalating privileges system]
 
 The goals for later versions will be to help with the administrative burden.  The initial version will be focused on improving the quality of requests. The idea is to:
 
-* Encourage good quality questions
+* Encourage good quality requests
     * ...but without censoring anything
 * Specify and implement a first version release promptly
     * ...but ensure we provide solid foundation for future iterations (and envisaged future features such as a public request queue, and a bulk request system to which access is limited, perhaps in part depending on privileges, or support/approval from those with privileges) 
@@ -12,9 +12,9 @@ The goals for later versions will be to help with the administrative burden.  Th
 * Appearance of, or actually, turning using Alaveteli sites into a game where people make requests for the purpose of obtaining points on our site. Awareness of this risk ought lead to caution eg. with publicly displaying user's "scores" and in respect of any leader boards etc. 
 
 #Tactics
-* Make good quality questions stand out throughout the system
-* Conversely, make bad quality questions less visible
-* Provide incentives to people to ask good quality questions in the form of privileges  (" ask good quality questions" -> "make good quality requests for information")
+* Make good quality requests stand out throughout the system
+* Conversely, make bad quality requests less visible
+* Provide incentives to people to ask good quality requests for information in the form of privileges.
 
 #Specifically
 * Provide upvote and downvote buttons for requests.  When a button is clicked for the first time, ask people to check our "guidelines for a good request" first. 
