@@ -2,51 +2,9 @@ Follow these instructions to get Alaveteli running locally on an OS X machine. T
 
 **Note:** This guide is currently incomplete. Please help by posting issues to the [alaveteli-dev Google group](https://groups.google.com/group/alaveteli-dev) or by submitting pull requests.
 
-# Known issues
-
-## Missing wdg-html-validator
-
-Without `wdg-html-validator`, you will not have a `validate` command, which will raise errors like:
-
-    WARNING: HTML validation script /usr/bin/validate not found
-
-Unless you are working on code that touches on HTML validation, you can safely ignore these warnings. If not, there may be a possibility of using [Validator S.A.C.](http://habilis.net/validator-sac/) instead. You can use its validator by running, for example:
-
-    /Applications/Validator-SAC.app/Contents/Resources/weblet http://alaveteli.org
-
-You can add parameters by running, for example:
-
-    /Applications/Validator-SAC.app/Contents/Resources/weblet 'uri=http://alaveteli.org/&output=soap12'
-
-It's conceivable to [write a wrapper](http://xahlee.org/js/html_correctness.html) around this command to emulate the `validate` command from `wdg-html-validator`.
-
-## PDF Toolkit bug
-
-[PDF Toolkit](http://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) has a bug that you are unlikely to encounter in development. Nonetheness, to fix the bug, you must apply a patch. Pdftk's [build instructions](http://www.pdflabs.com/docs/build-pdftk/) for OS X depend on Fink, which you don't necessarily want to install.
-
-The following instructions are an incomplete attempt to compile Pdftk on OS X without installing GCJ, which requires recompiling GCC, which takes hours. First, install Pdftk as documented below to get `/opt/pdflabs/pdftk/lib/libgcj.11.dylib`. Then:
-
-    curl -O http://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/pdftk-1.44-src.zip
-    unzip pdftk-1.44-src.zip
-    cd pdftk-1.44-dist
-    curl -O https://raw.github.com/gist/1451817/eca147cb0587385b8324487a4bc9ab295ff22fbc/pdftk.patch
-    patch -p1 < pdftk.patch
-    curl -O https://raw.github.com/gist/1840053/99897c0ce3988718434e1d0fe5716b5efc39e462/pdftk-javac.patch
-    patch -p1 < pdftk-javac.patch
-    curl -O https://github.com/jpmckinney/pdftk/raw/master/libgcj-4.4.3.jar
-    cd pdftk
-    make -f Makefile.OSX-10.6
-
-This will fail because the `pdftk` binary requires `pdftk.o`, which requires `java_lib.o`, which is compiled with the command `$(GCJ) $(GCJFLAGS) -c java_lib.jar`, for which I've found no substitute, because `javac` can't compile to object code.
-
-If you need to cleanup and start over, change to the `pdftk-1.44-dist` directory and run:
-
-    cd java
-    make clean
-
 # Xcode
 
-If you are using OS X Lion, download Xcode from the App Store. The App Store will say that Xcode is "installed"; however, what you installed is just an installer. Run the installer (called "Install Xcode") to install Xcode.
+If you are using OS X Lion, download *Command Line Tools for Xcode* from [Apple](https://developer.apple.com/downloads/index.action). This is a new package from Apple that provides the command-line build tools separate from the rest of Xcode. You need to register for a free Apple Developer account.
 
 **Note:** As of Xcode 4.2, a non-LLVM version of GCC is no longer included. Homebrew has dealt with it by [switching to Clang](https://github.com/mxcl/homebrew/issues/6852). However, you may encounter errors installing RVM. *Please report these on the [mailing list](https://groups.google.com/group/alaveteli-dev).* The following instructions have been tested with Xcode 4.1. If necessary, you can install GCC from Xcode 4.1 by running:
 
@@ -56,7 +14,7 @@ If you are using OS X Lion, download Xcode from the App Store. The App Store wil
 
 Homebrew is a package manager for OS X. It is preferred over alternatives such as MacPorts and Fink. If you haven't already installed Homebrew, run the command:
 
-    /usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/gist/323731)"
+    curl -fsSL https://raw.github.com/gist/323731 | /usr/bin/ruby
 
 Next, install packages required by Alaveteli:
 
@@ -83,7 +41,11 @@ Alaveteli uses PostgreSQL by default. If you've tested Alaveteli with MySQL or S
 
 # PDF Toolkit
 
-[Download the DMG file](http://www.pdflabs.com/docs/install-pdftk/) and install.
+[Download the installer package](https://github.com/downloads/robinhouston/pdftk/pdftk.pkg) and install.
+
+# wdg-html-validator
+
+[Download the installer package](https://github.com/downloads/robinhouston/wdg-html-validator/wdg-html-validator.pkg) and install.
 
 # Ruby
 
@@ -91,7 +53,7 @@ Alaveteli uses PostgreSQL by default. If you've tested Alaveteli with MySQL or S
 
 RVM is the preferred way to install multiple Ruby versions on OS X. Alaveteli uses Ruby 1.8.7. The following commands assume you are using the Bash shell.
 
-    bash < <(curl -s https://rvm.beginrescueend.com/install/rvm)
+    curl -s https://rvm.beginrescueend.com/install/rvm | bash
 
 If you have Xcode 4.1, run the following line:
 
