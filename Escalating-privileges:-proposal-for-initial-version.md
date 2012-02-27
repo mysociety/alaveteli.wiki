@@ -30,7 +30,7 @@ The goals for later versions will be to help with the administrative burden.  Th
         * Users with 0 points can only make one request per day
         * Users with 1 point can make up to 5 requests per day
         * Users with 20 points can make up to 20 requests per day
-        * Users with 5 points can comment on requests
+        * Users with 5 points can comment on other peoples' requests (can comment on their own from the start)
         * Users with 15 points can vote requests and comments up
         * Users with 30 points can vote requests and comments down
     * Points can be earned or lost by:
