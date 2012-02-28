@@ -53,7 +53,7 @@ The goals for later versions will be to help with the administrative burden.  Th
 
 
 #Implementation
-* Put some thought into designing user authorization system: roles, permissions, groups? (see [[Fine grained user roles and permissions]]): 1d
+* Put some thought into designing user authorization system: roles, permissions, groups? (see [[Fine grained user roles and permissions]]. Should be able to grant privileges on a per-user basis): 1d
 * Design the points earning data structure (around events, so we can explain them to users?): 1d
 * Wireframe / design new UI components: 1d
     * earning new privileges (and losing them): flash for letting user know it's happened
