@@ -16,6 +16,7 @@ Earn points:
 * have requests voted up (+5 each)
 * play categorisation game (+5 for first 50 categorised, none after that)
 * have comments voted up (+1 each)
+* have a "summary of this request" type comment voted up (+3 each)
 
 Lose points:
 
