@@ -48,7 +48,8 @@ to help with this. The minimum spec for running a low traffic website
 is 512MB RAM and a 20GB disk.  2GB RAM would be ideal. We recommend
 Debian Squeeze as the operating system, though any sort of Linux
 should do.  Rackspace offer suitable cloud servers, which start out at
-around $25 / month.
+around $25 / month.  Then your tech person should follow the [install 
+documentation](https://github.com/sebbacon/alaveteli/blob/master/doc/INSTALL.md) included with the software.
 
 Alternatively, you could use Amazon Web Services.  If you've not used
 them before, you can get a free "micro" instance for twelve months.
