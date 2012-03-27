@@ -5,9 +5,10 @@
 * [WhatDoTheyKnow?](http://whatdotheyknow.com): United Kingdom.  Launched in 2008 by [mySociety](http://mysociety.org).  Origin of the Alaveteli software.
 * [AskTheEu](http://asktheeu.org): European Union.  Launched 2011 by [Access Info Europe](http://accessinfo.org).
 * [InformataZyrtare](http://informatazyrtare.org): Kosovo.  Launched 2011 by [FLOSS Kosovo] (http://www.flossk.org/).
-* [Queremos Saber](http://queremossaber.org.br): Brazil.  Launched 2011 by [Open Knowledge Foundation Brazil](http://wiki.okfn.org/Chapter/Brazil/queremossaber)
+* [Queremos Saber](http://queremossaber.org.br): Brazil.  Launched 2011 by [Open Knowledge Foundation Brazil](http://wiki.okfn.org/Chapter/Brazil/queremossaber) ([BBC article](http://www.bbc.co.uk/news/world-latin-america-16292843))
 * [PravoDaZnam](http://www.pravodaznam.ba/): Bosnia.  Launched 2012 (?)
 * [FYI](http://fyi.org.nz/) in New Zealand. Launched 2010 by [Open New Zealand](http://wiki.open.org.nz/Main_Page).  Technically not currently (Nov 2011) using Alaveteli, but a copy of the old WhatDoTheyKnow code; in the process of being migrated.
+* [tuderechoasaber.es](http://tuderechoasaber.es/) in Spain.  Launched March 2012 by [Access Info Europe](http://www.access-info.org/) and [Civio](http://www.civio.es/). ([Article in El Pais](http://politica.elpais.com/politica/2012/03/22/actualidad/1332442382_587760.html))
 
 ## Request-and-answer websites not using Alaveteli
 
@@ -26,9 +27,12 @@
 * Czech Republic
 * USA
 * Uruguay
+* Argentina
 * Canada
-* Spain (http://tuderechoasaber.es/)
 * Hungary (http://atlatszo.hu)
 * Ukraine
 * Hawai'i
 * NATO
+* Indonesia
+* Albania
+
