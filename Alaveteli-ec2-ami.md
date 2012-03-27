@@ -2,7 +2,7 @@ We try to maintain an up-to-date, out-of-the-box version of the software as an A
 
 This means you can use Amazon's EC2 service to get started very quickly with hosting the software.  For new users, you can get a "micro" EC2 instance [free for a year](http://aws.amazon.com/free/).  However, you should note that a micro instance will only be suitable for running the lowest-traffic of sites; and there are cheaper hosting options than EC2's larger instances.
 
-The id of the most recent AMI is `ami-2bfb2b42` (in the US-East (Virginia) region).  To get started with EC2, follow one of the many online tutorials, such as [this one](http://paulstamatiou.com/how-to-getting-started-with-amazon-ec2).  (Note that you won't necessarily need a static IP address to start with; they cost you (a tiny amount of) money).
+The id of the most recent AMI is `ami-2bfb2b42` (in the US-East (Virginia) region).  To get started with EC2, follow one of the many online tutorials, such as [this one](http://paulstamatiou.com/how-to-getting-started-with-amazon-ec2).  We provide one such brief tutorial below.  (Note that you won't necessarily need a static IP address to start with; they cost you (a tiny amount of) money).
 
 Once you have set up and started an instance, you can log in as user `ubuntu`.  The software is owned by a user `alaveteli` and lives in `/home/alaveteli/alaveteli/`.  It is set up following the "develop" branch, which means it's the latest, bleeding-edge code (and may contain bugs!) If you want to upgrade to the latest stable version of Alaveteli, you should:
 
@@ -34,10 +34,10 @@ If you were to use it as the basis for a live host, you would want to:
 
 If don't have experience with AWS servers, here's a quick-step guide. It may not be up to date, but it might help you get going:
 
-1. [Sign up for a free Amazon Web Services account](http://aws.amazon.com/free/)
+1. [Sign up for a free Amazon Web Services account](http://aws.amazon.com/free/).
 You'll need to enter a credit card, but Amazon's free tier has generous limits, which you are unlikely to exceed if you're only using it for demonstration purposes. You may need to [confirm your account](https://aws-portal.amazon.com/gp/aws/developer/registration/index.html) before the next step .
 
-2. Once you're signed up and confirmed, [access the administrative interface](https://console.aws.amazon.com/ec2/home?region=us-east-1)
+2. Once you're signed up and confirmed, [access the administrative interface](https://console.aws.amazon.com/ec2/home?region=us-east-1).
 You can also get here by clicking "AWS Management Console" under the "My Account / Console" tab at the top-right of the screen, switching to the EC2 tab, and setting "Region" in the left-hand sidebar to "US East (Virginia)".
 
 3. Click "Launch Instance" then "Continue" to use the Classic Wizard. On the "Choose an AMI step", click the "Community AMIs" tab and enter `ami-2bfb2b42` into the search box. Click "Select" once the AMI appears. On the next screen, "Instance type" should default to "Micro". Then, click "Continue" three times.
