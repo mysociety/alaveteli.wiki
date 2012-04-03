@@ -9,9 +9,9 @@ Some notes on how we should improve documentation:
 
 An ideal admin manual entry contains:
 
-(1) Write a problem or task description, e.g. "I want to edit messages"
-(2) Why would you want to do this, e.g. "The message contains potentially defamatory text"
-(3) From the beginning (including things like "login as admin"), step-by-step guide to solving the problem, e.g. "Try a censor rule then use the edit request button if that fails" (but in much more detail!)
-(4) Add screenshots; make arrows, circle things etc to make it obvious what you are talking about
-(5) Consider making a video
+1. Write a problem or task description, e.g. "I want to edit messages"
+2. Why would you want to do this, e.g. "The message contains potentially defamatory text"
+3. From the beginning (including things like "login as admin"), step-by-step guide to solving the problem, e.g. "Try a censor rule then use the edit request button if that fails" (but in much more detail!)
+4. Add screenshots; make arrows, circle things etc to make it obvious what you are talking about
+5. Consider making a video
 
