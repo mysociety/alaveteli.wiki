@@ -15,3 +15,20 @@ An ideal admin manual entry contains:
 4. Add screenshots; make arrows, circle things etc to make it obvious what you are talking about
 5. Consider making a video
 
+# Things we would like to be documented
+
+- Handling holding pen messages (already in the AskTheEU manual)
+- Retrieving information from the raw email (i.e. download it or whatever; email client specific)
+- How to read email headers
+
+== Moderation
+- Editing requests - censor rules and the like
+- Hiding/editing annotations
+
+== Authority maintenance
+
+== User management
+- Forgotten login/password
+- Can't register: WDTK has policy of just approving them: need to tell the user that they've now been approved
+
+
