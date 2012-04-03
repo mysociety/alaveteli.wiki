@@ -271,7 +271,7 @@ You could get by with just 1 or 2 hours per week.  This means keeping an eye on 
 * Recruiting volunteers to help with the site
 * Categorising uncategorised requests
 
-There's the beginnings of an [[adminstrator's manual]], describing some of the 
+There's the beginnings of an [[administrator's manual]], describing some of the 
 typical tasks.
 
 ## What else?
