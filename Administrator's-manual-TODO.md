@@ -22,20 +22,14 @@ An ideal admin manual entry contains:
 - Handling holding pen messages (already in the AskTheEU manual)
 - Retrieving information from the raw email (i.e. download it or whatever; email client specific)
 - How to read email headers
-
-## Moderation
-- Editing requests - censor rules and the like
-- Hiding/editing annotations
-
-## Authority maintenance
-
-## User management
-- Forgotten login/password
-- Can't register: WDTK has policy of just approving them: need to tell the user that they've now been approved
-- Making superusers
-
-
-# Other site management stuff
-
-- Consider setting up mail lists - at least a team@; tell everyone to use reply-to header and to reply-all when replying
-- 
+- Moderation
+  - Editing requests - censor rules and the like
+  - Hiding/editing annotations
+- Authority maintenance
+- User management
+  - Forgotten login/password
+  - Can't register: WDTK has policy of just approving them: need to tell the user that they've now been approved
+  - Making superusers
+- Other site management stuff
+  - Consider setting up mail lists - at least a team@; tell everyone to use reply-to header and to reply-all when replying
+   
