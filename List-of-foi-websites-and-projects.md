@@ -24,7 +24,7 @@
 
 # Alaveteli-based under development or consideration
 
-* Czech Republic
+* Czech Republic - http://www.infoprovsechny.cz/
 * USA
 * Uruguay
 * Argentina
