@@ -1,7 +1,6 @@
-As of September 2011:
+As of May 2012:
 
-* The software can be installed on a Linux server by a reasonably experienced developer within about a day
-* We have a much improved user interface
+* The software can be installed on a Linux server by a reasonably experienced developer with an hour or two's work
 * There are translations in [13 languages](https://www.transifex.net/projects/p/alaveteli/resource/apppot/) and counting
 * The internationalised software has been production tested for a while and is considered stable
 * We're working on an [[adminstrator's manual]] which describes how a typical Alaveteli site is run.  It takes a fair bit of moderation, customer support and policy development to maintain a successful FOI site.
