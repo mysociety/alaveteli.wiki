@@ -23,6 +23,9 @@ Historical background for some of the rationale behind the current i18n implemen
 
 # Technical implementation details
 
+## Getting the current locale
+
+This is complicated by the fact that there are two competing ways to define a locale+territory combination.  The POSIX (and `gettext` and Transifex) way is like `en_GB`; the Rails way is like `en-US`.  Because we are using gettext and Transifex for translations, we must deal with both.  Wherever you need to know the Rails version of the currently selected locale, use `I18n.locale`; wherever you want to know the POSIX version of the locale, use `FastGettext.locale`.
 
 ## I18n in templates
 
