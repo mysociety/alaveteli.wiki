@@ -4,7 +4,7 @@ For inspiration, take a look at some of the existing Alaveteli websites, like [t
 
 The process of getting your own Alaveteli website up and running could take anywhere from 1 day to 3 months, depending on the scale of your ambition for customising the software, your access to technical skills, and your available time.  You can get a feeling for how things might turn out by reading [how an Alaveteli was set up in Spain](http://www.alaveteli.org/2012/04/a-right-to-know-site-for-spain/) (remember that this was with an experienced developer in charge).  You will also need to think about how you will run the website; a successful Alaveteli requires lots of ongoing effort to moderate and publicise (see Step 6 and Step 7, below).
 
-Here's how we suggest getting started:
+Here's how we suggest getting started. 
 
 # Step zero: assemble your initial team
 You're unlikely to be able to get much done on your own.  You will need translators, people to hunt down email addresses of authorities, possibly a designer, and preferably a technical expert to help with customisations.  Read through this guide first, and think about the skills you will need to successfully launch and maintain the website.  
@@ -16,6 +16,8 @@ It took about [ten people (including translators) working for three days](http:/
  -- _Pedro Markun, Queremos Saber_
 
 [AskTheEU](http://asktheeu.org), a much more complete and polished version with a custom theme and several other customisations, took a team of 2 or 3 people about 3 months (part time) to complete.
+
+Ask members of your team to consider joining one of the mailing lists.  If you have any questions, these are the first places to ask.  [alaveteli-users](http://groups.google.com/group/alaveteli-users) is a mailing list for non-technical users of the software.  Post messages there to ask for advice about getting your project started, questions about how people use the software, etc. [alaveteli-dev](http://groups.google.com/group/alaveteli-dev) is the place to ask questions of a technical nature, like problems installing Alaveteli.
 
 # Step one: get a working, uncustomised version running
 
