@@ -1,11 +1,10 @@
 This guide is aimed at people who are thinking about setting up their own Alaveteli website in a new jurisdiction.
 
-For inspiration, take a look at some of the existing Alaveteli websites, like [Informata Zyrtare](http://informatazyrtare.org) (Kosovo), [AskTheEU](http://asktheeu.org) (EU), or [WhatDoTheyKnow](http://www.whatdotheyknow.com) (UK).  These sites all use the Alaveteli software, plus their own custom themes installed on top to make them look different.
+For inspiration, take a look at some of the existing Alaveteli websites, like [tuderechoasaber.es](http://tuderechoasaber.es) (Spain), [AskTheEU](http://asktheeu.org) (EU), or [WhatDoTheyKnow](http://www.whatdotheyknow.com) (UK).  These sites all use the Alaveteli software, plus their own custom themes installed on top to make them look different. You don't even need to make a custom theme to get started.  You can have a website that looks like [the test website](http://test.alaveteli.org) and simply drop in your own logo.
 
-You don't even need to make a custom theme to get started.  You can have a website that looks like [the test website](http://test.alaveteli.org) and simply drop in your own logo.
+The process of getting your own Alaveteli website up and running could take anywhere from 1 day to 3 months, depending on the scale of your ambition for customising the software, your access to technical skills, and your available time.  You can get a feeling for how things might turn out by reading [how an Alaveteli was set up in Spain](http://www.alaveteli.org/2012/04/a-right-to-know-site-for-spain/) (remember that this was with an experienced developer in charge).  You will also need to think about how you will run the website; a successful Alaveteli requires lots of ongoing effort to moderate and publicise (see Step 6 and Step 7, below).
 
-The process of getting your own Alaveteli website up and running could take anywhere from 1 day to 3 months, depending on the scale of your ambition for customising the software, your access to technical skills, and your available time.  Here's how we suggest going about it:
-
+Here's how we suggest getting started:
 
 # Step zero: assemble your initial team
 You're unlikely to be able to get much done on your own.  You will need translators, people to hunt down email addresses of authorities, possibly a designer, and preferably a technical expert to help with customisations.  Read through this guide first, and think about the skills you will need to successfully launch and maintain the website.  
@@ -41,7 +40,7 @@ capacity.
 
 You'll need to find a tech person who knows about hosting websites
 using Apache and Linux.  They don't need to know Ruby on Rails, but it
-would help.
+would be a huge advantage if they do.
 
 You'll also need to source a server.  You should ask your tech person
 to help with this. The minimum spec for running a low traffic website
@@ -112,7 +111,7 @@ your project with a new blog post.
 
 ## Branding and theming
 Next, think about the visual identity.  At a minimum, you should
-probably replace the default alaveteli logo that you can see at the
+probably replace the default Alaveteli logo that you can see at the
 top left of http://test.alaveteli.org.  It's also easy to change the
 colour scheme.  
 
