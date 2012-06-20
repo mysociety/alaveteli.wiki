@@ -1,5 +1,1 @@
-A theme is a set of customisations to the user interface, packaged so you don't have to change the core code to make them work.
-
-It's a fast-moving target and these docs may be out of date.  However, with a bit of playing and correspondence on the mailing list, it should be fairly obvious how to proceed :)
-
-There's an [example theme](https://github.com/sebbacon/alavetelitheme) which can be used as a template.  You could also look at the standard [WhatDoTheyKnow](https://github.com/mysociety/whatdotheyknow-theme) theme, or a more up to date and complex [theme for AskTheEU](https://github.com/dcabo/asktheeu-theme) which is compatible with Alaveteli 0.4 and above but at the time of writing doesn't use the latest techniques.  There's more technical documentation at [`doc/THEMES.md`](../tree/master/doc/THEMES.md).
+This documentation has been moved to https://github.com/sebbacon/alaveteli/blob/master/doc/THEMES.md
