@@ -13,7 +13,7 @@ software.
 
 If you are interested, please
 [[get in touch with us directly|http://www.alaveteli.org/contact/]] --
-preferably on the project mailing list.
+preferably on the project mailing list.  Consider the *Getting started* guide below as required reading!
 
 * [[Features]]
 * [[Getting started]] guide
