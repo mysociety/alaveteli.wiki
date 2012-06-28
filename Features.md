@@ -4,7 +4,7 @@ The features of the software include:
 
 * Search for public authorities which are subject to FOI laws (by text search, tags, etc)
 * Search previous requests, clearly marked by if they were successful or unsuccessful
-* Set up highly customisable email alerts:
+* Set up highly customisable email alerts and "wall" for following requests:
   * requests on specific topics
   * requests made by specific users
   * requests addressed to specific public authorities
@@ -14,5 +14,7 @@ The features of the software include:
   * All emails between the two parties are automatically routed via the website, with identities protected where necessary
 * Track which requests are beyond their legally-defined must-be-responded-to date
 * Ability for users to annotate requests with supporting information
-* Back-office moderation features, including censor/redacting rules, facility for assigning incoming emails manually to authorities, etc
-
+* Easily extendable with themes and other customisations
+* Fully internationalised (currently translated into 9+ languages)
+* Powerful back-office moderation features, including full censor/redacting rules, facility for assigning incoming emails manually to authorities, moderation and takedown facilities, etc
+* An [[API]] that supports FOI reporting systems -- such as mySociety's [FOI Register](https://github.com/mysociety/foi-register) software
