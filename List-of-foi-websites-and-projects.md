@@ -25,10 +25,10 @@
 
 # Alaveteli-based under development or consideration
 
-* Czech Republic - http://www.infoprovsechny.cz/
+* Czech Republic - http://www.infoprovsechny.cz/ (Aug/Sept 2012)
 * USA
 * Uruguay
-* Argentina
+* Argentina - http://saberestuderecho.org.ar/ (Nov/Dec 2012)
 * Canada
 * Ukraine
 * Hawai'i
