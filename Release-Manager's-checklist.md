@@ -9,6 +9,7 @@ This is a checklist of things to do in order to make a new release of alaveteli.
 * Reupload (tx push -s -t) the POT and PO files to Transifex to the current release branch 
 * Re-pull from Transifex to remove the fuzzy strings from the local PO files
 * Create the release branch from the develop branch - call it 'release/[release number]' 
+* Test/fix the release...
 * Download and commit all the current translations to the current release branch
 * Add a description of the release to the [Changes](https://github.com/sebbacon/alaveteli/blob/develop/doc/INSTALL.md) file in the release branch
 * Merge the release branch into master
