@@ -14,3 +14,4 @@ This is a checklist of things to do in order to make a new release of alaveteli.
 * Merge the release branch into master
 * Tag that commit on the master branch with the release number
 * Merge the release back into the develop branch
+* Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) with a link to the Changes file
