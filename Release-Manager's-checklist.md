@@ -6,7 +6,7 @@ This is a checklist of things to do in order to make a new release of alaveteli.
 * Download (tx pull -a -f) and commit all the current translations (important: there's no revision history in Transifex!)
 * You should also commit these translations to a hotfix for the previous version, so they are preserved against the last known good msgids
 * Regenerate the POT file and individual PO files for each language, using bundle exec rake gettext:store_model_attributes, followed by bundle exec rake gettext:find
-* Reupload (tx push -s -t) the POT and PO files to Transifex to the current release branch 
+* Reupload (tx push -s -t) the POT and PO files to Transifex from the current release branch 
 * Re-pull from Transifex to remove the fuzzy strings from the local PO files
 * Create the release branch from the develop branch - call it 'release/[release number]' 
 * Test/fix the release...
