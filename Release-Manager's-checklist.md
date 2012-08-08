@@ -1,4 +1,4 @@
-This is a checklist of things to do in order to make a new release of alaveteli, which involves creating a release branch according to the git flow model, updating translations, and letting various people know. For more details on translation, see [the translation documentation](https://github.com/sebbacon/alaveteli/blob/master/doc/TRANSLATE.md). For more details on git flow, see [this description](http://nvie.com/posts/a-successful-git-branching-model/)
+This is a checklist of things to do in order to make a new release of alaveteli, which involves creating a release branch according to the git flow model, updating translations, and letting various people know. For more details on translation, see [the translation documentation](https://github.com/sebbacon/alaveteli/blob/master/doc/TRANSLATE.md). For more details on git flow, see [this description](http://nvie.com/posts/a-successful-git-branching-model/).
 
 The process begins when the develop branch (almost) reflects the desired state of the new release.
 
