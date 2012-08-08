@@ -1,4 +1,6 @@
-This is a checklist of things to do in order to make a new release of alaveteli. The process begins when the develop branch (almost) reflects the desired state of the new release.
+This is a checklist of things to do in order to make a new release of alaveteli. For more details on translation, see [the translation documentation](https://github.com/sebbacon/alaveteli/blob/master/doc/TRANSLATE.md).
+
+The process begins when the develop branch (almost) reflects the desired state of the new release.
 
 * Pick a date for the release branch to be cut ("release candidate date")
 * Make an announcement to the translators (using the "announcements" feature in Transifex) that they should ensure they have any pending translations saved in Transifex before the release candidate date
