@@ -13,6 +13,7 @@ The process begins when the develop branch (almost) reflects the desired state o
 * Create the release branch from the develop branch - call it 'release/[release number]' 
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
 * Test/fix the release...
+* Make sure that all depdendent themes (alvetelitheme, adminbootstraptheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
 * Download and commit all the current translations to the current release branch
 * Add a description of the release to the [Changes](https://github.com/sebbacon/alaveteli/blob/develop/doc/INSTALL.md) file in the release branch
 * Merge the release branch into master
