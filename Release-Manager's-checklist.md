@@ -11,6 +11,7 @@ The process begins when the develop branch (almost) reflects the desired state o
 * Reupload (tx push -s -t) the POT and PO files to Transifex from the current release branch 
 * Re-pull from Transifex to remove the fuzzy strings from the local PO files
 * Create the release branch from the develop branch - call it 'release/[release number]' 
+* Rename the current "Release N" milestone to "Release [release number]" and move any open issues to a new "Release N". 
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
 * Test/fix the release...
 * Make sure that all depdendent themes (alvetelitheme, adminbootstraptheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
