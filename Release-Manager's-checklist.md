@@ -14,7 +14,7 @@ The process begins when the develop branch (almost) reflects the desired state o
 * Rename the current "Release N" milestone to "Release [release number]" and move any open issues to a new "Release N". 
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
 * Test/fix the release...
-* Make sure that all depdendent themes (alvetelitheme, adminbootstraptheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
+* Make sure that all dependent themes (alvetelitheme, adminbootstraptheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
 * Tag all the dependent themes with a use-with-alaveteli-x.x.x tag
 * Download and commit all the current translations to the current release branch
 * Add a description of the release to the [Changes](https://github.com/sebbacon/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch
