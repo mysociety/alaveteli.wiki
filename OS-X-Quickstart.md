@@ -144,3 +144,7 @@ ruby 1.8.7 (2011-12-28 patchlevel 357) [i686-darwin11.3.0]
 ```
 
 Running `rvm install 1.8.7` should install the latest Ruby 1.8.7 patch level. Remember to switch to the new Ruby version before continuing.
+
+## Rake tasks
+
+Remember to run Rake tasks with `bundle exec`. To run the tests, for example, run `bundle exec rake`.
