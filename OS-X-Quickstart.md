@@ -14,7 +14,7 @@ If you are using OS X Lion, download *Command Line Tools for Xcode* from [Apple]
 
 Homebrew is a package manager for OS X. It is preferred over alternatives such as MacPorts and Fink. If you haven't already installed Homebrew, run the command:
 
-    curl -fsSL https://raw.github.com/gist/323731 | /usr/bin/ruby
+    ruby <(curl -fsSkL raw.github.com/mxcl/homebrew/go)
 
 Next, install packages required by Alaveteli:
 
@@ -53,20 +53,13 @@ Alaveteli uses PostgreSQL by default. If you've tested Alaveteli with MySQL or S
 
 RVM is the preferred way to install multiple Ruby versions on OS X. Alaveteli uses Ruby 1.8.7. The following commands assume you are using the Bash shell.
 
-    curl -s https://rvm.beginrescueend.com/install/rvm | bash
+    curl -L https://get.rvm.io | bash -s stable
 
-If you have Xcode 4.1, run the following line:
+Read `rvm notes` and `rvm requirements` carefully for further instructions. Then, install Ruby:
 
-    echo 'export CC=gcc-4.2' >> .bash_profile
-
-Now, continue with:
-
-    echo '[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"' >> .bash_profile
-    source .bash_profile
     rvm install 1.8.7
-    rvm system ; rvm gemset export system.gems ; rvm 1.8.7 ; rvm gemset import system
-    rvm install 1.9.2
-    rvm use 1.9.2 --default
+    rvm install 1.9.3
+    rvm use 1.9.3 --default
 
 ## Install mahoro and pg with flags
 
@@ -131,45 +124,9 @@ Copy the example configuration files and configure `database.yml`.
 
 ## Bundler
 
-Alaveteli doesn't currently use Bundler. However, you may use the following `Gemfile` to install the gems.
-
-    source :rubygems
-    gem 'rails', '2.3.14'
-    gem 'pg'
-
-    # in vendor/gems
-    gem 'json', '~> 1.5.1'
-    gem 'locale', '>= 2.0.5'
-    gem 'gettext', '>= 1.9.3'
-    gem 'fast_gettext', '>= 0.4.8'
-    # can't activate rack if ~> used
-    gem 'rack', '= 1.1.0'
-    gem 'rdoc', '~> 2.4.3'
-    gem 'recaptcha', '~> 0.3.1', :require => 'recaptcha/rails'
-    # can't activate rspec if ~> used
-    gem 'rspec', '= 1.3.1'
-    # can't activate rspec-rails if ~> used
-    gem 'rspec-rails', '= 1.3.3'
-    gem 'routing-filter', '~> 0.2.3'
-    gem 'will_paginate', '~> 2.3.11'
-
-    gem 'mahoro'
-    gem 'memcache-client'
-    # :require avoids "already initialized constant" warnings
-    gem 'rmagick', :require => 'RMagick'
-    gem 'test-unit', '~> 1.2.3' if RUBY_VERSION.to_f >= 1.9
-    gem 'tmail'
-    gem 'vpim'
-    gem 'xapian-full'
-    gem 'xml-simple'
-    gem 'zip'
-
-Then, follow the [instructions](http://gembundler.com/rails23.html) to use Bundler with Rails 2.3.
-
-Finally, install the gems and finish setting up Alaveteli. Note that installing the `xapian-full` gem may take several minutes.
+Install the gems and finish setting up Alaveteli.
 
     rvm 1.8.7
-    gem install bundler
     bundle
     bundle exec rake db:create:all
     bundle exec rake db:migrate
