@@ -131,3 +131,16 @@ Install the gems and finish setting up Alaveteli.
     bundle exec rake db:create:all
     bundle exec rake db:migrate
     bundle exec rake db:test:prepare
+
+# Troubleshooting
+
+## Ruby version
+
+Ensure you are using the latest versions of Ruby. For example, some versions of Ruby 1.8.7 will segmentation fault, for example:
+
+```
+/Users/james/.rvm/gems/ruby-1.8.7-p357/gems/json-1.5.4/ext/json/ext/json/ext/parser.bundle: [BUG] Segmentation fault
+ruby 1.8.7 (2011-12-28 patchlevel 357) [i686-darwin11.3.0]
+```
+
+Usually, running `rvm install 1.8.7` will install the latest Ruby 1.8.7 patch level. Remember to switch to the newly installed Ruby version before continuing.
