@@ -14,13 +14,11 @@ Once you have set up and started an instance, you can log in as user `ubuntu`.  
 
 When you log into the server, it automatically calls (via `/etc/rc.local`) a script at `/home/alaveteli/ec2-update-domain.sh`.  It looks up the current domain name for this instance (usually something like `ec2-50-19-48-171.compute-1.amazonaws.com`) and sets that as the hostname in various configuration files, in order to make the software work correctly.
 
-Once the instance is booted, you should be able to access it at its Amazon host name (e.g. http://ec2-50-19-48-171.compute-1.amazonaws.com). By default all the ports are locked down, so make sure you open the ports for SSH (22), web (80) and mail (25):
-
-    $ ec2-authorize default -p 80
+Once the instance is booted, you should be able to access it at its Amazon host name (e.g. http://ec2-50-19-48-171.compute-1.amazonaws.com). By default all the ports are locked down, so make sure you open the ports for SSH (22), web (80) and mail (25). You can do this from the Security Groups screen in the EC2 management console [(link)](https://console.aws.amazon.com/ec2/home?region=us-east-1&#s=SecurityGroups).
 
 It is set up using Varnish listening on port 80 on the external interface (see `/etc/varnish/default.vcl`, forwarding to Apache + Passenger listening on port 80 on localhost (see `/etc/apache2/sites-enabled/alaveteli`), memcached, and exim for local delivery.
 
-When testing, you should probably check your spam folder if you're expecting to receive emails (and see below for notes about SPF and deliverability -- some domain reject all email originating from Amazon Web Services).
+When testing, you should probably check your spam folder if you're expecting to receive emails (and see below for notes about SPF and deliverability -- some domains reject all email originating from Amazon Web Services).
 
 If you were to use it as the basis for a live host, you would want to:
 
