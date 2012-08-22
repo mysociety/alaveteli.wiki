@@ -143,4 +143,4 @@ Ensure you are using the latest versions of Ruby. For example, some versions of 
 ruby 1.8.7 (2011-12-28 patchlevel 357) [i686-darwin11.3.0]
 ```
 
-Running `rvm install 1.8.7` should install the latest Ruby 1.8.7 patch level. Remember to switch to the newly installed Ruby version before continuing.
+Running `rvm install 1.8.7` should install the latest Ruby 1.8.7 patch level. Remember to switch to the new Ruby version before continuing.
