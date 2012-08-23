@@ -2,9 +2,14 @@ This is a checklist of things to do in order to make a new release of alaveteli,
 
 The process begins when the develop branch (almost) reflects the desired state of the new release.
 
+# Before the release candidate date
+
 * Pick a date for the release branch to be cut ("release candidate date")
 * Make an announcement to the translators (using the "announcements" feature in Transifex) that they should ensure they have any pending translations saved in Transifex before the release candidate date
 * Make an announcement to the developers that all new strings should be committed before the release candidate date
+
+# On the release candidate date
+
 * Download (tx pull -a -f) and commit all the current translations (important: there's no revision history in Transifex!)
 * You should also commit these translations to a hotfix for the previous version, so they are preserved against the last known good msgids
 * Regenerate the POT file and individual PO files for each language, using bundle exec rake gettext:store_model_attributes, followed by bundle exec rake gettext:find
@@ -14,6 +19,9 @@ The process begins when the develop branch (almost) reflects the desired state o
 * Rename the current "Release N" milestone to "Release [release number]" and move any open issues to a new "Release N". 
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
 * Test/fix the release...
+
+# On the release date
+
 * Make sure that all dependent themes (alvetelitheme, adminbootstraptheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
 * Tag all the dependent themes with a use-with-alaveteli-x.x.x tag
 * Download and commit all the current translations to the current release branch
