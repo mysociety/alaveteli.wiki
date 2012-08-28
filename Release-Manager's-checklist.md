@@ -22,7 +22,7 @@ The process begins when the develop branch (almost) reflects the desired state o
 
 # On the release date
 
-* Make sure that all dependent themes (alvetelitheme, adminbootstraptheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
+* Make sure that all dependent themes (alavetelitheme, adminbootstraptheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
 * Tag all the dependent themes with a use-with-alaveteli-x.x.x tag
 * Download and commit all the current translations to the current release branch
 * Add a description of the release to the [Changes](https://github.com/sebbacon/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch
