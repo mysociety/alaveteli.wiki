@@ -1,6 +1,6 @@
 Ideally we'd be running on Ruby 1.9 and Rails 3.
 
-However, this is quite a lot of work.  Stable debian/ubuntu releases are still on Ruby 1.8.  Rails upgrading should be doable, but is likely to be tedious, especially with respect to fixing the tests.
+However, this is quite a lot of work.  Rails upgrading should be doable, but is likely to be tedious, especially with respect to fixing the tests.
 
 # What are the benefits?
 
