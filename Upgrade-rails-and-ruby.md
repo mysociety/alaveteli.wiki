@@ -17,4 +17,4 @@ However, this is quite a lot of work.  Rails upgrading should be doable, but is 
  
 # Process for upgrading Ruby
 
-??
+See [[Ruby 1.9 support milestone][https://github.com/sebbacon/alaveteli/issues?milestone=19&state=open]]
