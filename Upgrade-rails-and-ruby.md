@@ -8,6 +8,9 @@ However, this is quite a lot of work.  Rails upgrading should be doable, but is 
 * Rails upgrade: the version of TMail used in Rails 2.3.11 has a bug whereby it only returns the last "to" address of an incoming mail if it is addressed to multiple recipients. Rails 3 uses different mail-handling code, provided by the "mail" gem [[https://github.com/mikel/mail]].
 
 # Process for upgrading Rails
+
+See also [Upgrade to Rails 3 milestone](https://github.com/sebbacon/alaveteli/issues?milestone=20&state=open)
+
 ```bash
   script/plugin install https://github.com/rails/rails_upgrade.git
 ```
