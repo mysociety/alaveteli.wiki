@@ -9,7 +9,7 @@ However, this is quite a lot of work.  Rails upgrading should be doable, but is 
 
 # Process for upgrading Rails
 
-See also [Upgrade to Rails 3 milestone](https://github.com/sebbacon/alaveteli/issues?milestone=20&state=open)
+See also [Upgrade to Rails 3 milestone](https://github.com/mysociety/alaveteli/issues?milestone=20&state=open)
 
 ```bash
   script/plugin install https://github.com/rails/rails_upgrade.git
@@ -20,4 +20,4 @@ See also [Upgrade to Rails 3 milestone](https://github.com/sebbacon/alaveteli/is
  
 # Process for upgrading Ruby
 
-See [Ruby 1.9 support milestone]([https://github.com/sebbacon/alaveteli/issues?milestone=19&state=open)
+See [Ruby 1.9 support milestone]([https://github.com/mysociety/alaveteli/issues?milestone=19&state=open)

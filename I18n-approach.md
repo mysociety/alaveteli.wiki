@@ -11,7 +11,7 @@ Internationalising and localising the application will need unicode everywhere, 
 # selecting locales and URL L10n
 
 The nicest way I've found of doing this so far is [[translate_routes|https://github.com/raul/translate_routes]], which both selects a locale based on the first part of the URL, and also allows you to [[localise the other URL parts|
-https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#diff-7]].
+https://github.com/mysociety/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#diff-7]].
 
 However, the way that the routes are currently configured, there would be extra work to localise every URL part (because the final part is often a function call at the moment).  For example, 
 
@@ -36,7 +36,7 @@ The built-in i18n framework uses syntax like:
   <h1><%=t :homepage_heading %></h1>
 ```
 
-([[here's an example|https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#diff-3]])
+([[here's an example|https://github.com/mysociety/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#diff-3]])
 
 Translations live in a set of ```YAML``` files which can be structured how you want (with a bit of tweaking).
 
@@ -48,15 +48,15 @@ One downside to this system is that it doesn't support string interpolation out 
 
 # Datetimes
 
-Quite well supported out of the box.  [[Define them in a YAML file|https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#L8R21]] and [[call them by name|https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#diff-2]].
+Quite well supported out of the box.  [[Define them in a YAML file|https://github.com/mysociety/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#L8R21]] and [[call them by name|https://github.com/mysociety/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#diff-2]].
 
 # Resources
 
-A naive (but perhaps correct?) way of doing this is to put the locale into the path to the resource, [[like this|https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#L5R100]].
+A naive (but perhaps correct?) way of doing this is to put the locale into the path to the resource, [[like this|https://github.com/mysociety/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#L5R100]].
 
 # Entire pages
 
-The default implementation allows you to make different versions of the same template, containing the locale code, e.g. [[app/views/help/about.es.rhtml|https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#diff-4]].
+The default implementation allows you to make different versions of the same template, containing the locale code, e.g. [[app/views/help/about.es.rhtml|https://github.com/mysociety/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a#diff-4]].
 
 # Pluralisation
 
@@ -100,7 +100,7 @@ Two options are [[http://iain.nl/2008/09/plugin-translatable_columns/]] and [[ht
 </table>
 
 # Useful Links
-* There's some experiments around these in the [[i18n-seb branch|https://github.com/sebbacon/alaveteli/tree/i18n-seb]] -- see [[this commit|https://github.com/sebbacon/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a]]
+* There's some experiments around these in the [[i18n-seb branch|https://github.com/mysociety/alaveteli/tree/i18n-seb]] -- see [[this commit|https://github.com/mysociety/alaveteli/commit/da59438d573038ff5fa71a88099bef2dae658d5a]]
 * Rowan (from New Zealand, of http://fyi.org.nz) already did a lot of i18n work [[in his fork|https://github.com/wombleton/fyi]] -- hist feedback will be essential.
 * [[series of blog articles about character encodings in Ruby|http://blog.grayproductions.net/categories/character_encodings]]
 * [[core rails i18n implementation|http://guides.rubyonrails.org/i18n.html]]

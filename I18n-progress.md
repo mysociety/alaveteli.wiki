@@ -1,7 +1,7 @@
 # Where we're at
 
 The
-[[i18n-gettext-seb|https://github.com/sebbacon/alaveteli/tree/i18n-gettext-seb]]
+[[i18n-gettext-seb|https://github.com/mysociety/alaveteli/tree/i18n-gettext-seb]]
 branch is the work in progress for i18n of alaveteli using gettext.
 
 Documentation will appear at some point...

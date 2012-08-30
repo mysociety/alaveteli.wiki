@@ -34,7 +34,7 @@ This shows slowness:
     text = e.incoming_message.get_main_body_text (XXX alter to call internal not cache)
     IncomingMessage.remove_quoted_sections(text, "")
 
-wvWare sometimes loops: https://github.com/sebbacon/alaveteli/issues/299
+wvWare sometimes loops: https://github.com/mysociety/alaveteli/issues/299
 pdftk sometimes loops: http://www.whatdotheyknow.com/request/87534/response/234022/attach/7/HC15.pdf
 
 This is slow:

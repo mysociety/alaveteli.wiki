@@ -2,7 +2,7 @@
 
 The logic on how to automatically classify requests over time is
 currently hard-coded in the [[InfoRequest
-model|https://github.com/sebbacon/alaveteli/blob/master/app/models/info_request.rb]].
+model|https://github.com/mysociety/alaveteli/blob/master/app/models/info_request.rb]].
 
 In order to support the different state machines for FOI in [[different jurisdictions|Legislation in different jurisdictions]],
 sooner or later we will probably need a rules engine, rather than

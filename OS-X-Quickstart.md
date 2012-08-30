@@ -79,7 +79,7 @@ As of August 22, 2012 or earlier, you can install `mahoro` in Ruby 1.9.3 on OS X
 
 # Alaveteli
 
-The following is mostly from [INSTALL.md](https://github.com/sebbacon/alaveteli/blob/develop/doc/INSTALL.md).
+The following is mostly from [INSTALL.md](https://github.com/mysociety/alaveteli/blob/develop/doc/INSTALL.md).
 
 ## Configure database
 
@@ -99,7 +99,7 @@ Creates Alaveteli databases and an `foi` user with password `foi`.
 
 We don't want to vendor Rails, as it causes problems locally.
 
-    git clone https://github.com/sebbacon/alaveteli.git
+    git clone https://github.com/mysociety/alaveteli.git
     cd alaveteli
     git submodule init
 

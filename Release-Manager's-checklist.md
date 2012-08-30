@@ -1,4 +1,4 @@
-This is a checklist of things to do in order to make a new release of alaveteli, which involves creating a release branch according to the git flow model, updating translations, and letting various people know. For more details on translation, see [the translation documentation](https://github.com/sebbacon/alaveteli/blob/master/doc/TRANSLATE.md). For more details on git flow, see [this description](http://nvie.com/posts/a-successful-git-branching-model/).
+This is a checklist of things to do in order to make a new release of alaveteli, which involves creating a release branch according to the git flow model, updating translations, and letting various people know. For more details on translation, see [the translation documentation](https://github.com/mysociety/alaveteli/blob/master/doc/TRANSLATE.md). For more details on git flow, see [this description](http://nvie.com/posts/a-successful-git-branching-model/).
 
 The process begins when the develop branch (almost) reflects the desired state of the new release.
 
@@ -25,7 +25,7 @@ The process begins when the develop branch (almost) reflects the desired state o
 * Make sure that all dependent themes (alavetelitheme, adminbootstraptheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
 * Tag all the dependent themes with a use-with-alaveteli-x.x.x tag
 * Download and commit all the current translations to the current release branch
-* Add a description of the release to the [Changes](https://github.com/sebbacon/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch
+* Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch
 * Update the ALAVETELI_VERSION constant in the release branch.
 * Merge the release branch into master
 * Tag that commit on the master branch with the release number

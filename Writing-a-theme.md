@@ -1,1 +1,1 @@
-This documentation has been moved to https://github.com/sebbacon/alaveteli/blob/master/doc/THEMES.md
+This documentation has been moved to https://github.com/mysociety/alaveteli/blob/master/doc/THEMES.md
