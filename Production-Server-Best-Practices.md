@@ -8,7 +8,7 @@ Don't forget to set up the cron jobs as outlined in `INSTALL.md`.  As of October
 
 ## Web server configuration
 
-We recommend running your site behind Apache + Passenger.  Refer to the section in `INSTALL.md` for notes about `PassengerMaxPoolSize`, which you should experiment with to match your available RAM.  It is very unlikely that you'll ever need a pool larger than 6.
+We recommend running your site behind Apache + Passenger.  Refer to the section in `INSTALL.md` for notes about `PassengerMaxPoolSize`, which you should experiment with to match your available RAM.  It is very unlikely that you'll ever need a pool larger than [Passenger's default](http://www.modrails.com/documentation/Users%20guide%20Apache.html#_passengermaxpoolsize_lt_integer_gt) of 6.
 
 It is recommended to run the server behind an http accelerator like Varnish. A [sample varnish VCL is supplied](https://github.com/mysociety/alaveteli/blob/master/config/varnish-alaveteli.vcl).
 
