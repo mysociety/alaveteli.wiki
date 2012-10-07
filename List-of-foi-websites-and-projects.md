@@ -27,7 +27,6 @@
 
 * Czech Republic - http://www.infoprovsechny.cz/ (Aug/Sept 2012) ([theme repo](http://github.com/pepe/ipvtheme))
 * USA
-* Uruguay
 * Argentina - http://saberestuderecho.org.ar/ (Nov/Dec 2012)
 * Canada
 * Ukraine
