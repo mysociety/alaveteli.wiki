@@ -10,7 +10,7 @@
 * [FYI](http://fyi.org.nz/) in New Zealand. Launched 2010 by [Open New Zealand](http://wiki.open.org.nz/Main_Page).  Technically not currently (Nov 2011) using Alaveteli, but a copy of the old WhatDoTheyKnow code; in the process of being migrated.
 * [tuderechoasaber.es](http://tuderechoasaber.es/) in Spain.  Launched March 2012 by [Access Info Europe](http://www.access-info.org/) and [Civio](http://www.civio.es/). ([Article in El Pais](http://politica.elpais.com/politica/2012/03/22/actualidad/1332442382_587760.html)) ([theme repo](https://github.com/dcabo/tuderechoasaber-theme))
 * [Ki Mit Tud](http://kimittud.atlatszo.hu/) in Hungary. Launched May 2012 by [Atlatszo.hu](http://atlatszo.hu/) ([theme repo](https://github.com/Claymanus/kimittud-theme))
-
+* [Qué Sabés?](http://www.quesabes.org) in Uruguay. Launched October 2012 by [DATA](http://www.datauy.org) ([repo](http://github.com/datauy/alaveteli) and [theme](http://github.com/datauy/quesabes-theme))
 ## Request-and-answer websites not using Alaveteli
 
 * [Frag den Staat](https://fragdenstaat.de/) in Germany. Launched 2011 by [Open Knowledge Foundation Deutschland](http://okfn.de/).  Uses [custom open source Django software](https://github.com/stefanw/froide).
