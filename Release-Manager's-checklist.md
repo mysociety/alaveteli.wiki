@@ -31,3 +31,4 @@ The process begins when the develop branch (almost) reflects the desired state o
 * Tag that commit on the master branch with the release number
 * Merge the release back into the develop branch
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) with a link to the Changes file
+* Tweet and/or blog about the new release!
