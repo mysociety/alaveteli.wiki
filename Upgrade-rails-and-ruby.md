@@ -20,4 +20,4 @@ See also [Upgrade to Rails 3 milestone](https://github.com/mysociety/alaveteli/i
  
 # Process for upgrading Ruby
 
-See [Ruby 1.9 support milestone]([https://github.com/mysociety/alaveteli/issues?milestone=19&state=open)
+See [Ruby 1.9 support milestone](https://github.com/mysociety/alaveteli/issues?milestone=19&state=open)
