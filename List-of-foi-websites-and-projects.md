@@ -23,8 +23,8 @@
 * [FOI letter generator](http://www.rcfp.org/foialetter/index.php) in the US. A wizard / tool for helping compose FOI letters, launched 1996.
 * [Spinfo](http://www.spinfo.org.mk/index.php?option=com_wrapper&view=wrapper&Itemid=572&lang=en) in Macedonia, launched 2011. Another wizard / tool to help compose letters.
 * [RocketLawyer](https://www.rocketlawyer.com/secure/interview/new.aspx?id=175&try=1&v=3) in the U.S. - another tool for helping compose FOI letters (paid?)
-# Alaveteli-based under development or consideration
 
+## Alaveteli-based under development or consideration
 * Czech Republic - http://www.infoprovsechny.cz/ (Aug/Sept 2012) ([theme repo](http://github.com/pepe/ipvtheme))
 * USA
 * Argentina - http://saberestuderecho.org.ar/ (Nov/Dec 2012)
