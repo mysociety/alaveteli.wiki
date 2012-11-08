@@ -11,6 +11,9 @@
 * [tuderechoasaber.es](http://tuderechoasaber.es/) in Spain.  Launched March 2012 by [Access Info Europe](http://www.access-info.org/) and [Civio](http://www.civio.es/). ([Article in El Pais](http://politica.elpais.com/politica/2012/03/22/actualidad/1332442382_587760.html)) ([theme repo](https://github.com/dcabo/tuderechoasaber-theme))
 * [Ki Mit Tud](http://kimittud.atlatszo.hu/) in Hungary. Launched May 2012 by [Atlatszo.hu](http://atlatszo.hu/) ([theme repo](https://github.com/Claymanus/kimittud-theme))
 * [Qué Sabés?](http://www.quesabes.org) in Uruguay. Launched October 2012 by [DATA](http://www.datauy.org) ([repo](http://github.com/datauy/alaveteli) and [theme](http://github.com/datauy/quesabes-theme))
+* [Right to Know](http://www.righttoknow.org.au/) in Australia. In public beta Nov 2012 by [OpenAustralia Foundation](http://www.openaustraliafoundation.org.au/) ([theme](https://github.com/openaustralia/alavetelitheme/tree/production))
+* [Informace pro vsechny](http://www.infoprovsechny.cz/) in the Czech Republic. In public beta Nov 2012 ([theme repo](http://github.com/pepe/ipvtheme)) 
+
 ## Request-and-answer websites not using Alaveteli
 
 * [Frag den Staat](https://fragdenstaat.de/) in Germany. Launched 2011 by [Open Knowledge Foundation Deutschland](http://okfn.de/).  Uses [custom open source Django software](https://github.com/stefanw/froide).
@@ -25,7 +28,6 @@
 * [RocketLawyer](https://www.rocketlawyer.com/secure/interview/new.aspx?id=175&try=1&v=3) in the U.S. - another tool for helping compose FOI letters (paid?)
 
 ## Alaveteli-based under development or consideration
-* Czech Republic - http://www.infoprovsechny.cz/ (Aug/Sept 2012) ([theme repo](http://github.com/pepe/ipvtheme))
 * USA
 * Argentina - http://saberestuderecho.org.ar/ (Nov/Dec 2012)
 * Canada
