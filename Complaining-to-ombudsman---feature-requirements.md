@@ -5,10 +5,11 @@ This page is designed to capture functional requirements for allowing users to e
 1. Currently, where a response is overdue the site sends a reminder email to the requester. The proposed new feature is that at this point the requester should be able to press a button to "Let the [name of the appropriate regulator] know that [name the public authority] has not responded to this request on time."
 1. The feature should not exist for requests made to authorities that are not subject to such regulation (e.g. in the UK bodies not subject to FOI appear on the site). 
 1. Pressing the button would display a standardised email (that the user cannot edit) and an option to press "send" or "cancel".
+1. The email would go to the regulator cc the public authority and would appear on the thread just as with all other correspondence
 1. The email would include a link to the request in question.
 1. The feature would not be available if the request was hidden.
-1. The feature should only be available if the current request status is awaiting_response
-1. Sending the email should trigger a change of status to a new status called "[name of regulator] has been told that [name of authority] are late in providing a full response to this request."
+1. The feature should only be available if the current request status is awaiting_response_
+1. Sending the email should trigger a change of status to a new status called "the regulator has been informed that this request is overdue"
 1. All correspondence from the regulator should appear on the thread using a different background colour to that used for correspondence from the requester and that used for correspondence from the public authority.
 1. The requester should be allowed to correspond with the regulator once the regulator responds (or if the regulator fails to respond within twenty working days)
 
@@ -18,7 +19,7 @@ This page is designed to capture functional requirements for allowing users to e
 1. The feature should not be available if the request status is any of the following: not_foi, vexatious, error_message, user_withdrawn.
 1. The feature should not exist for requests made to authorities tagged "[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)", these bodies are not subject to FOI.
 1. The feature should not be available if the request was hidden.
-1. Sending the email should trigger a change of status to a new status called "awaiting a decision from the [name of regulator]".
+1. Sending the email should trigger a change of status to a new status called "waiting for a decision from the regulator".
 1. All correspondence from the regulator should appear on the thread using a different background colour to that used for correspondence from the requester and that used for correspondence from the public authority.
 1. The requester should be allowed to correspond with the regulator on the request thread from this point forward.
 
