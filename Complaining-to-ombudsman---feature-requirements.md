@@ -15,7 +15,7 @@ Page to capture functional requirements for allowing users to escalate a complai
 ##Feature 2 - following an internal review
 1. The feature should only be available where the request has already gone through the 'awaiting internal review status' and where the request is not currently awaiting classification.
 1.  ...
-1. The feature should not exist for requests made to authorities tagged "foi_no", these bodies are not formally subject to FOI.
+1. The feature should not exist for requests made to authorities tagged "[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)", these bodies are not subject to FOI.
 1. The ICO's email address is: casework@ico.gov.uk
 
 ##Technicalities that we may not want to address
