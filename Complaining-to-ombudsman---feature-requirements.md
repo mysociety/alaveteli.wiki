@@ -4,9 +4,8 @@ Placeholder to capture functional requirements for allowing users to escalate a 
 
 ## Feature 1 - overdue requests
 1. Currently, where a response is overdue the site sends a reminder email to the requester. The proposed new feature is that at this point the requester should be able to press a button to "Let the [name of regulator] know that [name the public authority] has not responded in time. 
-1. In most cases the name of regulator would be the Information Commissioner but this would not apply in cases where the body was covered by the Freedom of Information (Scotland) Act 2002. All or almost all of these bodies are tagged with "[Scotland](http://www.whatdotheyknow.com/body/list/scotland)".
-1. The feature should not exist for requests made to authorities tagged "[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)", these bodies are not formally subject to FOI.
-1. Schools sometimes get longer to deal with FOI requests but the code should not seek to deal with the full complexity of the rules.
+1. In most cases the name of regulator would be the Information Commissioner's Office. Some bodies are covered by the Freedom of Information (Scotland) Act 2002 and regulated by the Scottish Information Commissioner. All or almost all of these bodies are tagged with "[Scotland](http://www.whatdotheyknow.com/body/list/scotland)".
+1. The feature should not exist for requests made to authorities tagged "[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)", these bodies are not subject to FOI.
 1. Pressing the button would display a standardised email (that the user cannot edit) and an option to press "send" or "cancel".
 1. The email would include a link to the request in question.
 1. The ICO's email address is: casework@ico.gov.uk
@@ -18,3 +17,7 @@ Placeholder to capture functional requirements for allowing users to escalate a 
 1.  ...
 1. The feature should not exist for requests made to authorities tagged "foi_no", these bodies are not formally subject to FOI.
 1. The ICO's email address is: casework@ico.gov.uk
+
+##Technicalities that we may not want to address
+1. Schools sometimes get longer than twenty working days to deal with FOI requests.
+2. You cannot appeal to the Scottish Information Commissioner in [certain exceptional cases](if your original request was to a procurator fiscal, in some cases, the Lord Advocate, or the Scottish Information Commissioner herself.)
