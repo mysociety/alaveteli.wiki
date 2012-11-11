@@ -7,21 +7,12 @@ Page to capture functional requirements for allowing users to escalate a complai
 1. Pressing the button would display a standardised email (that the user cannot edit) and an option to press "send" or "cancel".
 1. The email would include a link to the request in question.
 1. The feature would not be available if the request was hidden.
-1. The feature should not be available if the request status is any of the following:
-
-*not_foi
-*vexatious
-*error_message
-*user_withdrawn
+1. The feature should not be available if the request status is any of the following: not_foi, vexatious, error_message, user_withdrawn.
 1. Sending the email should trigger a change of status to a new status called "[name of regulator] has been told that [name of authority] are late in providing a full response to this request.
 
 ##Feature 2 - appealing to the regulator following an internal review
-1. The feature should not be available unless the request is in or has already gone through the 'awaiting internal review status'.
-1. The feature should not be available if the request status is any of the following:
-* 'not_foi'
-* 'vexatious'
-* 'error_message'
-* 'user_withdrawn'
+1. The feature should not be available unless the request is in or has already gone through the 'awaitinginternal review status'.
+1. The feature should not be available if the request status is any of the following: not_foi, vexatious, error_message, user_withdrawn.
 1. The feature should not exist for requests made to authorities tagged "[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)", these bodies are not subject to FOI.
 1. The feature should not be available if the request was hidden.
 
