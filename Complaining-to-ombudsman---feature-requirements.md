@@ -1,6 +1,5 @@
 ## Introduction
 Page to capture functional requirements for allowing users to escalate a complaint to an information rights regulator (eg the UK Information Commissioner, Scottish Information Commissioner in Scotland).
-----
 
 ## Feature 1 - overdue requests
 1. Currently, where a response is overdue the site sends a reminder email to the requester. The proposed new feature is that at this point the requester should be able to press a button to "Let the [name of regulator] know that [name the public authority] has not responded in time. 
