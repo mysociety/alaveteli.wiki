@@ -1,4 +1,4 @@
-##Information 
+##Introduction
 Page to capture functional requirements for allowing users to escalate a complaint to an information rights regulator (eg the UK Information Commissioner, Scottish Information Commissioner in Scotland).
 ----
 
