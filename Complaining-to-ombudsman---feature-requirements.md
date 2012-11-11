@@ -2,15 +2,25 @@
 Page to capture functional requirements for allowing users to escalate a complaint to an information rights regulator (eg the UK Information Commissioner, Scottish Information Commissioner in Scotland).
 
 ## Feature 1 - overdue requests
-1. Currently, where a response is overdue the site sends a reminder email to the requester. The proposed new feature is that at this point the requester should be able to press a button to "Let the [name of the appropriate regulator] know that [name the public authority] has not responded in time. 
+1. Currently, where a response is overdue the site sends a reminder email to the requester. The proposed new feature is that at this point the requester should be able to press a button to "Let the [name of the appropriate regulator] know that [name the public authority] has not responded to this request on time."
 1. The feature should not exist for requests made to authorities tagged "[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)", these bodies are not subject to FOI. This is currently a tag used on WhatDoTheyKnow.  Other countries may use a different tag.
 1. Pressing the button would display a standardised email (that the user cannot edit) and an option to press "send" or "cancel".
 1. The email would include a link to the request in question.
-1. The feature would not be available if the request was hidden
+1. The feature would not be available if the request was hidden.
+1. The feature should not be available if the request status is any of the following:
+* 'not_foi'
+* 'vexatious'
+* 'error_message'
+* 'user_withdrawn'
 1. Sending the email should trigger a change of status to a new status called "[name of regulator] has been told that [name of authority] are late in providing a full response to this request.
 
-##Feature 2 - appealing to the ICO following an internal review
-1. The feature should only be available where the request has already gone through the 'awaiting internal review status' and where the request is not currently awaiting classification.
+##Feature 2 - appealing to the regulator following an internal review
+1. The feature should not be available unless the request is in or has already gone through the 'awaiting internal review status'.
+1. The feature should not be available if the request status is any of the following:
+* 'not_foi'
+* 'vexatious'
+* 'error_message'
+* 'user_withdrawn'
 1. The feature should not exist for requests made to authorities tagged "[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)", these bodies are not subject to FOI.
 1. The feature should not be available if the request was hidden.
 
