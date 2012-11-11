@@ -1,5 +1,4 @@
 Page to capture functional requirements for allowing users to escalate a complaint to an information rights regulator (eg the UK Information Commissioner, Scottish Information Commissioner in Scotland).
-
 ----
 
 ## Feature 1 - overdue requests
@@ -8,14 +7,16 @@ Page to capture functional requirements for allowing users to escalate a complai
 1. The feature should not exist for requests made to authorities tagged "[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)", these bodies are not subject to FOI.
 1. Pressing the button would display a standardised email (that the user cannot edit) and an option to press "send" or "cancel".
 1. The email would include a link to the request in question.
+1. The feature would not be available if the request was hidden
 1. The ICO's email address is: casework@ico.gov.uk
 1. Sending the email should trigger a change of status to a new status called "The [name of regulator] has been told that [name of authority] are late in providing a full response to this request.
 
 
-##Feature 2 - following an internal review
+##Feature 2 - appealing to the ICO following an internal review
 1. The feature should only be available where the request has already gone through the 'awaiting internal review status' and where the request is not currently awaiting classification.
-1.  ...
+1. 
 1. The feature should not exist for requests made to authorities tagged "[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)", these bodies are not subject to FOI.
+The feature would not be available if the request was hidden
 1. The ICO's email address is: casework@ico.gov.uk
 
 ##Technicalities that we may not want to address
