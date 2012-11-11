@@ -20,7 +20,7 @@ This page is designed to capture functional requirements for allowing users to e
 1. The feature should not be available if the request was hidden.
 1. Sending the email should trigger a change of status to a new status called "awaiting a decision from the [name of regulator]".
 1. All correspondence from the regulator should appear on the thread using a different background colour to that used for correspondence from the requester and that used for correspondence from the public authority.
-1. The requester should be allowed to correspond with the regulator from this point forward.
+1. The requester should be allowed to correspond with the regulator on the request thread from this point forward.
 
 ##UK specific issues
 1. In most cases in the UK the name of regulator would be the Information Commissioner's Office. Some bodies are covered by the Freedom of Information (Scotland) Act 2002 and regulated by the Scottish Information Commissioner. All or almost all of these bodies are tagged with "[Scotland](http://www.whatdotheyknow.com/body/list/scotland)".
