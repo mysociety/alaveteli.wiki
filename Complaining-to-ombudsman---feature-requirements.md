@@ -1,4 +1,4 @@
-Placeholder to capture functional requirements for allowing users to escalate a complaint to an ombudsman (eg the Information Commissioner in the UK).
+Page to capture functional requirements for allowing users to escalate a complaint to an information rights regulator (eg the UK Information Commissioner, Scottish Information Commissioner in Scotland).
 
 ----
 
@@ -20,4 +20,4 @@ Placeholder to capture functional requirements for allowing users to escalate a 
 
 ##Technicalities that we may not want to address
 1. Schools sometimes get longer than twenty working days to deal with FOI requests.
-2. You cannot appeal to the Scottish Information Commissioner in [certain exceptional cases](if your original request was to a procurator fiscal, in some cases, the Lord Advocate, or the Scottish Information Commissioner herself.)
+2. You cannot appeal to the Scottish Information Commissioner in [certain exceptional cases](if your request was to [a procurator fiscal](http://www.whatdotheyknow.com/body/crown_office_and_procurator_fiscal_scotland), in some cases, the Lord Advocate, or the Scottish Information Commissioner herself.)
