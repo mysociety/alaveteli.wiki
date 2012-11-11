@@ -1,0 +1,1 @@
+Placeholder to capture functional requirements for allowing users to escalate a complaint to an ombudsman (eg the Information Commissioner in the UK).
