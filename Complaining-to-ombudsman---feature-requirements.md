@@ -1,7 +1,7 @@
 ## Introduction
 This page is designed to capture functional requirements for allowing users to escalate a complaint to an information rights regulator (e.g. the UK Information Commissioner, Scottish Information Commissioner in Scotland).
 
-## Feature 1 - overdue requests
+## Feature 1 - letting the regulator know about overdue requests
 1. Currently, where a response is overdue the site sends a reminder email to the requester. The proposed new feature is that at this point the requester should be able to press a button to "Let the [name of the appropriate regulator] know that [name the public authority] has not responded to this request on time."
 1. The feature should not exist for requests made to authorities that are not subject to such regulation (e.g. in the UK bodies not subject to FOI appear on the site). 
 1. Pressing the button would display a standardised email (that the user cannot edit) and an option to press "send" or "cancel".
@@ -26,9 +26,10 @@ This page is designed to capture functional requirements for allowing users to e
 1. In most cases in the UK the name of regulator would be the Information Commissioner's Office. Some bodies are covered by the Freedom of Information (Scotland) Act 2002 and regulated by the Scottish Information Commissioner. All or almost all of these bodies are tagged with "[Scotland](http://www.whatdotheyknow.com/body/list/scotland)".
 1. "[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)", is the tag used on WhatDoTheyKnow for bodies not subject to FOI. Other Alaveteli sites may use a different tag.
 1. The ICO's email address for complaints is: casework@ico.gov.uk.
+1. The Scottish Information Commissioner's email address is: enquiries@itspublicknowledge.info.
 
 ##General technicalities that we may not want to address
-1. 1. Some requests will have "gone_postal" meaning the regulator cannot see the full correspondence trail.
+1. Some requests will have "gone_postal" meaning the regulator cannot see the full correspondence trail.
 
 ##UK Technicalities that we may not want to address
 1. Schools sometimes get longer than twenty working days to deal with FOI requests.
