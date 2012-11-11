@@ -8,7 +8,7 @@ This page is designed to capture functional requirements for allowing users to e
 1. The email would include a link to the request in question.
 1. The feature would not be available if the request was hidden.
 1. The feature should only be available if the current request status is awaiting_response
-1. Sending the email should trigger a change of status to a new status called "[name of regulator] has been told that [name of authority] are late in providing a full response to this request.
+1. Sending the email should trigger a change of status to a new status called "[name of regulator] has been told that [name of authority] are late in providing a full response to this request."
 1. All correspondence from the regulator should appear on the thread using a different background colour to that used for correspondence from the requester and that used for correspondence from the public authority.
 1. The requester should be allowed to correspond with the regulator once the regulator responds (or if the regulator fails to respond within twenty working days)
 
