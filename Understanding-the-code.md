@@ -1,4 +1,4 @@
-This guided tour should be read in parallel with the the schema for the Rails models at the bottom of this page, generated from the code on 23 Nov 2010 using [[Railroad|http://railroad.rubyforge.org/]].
+This guided tour should be read in parallel with the the schema for the Rails models at the bottom of this page, generated from the code on 19 Dec 2012 using [[Railroad|http://railroad.rubyforge.org/]] (with command railroad -M | dot -Tpng > railsmodels.png).
 
 The main entity is InfoRequest, which represents a request for information by a User to a PublicBody.  A new InfoRequest results in an initial OutgoingMessage, which represents the initial email.
 
