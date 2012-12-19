@@ -2,14 +2,17 @@
 
 ## Alaveteli-based
 
-* [WhatDoTheyKnow?](http://whatdotheyknow.com): United Kingdom.  Launched in 2008 by [mySociety](http://mysociety.org).  Origin of the Alaveteli software.
-* [AskTheEu](http://asktheeu.org): European Union.  Launched 2011 by [Access Info Europe](http://accessinfo.org).
-* [InformataZyrtare](http://informatazyrtare.org): Kosovo.  Launched 2011 by [FLOSS Kosovo] (http://www.flossk.org/).
+* [WhatDoTheyKnow?](http://whatdotheyknow.com): United Kingdom.  Launched in 2008 by [mySociety](http://mysociety.org).  Origin of the Alaveteli software. ([theme repo](http://github.com/mysociety/whatdotheyknow-theme))
+* [AskTheEu](http://asktheeu.org): European Union.  Launched 2011 by [Access Info Europe](http://accessinfo.org) ([theme repo](https://github.com/dcabo/asktheeu-theme)).
+* [InformataZyrtare](http://informatazyrtare.org): Kosovo.  Launched 2011 by [FLOSS Kosovo] (http://www.flossk.org/) ([theme repo](https://github.com/sebbacon/informatazyrtare-theme)).
 * [Queremos Saber](http://queremossaber.org.br): Brazil.  Launched 2011 by [Open Knowledge Foundation Brazil](http://wiki.okfn.org/Chapter/Brazil/queremossaber) ([BBC article](http://www.bbc.co.uk/news/world-latin-america-16292843))
 * [PravoDaZnam](http://www.pravodaznam.ba/): Bosnia.  Launched 2012 (?)
 * [FYI](http://fyi.org.nz/) in New Zealand. Launched 2010 by [Open New Zealand](http://wiki.open.org.nz/Main_Page).  Technically not currently (Nov 2011) using Alaveteli, but a copy of the old WhatDoTheyKnow code; in the process of being migrated.
-* [tuderechoasaber.es](http://tuderechoasaber.es/) in Spain.  Launched March 2012 by [Access Info Europe](http://www.access-info.org/) and [Civio](http://www.civio.es/). ([Article in El Pais](http://politica.elpais.com/politica/2012/03/22/actualidad/1332442382_587760.html))
-* [Ki Mit Tud](http://kimittud.atlatszo.hu/) in Hungary. Launched May 2012 by [Atlatszo.hu](http://atlatszo.hu/)
+* [tuderechoasaber.es](http://tuderechoasaber.es/) in Spain.  Launched March 2012 by [Access Info Europe](http://www.access-info.org/) and [Civio](http://www.civio.es/). ([Article in El Pais](http://politica.elpais.com/politica/2012/03/22/actualidad/1332442382_587760.html)) ([theme repo](https://github.com/dcabo/tuderechoasaber-theme))
+* [Ki Mit Tud](http://kimittud.atlatszo.hu/) in Hungary. Launched May 2012 by [Atlatszo.hu](http://atlatszo.hu/) ([theme repo](https://github.com/Claymanus/kimittud-theme))
+* [Qué Sabés?](http://www.quesabes.org) in Uruguay. Launched October 2012 by [DATA](http://www.datauy.org) ([repo](http://github.com/datauy/alaveteli) and [theme](http://github.com/datauy/quesabes-theme))
+* [Right to Know](http://www.righttoknow.org.au/) in Australia. In public beta Nov 2012 by [OpenAustralia Foundation](http://www.openaustraliafoundation.org.au/) ([theme](https://github.com/openaustralia/alavetelitheme/tree/production))
+* [Informace pro vsechny](http://www.infoprovsechny.cz/) in the Czech Republic. In public beta Nov 2012 ([theme repo](http://github.com/pepe/ipvtheme)) 
 
 ## Request-and-answer websites not using Alaveteli
 
@@ -20,14 +23,12 @@
 * [Portal de Transparencia IAIP](http://www.iaip.gob.hn/index.php?option=com_wrapper&view=wrapper&Itemid=297) is the official website of the Honduras information commission.
 
 ## Other FOI-related tools
-[FOI letter generator](http://www.rcfp.org/foialetter/index.php) in the US. A wizard / tool for helping compose FOI letters, launched 1996.
-[Spinfo](http://www.spinfo.org.mk/index.php?option=com_wrapper&view=wrapper&Itemid=572&lang=en) in Macedonia, launched 2011. Another wizard / tool to help compose letters.
+* [FOI letter generator](http://www.rcfp.org/foialetter/index.php) in the US. A wizard / tool for helping compose FOI letters, launched 1996.
+* [Spinfo](http://www.spinfo.org.mk/index.php?option=com_wrapper&view=wrapper&Itemid=572&lang=en) in Macedonia, launched 2011. Another wizard / tool to help compose letters.
+* [RocketLawyer](https://www.rocketlawyer.com/secure/interview/new.aspx?id=175&try=1&v=3) in the U.S. - another tool for helping compose FOI letters (paid?)
 
-# Alaveteli-based under development or consideration
-
-* Czech Republic - http://www.infoprovsechny.cz/ (Aug/Sept 2012)
+## Alaveteli-based under development or consideration
 * USA
-* Uruguay
 * Argentina - http://saberestuderecho.org.ar/ (Nov/Dec 2012)
 * Canada
 * Ukraine

@@ -103,7 +103,7 @@ This includes everything from inadvertently revealed personal data such as perso
  * Find out why they want their name removing
  * Explain that the site is a permanent archive, and it's hard to remove things from the Internet once posted
  * Find examples of valuable requests they've made, to show why we want to keep it
- * Explain technical difficultings of removal (if relevant)
+ * Explain technical difficulties of removal (if relevant)
 * With persistent requests, consider changing their account name to abbreviate their first name to an initial, as this won't confuse existing requests too much.  Where there are grounds of personal safety, name should be removed and replaced with suitable redaction text.
 * Where redaction is hard (e.g. removing a scanned signature from a PDF, ask them to resend their response with redaction in place.  This has a benefit of training them not to do this in the future, which is a good thing.
 * Where redactions take place, it is advisable to add an annotation to the request

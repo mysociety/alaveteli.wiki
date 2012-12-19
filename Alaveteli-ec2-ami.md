@@ -2,7 +2,7 @@ We try to maintain an up-to-date, out-of-the-box version of the software as an A
 
 This means you can use Amazon's EC2 service to get started very quickly with hosting the software.  For new users, you can get a "micro" EC2 instance [free for a year](http://aws.amazon.com/free/).  However, you should note that a micro instance will only be suitable for running the lowest-traffic of sites; and there are cheaper hosting options than EC2's larger instances.
 
-The id of the most recent AMI is `ami-b7822ede` (in the US-East (Virginia) region).  To get started with EC2, follow one of the many online tutorials, such as [this one](http://paulstamatiou.com/how-to-getting-started-with-amazon-ec2).  We provide one such brief tutorial below.  (Note that you won't necessarily need a static IP address to start with; they cost you (a tiny amount of) money).
+The id of the most recent AMI is `ami-4d0ebc24` (in the US-East (Virginia) region).  To get started with EC2, follow one of the many online tutorials, such as [this one](http://paulstamatiou.com/how-to-getting-started-with-amazon-ec2).  We provide one such brief tutorial below.  (Note that you won't necessarily need a static IP address to start with; they cost you (a tiny amount of) money).
 
 Once you have set up and started an instance, you can log in as user `ubuntu`.  The software is owned by a user `alaveteli` and lives in `/home/alaveteli/alaveteli/`.  It is set up following the "develop" branch, which means it's the latest, bleeding-edge code (and may contain bugs!) If you want to upgrade to the latest stable version of Alaveteli, you should:
 

@@ -14,7 +14,7 @@ The process begins when the develop branch (almost) reflects the desired state o
 * You should also commit these translations to a hotfix for the previous version, so they are preserved against the last known good msgids
 * Regenerate the POT file and individual PO files for each language, using bundle exec rake gettext:store_model_attributes, followed by bundle exec rake gettext:find
 * Reupload (tx push -s -t) the POT and PO files to Transifex from the current release branch 
-* Re-pull from Transifex to remove the fuzzy strings from the local PO files
+* Re-pull from Transifex to remove the fuzzy strings from the local PO files and commit
 * Create the release branch from the develop branch - call it 'release/[release number]' 
 * Rename the current "Release N" milestone to "Release [release number]" and move any open issues to a new "Release N". 
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
@@ -31,3 +31,4 @@ The process begins when the develop branch (almost) reflects the desired state o
 * Tag that commit on the master branch with the release number
 * Merge the release back into the develop branch
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) with a link to the Changes file
+* Tweet and/or blog about the new release!

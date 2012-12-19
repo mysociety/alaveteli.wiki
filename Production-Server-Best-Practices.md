@@ -8,7 +8,7 @@ Don't forget to set up the cron jobs as outlined in `INSTALL.md`.  As of October
 
 ## Web server configuration
 
-We recommend running your site behind Apache + Passenger.  Refer to the section in `INSTALL.md` for notes about `PassengerMaxPoolSize`, which you should experiment with to match your available RAM.  It is very unlikely that you'll ever need a pool larger than 6.
+We recommend running your site behind Apache + Passenger.  Refer to the section in `INSTALL.md` for notes about `PassengerMaxPoolSize`, which you should experiment with to match your available RAM.  It is very unlikely that you'll ever need a pool larger than [Passenger's default](http://www.modrails.com/documentation/Users%20guide%20Apache.html#_passengermaxpoolsize_lt_integer_gt) of 6.
 
 It is recommended to run the server behind an http accelerator like Varnish. A [sample varnish VCL is supplied](https://github.com/mysociety/alaveteli/blob/master/config/varnish-alaveteli.vcl).
 
@@ -32,7 +32,7 @@ Application-specific email configuration for exim is covered in `doc/INSTALL-exi
 On a live server, you should also consider the following, to increase the deliverability of your email:
 
 * Set up [SPF records](http://www.openspf.org/) for your domain
-* Set up [feedback loops](http://en.wikipedia.org/wiki/Feedback_loop_(email)#Feedback_loop_links_for_some_email_providers) with the main email providers (Hotmail and Yahoo! are recommended)
+* Set up <a href="http://en.wikipedia.org/wiki/Feedback_loop_(email)#Feedback_loop_links_for_some_email_providers">feedback loops</a> with the main email providers (Hotmail and Yahoo! are recommended)
 * Especially if deploying from Amazon EC2, use an external SMTP relay for sending outgoing mail.  See [[Alaveteli EC2 AMI]] for more suggestions.
 
 ## Backup
