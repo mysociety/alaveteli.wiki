@@ -173,7 +173,7 @@ Perhaps you would like a new usability-related feature not in Alaveteli already,
 
 Perhaps you've found an area relating to translations that Alaveteli doesn't yet support fully (for example, we've not yet needed to implement a site with a language written right-to-left).  
 
-Perhaps your jurisdiction *requires* a new feature not in Alaveteli -- for example, it may need a user to pay a fee to make requests.
+Perhaps your jurisdiction *requires* a new feature not in Alaveteli -- for example, users may need to send extra information with their requests.
 
 In these cases, you will need to get your tech person (or some other software developer) to make these changes for you.  This can be time consuming; new software development, testing, and deployment is often complex.  You should get expert advice on the amount of extra time this will require.  Typically, changes like these could add between one and three months onto the project schedule.
 
