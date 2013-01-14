@@ -18,7 +18,7 @@ See also [Upgrade to Rails 3 milestone](https://github.com/mysociety/alaveteli/i
 * see http://www.arctickiwi.com/blog/upgrading-our-ror-app-to-rails-3
 * and http://www.arctickiwi.com/blog/upgrading-to-rspec-2-with-ruby-on-rails-3
 
-## Major tasks
+## Backporting
 
 This is a list of major pain points encountered during the Rails 3 spike. We're hoping to backport fixes for these onto the Rails 2 version of Alaveteli to make the upgrade a bit smoother.
 
