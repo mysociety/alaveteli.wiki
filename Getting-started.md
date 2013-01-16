@@ -1,6 +1,6 @@
 This guide is aimed at people who are thinking about setting up their own Alaveteli website in a new jurisdiction.
 
-For inspiration, take a look at some of the existing Alaveteli websites, like [tuderechoasaber.es](http://tuderechoasaber.es) (Spain), [AskTheEU](http://asktheeu.org) (EU), or [WhatDoTheyKnow](http://www.whatdotheyknow.com) (UK).  These sites all use the Alaveteli software, plus their own custom themes installed on top to make them look different. You don't even need to make a custom theme to get started.  You can have a website that looks like [the test website](http://test.alaveteli.org) and simply drop in your own logo.
+For inspiration, take a look at some of the existing Alaveteli websites, like [tuderechoasaber.es](http://tuderechoasaber.es) (Spain), [AskTheEU](http://asktheeu.org) (EU), or [WhatDoTheyKnow](http://www.whatdotheyknow.com) (UK).  These sites all use the Alaveteli software, plus their own custom themes installed on top to make them look different. You don't even need to make a custom theme to get started.  You can have a website that looks like [the demo website](http://demo.alaveteli.org) and simply drop in your own logo.
 
 The process of getting your own Alaveteli website up and running could take anywhere from 1 day to 3 months, depending on the scale of your ambition for customising the software, your access to technical skills, and your available time.  You can get a feeling for how things might turn out by reading [how an Alaveteli was set up in Spain](http://www.alaveteli.org/2012/04/a-right-to-know-site-for-spain/) (remember that this was with an experienced developer in charge).  You will also need to think about how you will run the website; a successful Alaveteli requires lots of ongoing effort to moderate and publicise (see Step 6 and Step 7, below).
 
@@ -60,7 +60,7 @@ This has the added advantage that you can use our preconfigured
 
 You'll need to understand how the website works.  Until your own copy
 is available, you can try the copy running on the
-[[test server|http://test.alaveteli.org]] (though note this isn't
+[[demo server|http://demo.alaveteli.org]] (though note this isn't
 guaranteed to be available or working).
 
 Right now we don't have a guide book, so you'll just have to explore on
@@ -113,7 +113,7 @@ your project with a new blog post.
 ## Branding and theming
 Next, think about the visual identity.  At a minimum, you should
 probably replace the default Alaveteli logo that you can see at the
-top left of http://test.alaveteli.org.  It's also easy to change the
+top left of http://demo.alaveteli.org.  It's also easy to change the
 colour scheme.  
 
 If you have a bit more budget and time, you can rework the design
