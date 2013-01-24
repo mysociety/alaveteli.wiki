@@ -34,8 +34,9 @@ How to add i18n strings to the source. Please also see [[Marking up text for tra
 * Simple strings: ```<% = _("String to translate") %>```
 * Strings that include variables: give the translator a hand by inserting strings that can be interpolated, so the variable has meaning.  For example, ```<%= "Nothing found for '" + h(@query) + "'" %>``` might become ```<%= _("Nothing found for '{{search_terms}}'", :search_terms => h(@query)) %>```
 * Strings containing numbers:  ```<%= n_('%d request', '%d requests', @quantity) % @quantity %> ```
-* We allow some inline HTML where it helps with meaningful context, e.g. ```_('<a href="{{browse_url}}">Browse all</a> or <a href="{{add_url}}">ask us to add it</a>.', 
-:browse_url => @browse_url, :add_url => @add_url) ```
+* We allow some inline HTML where it helps with meaningful context, e.g. 
+```_('<a href="{{browse_url}}">Browse all</a> or <a href="{{add_url}}">ask us to add it</a>.', 
+      :browse_url => @browse_url, :add_url => @add_url) ```
 
 Similar rules can apply to strings in the python source code, as long as you import ```_```, ```n_```, etc.
 
