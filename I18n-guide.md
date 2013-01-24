@@ -37,7 +37,8 @@ How to add i18n strings to the source. Please also see [[Marking up text for tra
 * We allow some inline HTML where it helps with meaningful context, e.g. 
 
 ```
-_('<a href="{{browse_url}}">Browse all</a> or <a href="{{add_url}}">ask us to add it</a>.', :browse_url => @browse_url, :add_url => @add_url)
+_('<a href="{{browse_url}}">Browse all</a> or <a href="{{add_url}}">ask us to add it</a>.', 
+   :browse_url => @browse_url, :add_url => @add_url)
 ```
 
 Similar rules can apply to strings in the python source code, as long as you import ```_```, ```n_```, etc.
