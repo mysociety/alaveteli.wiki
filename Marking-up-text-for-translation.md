@@ -22,7 +22,10 @@ There's often a way to force each string to be considered unique, either by usin
 ## Fill your code to bursting with comments that explain CONTEXT of a translatable string 
 ...pretty much every one of them, even when it appears to be bloody obvious to you. No, really. These comments need to be in a format that will be copied over to the translation file. Your translators may or may not have access to the source code; even if they do, they may well not understand it, at all. On the other hand, their default translation interface will include any comments contained in the translation file. 
 I once saw the phrase "Print Options" translated (quite reasonably) into many languages as though it meant "Options for printing", but examining the source code revealed that it actually meant "Print out the list of options". That label will be unhelpful and meaningless in many of the localised versions of that particular application. I regularly see things like "%s by %s" for translation, but I need to know what each %s represents to be able to do it properly. 
+
+
 The clarifying comment should definitely explain what any variables represent that will be inserted into the string; can usefully include info on what page/screen/dialog the string appears in; say what the words in it refer to; whether it's a label on a button, a clickable link, a title, an instruction to the user, or whatever. 
+
 The format for a comment that will be visible to translators in Alaveteli is `# TRANSLATORS: here is the comment`. It should be placed directly before the translated string. 
 ## Consider plurals carefully 
 Definitely don't hard-code a singular/plural. n=1 ? _("page") : _("pages") is all wrong. (See "concatenating strings" above). 
