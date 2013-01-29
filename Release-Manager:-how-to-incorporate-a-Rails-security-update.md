@@ -2,6 +2,9 @@ The 2-3-stable branch of Rails will currently be updated with critical security 
 
 
 [1] https://groups.google.com/forum/?hl=en&fromgroups=#!topic/rubyonrails-security/G4TTUDDYbNA
+
 [2] https://github.com/mysociety/rails
+
 [3] https://github.com/rails/rails
+
 [4] https://github.com/mysociety/rails/tree/staging
