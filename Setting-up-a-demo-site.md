@@ -1,3 +1,5 @@
+The following are brief instructions to get a demo site up quickly for your jurisdiction.
+
 ## Launch an EC2 instance
 
 *From [mySociety's EC2 AMI guide](https://github.com/mysociety/alaveteli/wiki/Alaveteli-ec2-ami)*
