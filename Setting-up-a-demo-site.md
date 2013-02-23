@@ -50,7 +50,7 @@ You should be able to access your website at e.g. `ec2-XX-XXX-XXX-XXX.compute-1.
 
 The lowercase, accentless versions of the names of public bodies must be unique.
 
-## Hide existing requests
+## Hide default requests
 
 * Go to `http://ec2-XX-XXX-XXX-XXX.compute-1.amazonaws.com/en/admin/request/list`
 * Click on each request
