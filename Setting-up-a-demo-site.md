@@ -18,7 +18,7 @@ For a production website, you need to open port 25 for email.
 * Click the "Community AMIs" tab
 * Select "64-bit" in the "Viewing:" select list and search for "ami-4d0ebc24"
 * Click "Select" once the AMI is found
-* Select your "Instance Type:"
+* Select your "Instance Type:" (medium is recommended for performance)
 * Click "Continue" repeatedly
 * Click "Launch"
 
