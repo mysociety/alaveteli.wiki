@@ -1,4 +1,4 @@
-The following are brief instructions to get a demo site up quickly for your jurisdiction.
+The following are brief instructions to get a demo site up quickly for your jurisdiction, in your language, with your public bodies, and without major security issues.
 
 ## Launch an EC2 instance
 
