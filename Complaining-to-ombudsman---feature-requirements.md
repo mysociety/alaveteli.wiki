@@ -37,4 +37,5 @@ This page is designed to capture functional requirements for allowing users to e
 1. You cannot appeal to the Scottish Information Commissioner in [certain exceptional cases](if your request was to [a procurator fiscal](http://www.whatdotheyknow.com/body/crown_office_and_procurator_fiscal_scotland), in some cases, the Lord Advocate, or the Scottish Information Commissioner herself.)
 
 ## References
-1. #703 (alaveteli), mysociety/whatdotheyknow-theme/issues/#17 (WDTK-specific)
+1. https://github.com/mysociety/alaveteli/issues/703
+1. https://github.com/mysociety/whatdotheyknow-theme/issues/17
