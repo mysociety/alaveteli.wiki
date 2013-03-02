@@ -35,3 +35,6 @@ This page is designed to capture functional requirements for allowing users to e
 ##UK Technicalities that we may not want to address
 1. Schools sometimes get longer than twenty working days to deal with FOI requests.
 1. You cannot appeal to the Scottish Information Commissioner in [certain exceptional cases](if your request was to [a procurator fiscal](http://www.whatdotheyknow.com/body/crown_office_and_procurator_fiscal_scotland), in some cases, the Lord Advocate, or the Scottish Information Commissioner herself.)
+
+## References
+1. #703 (alaveteli), mysociety/whatdotheyknow-theme/issues/#17 (WDTK-specific)
