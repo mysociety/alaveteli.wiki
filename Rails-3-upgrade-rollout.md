@@ -11,5 +11,6 @@
     1. Switch back to the wdtk-pre-0.10 branch
     1. Bring the site up again
 1. If a catastrophic problem is discovered *that doesn't affect the integrity of data in the database*:
+    1. Bring down the site with `mysociety vhost stop www.whatdotheyknow.com`
     1. Change the secret token to invalidate session cookies
     1. Switch back to the wdtk-pre-0.10 branch
