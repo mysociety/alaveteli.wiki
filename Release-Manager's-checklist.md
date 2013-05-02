@@ -12,6 +12,7 @@ The process begins when the develop branch (almost) reflects the desired state o
 
 * Download (tx pull -a -f) the current translations
 * Convert the translations to a standard msgmerge format (bundle exec rake gettext:clean) and commit them (important: there's no revision history in Transifex!)
+* Check the translations for XSS insertion
 * You should also commit these translations to a hotfix for the previous version, so they are preserved against the last known good msgids
 * Regenerate the POT file and individual PO files for each language, using bundle exec rake gettext:store_model_attributes, followed by bundle exec rake gettext:find
 * Reupload (tx push -s -t) the POT and PO files to Transifex from the current release branch 
