@@ -2,6 +2,8 @@
 1. Take a database dump of the original site
 1. Load the dump into another schema - 'foi-backup', verify that it's usable
 1. Upgrade the site to the Rails 3 version (0.10)
+    1. Bring down the site
+    1. Remove the `vendor/rails-locales` directory
 1. If a catastrophic problem *that affects the data in the database* is discovered:
     1. Bring down the site with `mysociety vhost stop www.whatdotheyknow.com`
     1. Defer incoming mail with Exim 75 response.
