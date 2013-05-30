@@ -15,7 +15,7 @@ The process begins when the develop branch (almost) reflects the desired state o
 * Check the translations for XSS insertion
 * You should also commit these translations to a hotfix for the previous version, so they are preserved against the last known good msgids
 * Regenerate the POT file and individual PO files for each language, using bundle exec rake gettext:store_model_attributes, followed by bundle exec rake gettext:find
-* Reupload (tx push -s -t) the POT and PO files to Transifex from the current release branch 
+* Reupload (tx push -s -t) the POT and PO files to Transifex from the current development branch 
 * Re-pull from Transifex to remove the fuzzy strings from the local PO files
 * Clean the pulled files (bundle exec rake gettext:clean) and commit.
 * Create the release branch from the develop branch - call it 'release/[release number]' 
