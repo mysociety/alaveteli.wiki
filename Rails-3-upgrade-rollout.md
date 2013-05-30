@@ -1,4 +1,4 @@
-1. Prepare a wdtk-pre-0.10 branch that we can fall back to
+1. Prepare a wdtk-pre-0.11 branch that we can fall back to
 1. Take a database dump of the original site
 1. Load the dump into another schema - 'foi-backup', verify that it's usable
 1. Upgrade the site to the Rails 3 version (0.10)
