@@ -1,4 +1,7 @@
 1. Prepare a wdtk-pre-0.11 branch or commit hash that we can roll back to
+1. Bump the version number in the release/0.11 branch
+1. Merge the release/0.11 branch into the wdtk branch
+1. Tag whatdotheyknow-theme with 'use-with-alaveteli-0.11'
 1. Upgrade the site to the Rails 3 version (0.11)
     1. Bring down the site
     1. Defer incoming email with Exim 75 response
