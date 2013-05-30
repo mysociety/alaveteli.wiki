@@ -1,9 +1,10 @@
 1. Prepare a wdtk-pre-0.11 branch that we can fall back to
 1. Take a database dump of the original site
-1. Load the dump into another schema - 'foi-backup', verify that it's usable
-1. Upgrade the site to the Rails 3 version (0.10)
+1. Upgrade the site to the Rails 3 version (0.11)
     1. Bring down the site
+    1. Defer incoming email
     1. Comment out the `git-safe-to-checkout` call in deploy-vhost
+    1. Deploy the site with `sudo mysociety vhost www.whatdotheyknow.com`
     1. Restore the `git-safe-to-checkout` call in deploy-vhost
 1. If a catastrophic problem *that affects the data in the database* is discovered:
     1. Bring down the site with `mysociety vhost stop www.whatdotheyknow.com`
