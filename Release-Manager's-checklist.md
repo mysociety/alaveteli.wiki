@@ -1,6 +1,6 @@
 This is a checklist of things to do in order to make a new release of alaveteli, which involves creating a release branch according to the git flow model, updating translations, and letting various people know. For more details on translation, see [the translation documentation](https://github.com/mysociety/alaveteli/blob/master/doc/TRANSLATE.md). For more details on git flow, see [this description](http://nvie.com/posts/a-successful-git-branching-model/).
 
-The process begins when the develop branch (almost) reflects the desired state of the new release.
+The process begins when the rails-3-develop branch (almost) reflects the desired state of the new release.
 
 # Before the release candidate date
 
@@ -18,7 +18,7 @@ The process begins when the develop branch (almost) reflects the desired state o
 * Reupload (tx push -s -t) the POT and PO files to Transifex from the current development branch 
 * Re-pull from Transifex to remove the fuzzy strings from the local PO files
 * Clean the pulled files (bundle exec rake gettext:clean) and commit.
-* Create the release branch from the develop branch - call it 'release/[release number]' 
+* Create the release branch from the rails-3-develop branch - call it 'release/[release number]' 
 * Rename the current "Release N" milestone to "Release [release number]" and move any open issues to a new "Release N". 
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
 * Test/fix the release...
@@ -28,10 +28,10 @@ The process begins when the develop branch (almost) reflects the desired state o
 * Make sure that all dependent themes (alavetelitheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
 * Tag all the dependent themes with a use-with-alaveteli-x.x.x tag
 * Download and commit all the current translations to the current release branch
-* Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch
+* Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/rails-3-develop/doc/CHANGES.md) file in the release branch
 * Update the ALAVETELI_VERSION constant in the release branch.
 * Merge the release branch into master
 * Tag that commit on the master branch with the release number
-* Merge the release back into the develop branch
+* Merge the release back into the rails-3-develop branch
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) with a link to the Changes file
 * Tweet and/or blog about the new release!
