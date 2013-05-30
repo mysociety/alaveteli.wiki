@@ -6,6 +6,7 @@
     1. Comment out the `git-safe-to-checkout` call in deploy-vhost
     1. `rm -rf alaveteli/vendor/plugins/whatdotheyknow-theme`
     1. Deploy the site with `sudo mysociety vhost www.whatdotheyknow.com`
+    1. `rm -rf alaveteli/vendor/rails-locales`
     1. Restore the `git-safe-to-checkout` call in deploy-vhost
 1. If a catastrophic problem *that affects the data in the database* is discovered:
     1. Bring down the site with `mysociety vhost stop www.whatdotheyknow.com`
