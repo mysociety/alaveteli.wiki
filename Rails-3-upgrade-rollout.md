@@ -11,7 +11,7 @@
 1. If a catastrophic problem *that affects the data in the database* is discovered:
     1. Bring down the site with `mysociety vhost stop www.whatdotheyknow.com`
     1. Defer incoming mail with Exim 75 response.
-    1. Run a script to reparse all incoming mail since the upgrade. 
+    1. Run a script to reparse all incoming mail since the upgrade or otherwise repair the damage
     1. Change the secret token to invalidate session cookies
     1. Switch back to the wdtk-pre-0.11 branch
     1. Bring the site up again
