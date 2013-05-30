@@ -1,4 +1,4 @@
-1. Prepare a wdtk-pre-0.11 branch that we can fall back to
+1. Prepare a wdtk-pre-0.11 branch or commit hash that we can fall back to
 1. Take a database dump of the original site
 1. Upgrade the site to the Rails 3 version (0.11)
     1. Bring down the site
