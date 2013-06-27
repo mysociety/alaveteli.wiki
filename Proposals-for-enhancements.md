@@ -1,5 +1,4 @@
 * [[Rules engine for statuses]]
-* [[upgrade rails and ruby]]
 * [[automate metadata with OpenCalais]]
 * [[factor out "email-in-public" parts]]
 * [[escalating privileges system]]
