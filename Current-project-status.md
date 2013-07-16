@@ -8,3 +8,19 @@ As of June 2013:
 * To understand the localisation requirements, we are maintaining an overview of [[legislation in different jurisdictions]].  Please add notes about your country here.
   * In particular, it may be possible/desirable to create a [[rules engine for statuses]]
 * Longer term, it would be interesting to consider migrating document storage and conversion to [[DocumentCloud|Improved-document-conversion]]
+
+## Short term roadmap
+* Merging pull requests	
+* Hide individual attachments	
+* Hiding individual responses	
+* Reworking the caching	
+* Responsive redesign	
+* Stats page	
+* Tagging of requests	
+* Speed improvements	
+* Uganda deployment	
+* Easier install scripts
+	
+Accents for Czechs	
+Batch requests feature	
+More support for internal review & complaints processes - including timeline alerts	
