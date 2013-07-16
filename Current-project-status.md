@@ -21,7 +21,7 @@ As of June 2013:
 * Uganda deployment	
 * Easier install scripts
 	
-## Development requests from InfoProVsechny
+### Development requests from InfoProVsechny
 * Accent-independent search 
 * Batch requests feature	
 * More support for internal review & complaints processes - including timeline alerts	
