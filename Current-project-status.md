@@ -9,7 +9,7 @@ As of June 2013:
   * In particular, it may be possible/desirable to create a [[rules engine for statuses]]
 * Longer term, it would be interesting to consider migrating document storage and conversion to [[DocumentCloud|Improved-document-conversion]]
 
-## Short term roadmap
+## Short term roadmap - in suggested order of descending priority
 * Merging pull requests	
 * Hide individual attachments	
 * Hiding individual responses	
