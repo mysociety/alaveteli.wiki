@@ -10,7 +10,7 @@ As of June 2013:
 * Longer term, it would be interesting to consider migrating document storage and conversion to [[DocumentCloud|Improved-document-conversion]]
 
 ## Short term roadmap - in suggested order of descending priority
-* Merging current outstanding pull requests	
+* ~~Merging current outstanding pull requests~~
 * Hide individual attachments https://github.com/mysociety/alaveteli/issues/1005	 
 * Hiding individual responses https://github.com/mysociety/alaveteli/issues/209	
 * Reworking the caching	https://github.com/mysociety/alaveteli/issues/728 and https://github.com/mysociety/alaveteli/issues/1006
