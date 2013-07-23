@@ -10,7 +10,7 @@ As of June 2013:
 * Longer term, it would be interesting to consider migrating document storage and conversion to [[DocumentCloud|Improved-document-conversion]]
 
 ## Short term roadmap - in suggested order of descending priority
-* Merging pull requests	
+* Merging current outstanding pull requests	
 * Hide individual attachments	
 * Hiding individual responses	
 * Reworking the caching	
