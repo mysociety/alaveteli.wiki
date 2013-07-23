@@ -18,7 +18,7 @@ There's an alternative system used by US FOI site MuckRock, which [[displays the
 
 Their system uses the (currently free) journalist source document system [[documentcloud.org|http://documentcloud.org]].  The software to do this is open source, and available at [[https://github.com/documentcloud]].  Alternatively, we could use the DocumentCloud service, which (currently, at least) is free.
 
-See also the [[discussion][https://groups.google.com/forum/#!topic/alaveteli-dev/3-iaO81Twos]] on the Alaveteli dev mailing list
+See also the [[discussion|https://groups.google.com/forum/#!topic/alaveteli-dev/3-iaO81Twos]] on the Alaveteli dev mailing list
 
 The main components are:
 
