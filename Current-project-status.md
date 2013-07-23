@@ -11,15 +11,15 @@ As of June 2013:
 
 ## Short term roadmap - in suggested order of descending priority
 * Merging current outstanding pull requests	
-* Hide individual attachments	
-* Hiding individual responses	
-* Reworking the caching	
-* Responsive redesign	
-* Stats page	
-* Tagging of requests	
-* Speed improvements	
-* Uganda deployment	
-* Easier install scripts
+* Hide individual attachments https://github.com/mysociety/alaveteli/issues/1005	 
+* Hiding individual responses https://github.com/mysociety/alaveteli/issues/209	
+* Reworking the caching	https://github.com/mysociety/alaveteli/issues/728 and https://github.com/mysociety/alaveteli/issues/1006
+* Responsive redesign	https://github.com/mysociety/alaveteli/issues/472 and https://github.com/mysociety/alaveteli/issues/546
+* Stats page https://github.com/mysociety/alaveteli/issues/76
+* Tagging of requests	https://github.com/mysociety/alaveteli/issues/67, https://github.com/mysociety/alaveteli/issues/24, https://github.com/mysociety/alaveteli/issues/222, https://github.com/mysociety/alaveteli/issues/20 but we really need to write a spec of what we could implement
+* Speed improvements https://github.com/mysociety/alaveteli/issues/1010
+* Uganda deployment https://github.com/mysociety/alaveteli/issues/1009
+* Easier install scripts https://github.com/mysociety/alaveteli/issues/1008
 	
 ### Development requests from InfoProVsechny
 * Accent-independent search 
