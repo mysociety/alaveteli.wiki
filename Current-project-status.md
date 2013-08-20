@@ -13,7 +13,7 @@ As of June 2013:
 
 As of August 2013 the Alaveteli team has started to work in two week sprints. There are three long term goals which will be used to shape the fortnightly issue triaging sessions.
 * By August 2014 there should be ten global deployments that are clearly successful, in terms of requests, users, traffic, buzz and so on.
-* By January 2014 install scripts should exist that work reliably on the current stable release of Ubuntu and Debian, and there should be working AMIs too.
+* By January 2014 install scripts should exist that work reliably on a clean installation of the current stable release of Debian and LTS release of Ubuntu, and there should be a current working AMI as well.
 * By January 2014 WhatDoTheyKnow should have an improved user experience, more features to support the volunteer maintainers, and should be in the process of being handed over to mySociety's UK projects team.
 
 
