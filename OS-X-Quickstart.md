@@ -20,14 +20,6 @@ Next, install packages required by Alaveteli:
 
     brew install catdoc elinks gnuplot gs imagemagick libmagic libyaml links mutt poppler tnef wkhtmltopdf wv xapian unrtf
 
-## Install memcached
-
-Alaveteli uses `memcached`.
-
-    brew install memcached
-    mkdir -p ~/Library/LaunchAgents
-    cp /usr/local/Cellar/memcached/*/com.danga.memcached.plist ~/Library/LaunchAgents/
-    launchctl load -w ~/Library/LaunchAgents/com.danga.memcached.plist
 
 ## Install postgresql
 
