@@ -35,10 +35,6 @@ Alaveteli uses PostgreSQL by default. If you've tested Alaveteli with MySQL or S
 
 [Download the installer package](https://github.com/downloads/robinhouston/pdftk/pdftk.pkg) and install.
 
-# wdg-html-validator
-
-[Download the installer package](https://github.com/downloads/robinhouston/wdg-html-validator/wdg-html-validator.pkg) and install.
-
 # Ruby
 
 ## Install RVM
