@@ -21,7 +21,7 @@ As of August 2013 the Alaveteli team has started to work in two week sprints. Th
 ## Short term roadmap - in suggested order of descending priority
 * ~~Merging current outstanding pull requests~~
 * Hide individual attachments https://github.com/mysociety/alaveteli/issues/1005	 
-* Hiding individual responses https://github.com/mysociety/alaveteli/issues/209	
+* ~~Hiding individual responses https://github.com/mysociety/alaveteli/issues/209~~	
 * Reworking the caching	https://github.com/mysociety/alaveteli/issues/728 and https://github.com/mysociety/alaveteli/issues/1006
 * Responsive redesign	https://github.com/mysociety/alaveteli/issues/472 and https://github.com/mysociety/alaveteli/issues/546
 * Stats page https://github.com/mysociety/alaveteli/issues/76
