@@ -31,6 +31,8 @@
 * USA
 * Argentina - http://saberestuderecho.org.ar/ (Nov/Dec 2012)
 * Canada (https://github.com/opennorth/alaveteli)
+* Bulgaria
+* Uganda
 * Ukraine
 * Hawai'i
 * NATO
