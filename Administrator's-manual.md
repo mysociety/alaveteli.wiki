@@ -199,7 +199,7 @@ Censor rules can be attached to a request or to a user and define bits of text t
 
 You can make a censor rule apply as a [regular expression](http://en.wikipedia.org/wiki/Regular_expression) by checking the "Is it regexp replacement?" checkbox in the admin interface for censor rules. Otherwise it will literally just replace any occurrences of the text entered. Like regular text-based censor rules, regular expression based rules will be run over binary files related to the request too, so a regular
 expression that is quite loose in what it matches may have unexpected consequences if it also matches the underlying sequence of characters in a binary file. Also, complex or loose regular expressions can be
-expensive to run, so please:
+very expensive to run (in some cases hanging the application altogether), so please:
 
 * Restrict your use of them to cases that can't otherwise be easily covered.
 * Keep them as simple and specific as possible.
