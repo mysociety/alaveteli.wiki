@@ -195,4 +195,4 @@ These are currently occurring at a rate of about two a month. Sometimes the root
 
 ## Censor rules
 
-Censor rules can be attached to a request or to a user and define bits of text to be removed, and possibly some replacement text. The attachment censoring does not work consistently, so always check the results. Make sure to also add censor rules for the real text and check the "View as HTML" option; this is currently (Sept 2013) generated from the uncensored PDF.
+Censor rules can be attached to a request or to a user and define bits of text to be removed (either from the request or from all requests associated with a user), and possibly some replacement text. The attachment censoring does not work consistently, so always check the results. Make sure to also add censor rules for the real text and check the "View as HTML" option; this is currently (Sept 2013) generated from the uncensored PDF.
