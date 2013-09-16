@@ -195,4 +195,9 @@ These are currently occurring at a rate of about two a month. Sometimes the root
 
 ## Censor rules
 
-Censor rules can be attached to a request or to a user and define bits of text to be removed (either from the request or from all requests associated with a user), and possibly some replacement text. The attachment censoring does not work consistently, so always check the results. Make sure to also add censor rules for the real text and check the "View as HTML" option; this is currently (Sept 2013) generated from the uncensored PDF.
+Censor rules can be attached to a request or to a user and define bits of text to be removed (either from the request or from all requests associated with a user), and possibly some replacement text. The attachment censoring does not work consistently, so always check the results. Make sure to also add censor rules for the real text and check the "View as HTML" option; this is currently (Sept 2013) generated from the uncensored PDF.You can make a censor rule apply as a [regular expression](http://en.wikipedia.org/wiki/Regular_expression) by checking the "Is it regexp replacement?" checkbox in the admin interface for censor rules. Otherwise it will literally replace the text entered. Like regular text-based censor rules, regular expression based rules will be run over binary files related to the request too, so a regular
+expression that is quite loose in what it matches may have unexpected consequences if it also matches the underlying sequence of characters in a binary file. Also, complex or loose regular expressions can be
+expensive to run, so please:
+
+* Restrict your use of them to cases that can't otherwise be easily covered.
+* Keep them as simple and specific as possible.
