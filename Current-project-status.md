@@ -27,7 +27,7 @@ As of August 2013 the Alaveteli team has started to work in two week sprints. Th
 * ~~Stats page https://github.com/mysociety/alaveteli/issues/76~~
 * Tagging of requests	https://github.com/mysociety/alaveteli/issues/67, https://github.com/mysociety/alaveteli/issues/24, https://github.com/mysociety/alaveteli/issues/222, https://github.com/mysociety/alaveteli/issues/20 but we really need to write a spec of what we could implement
 * Speed improvements https://github.com/mysociety/alaveteli/issues/1010
-* Uganda deployment https://github.com/mysociety/alaveteli/issues/1009
+* ~~Uganda deployment https://github.com/mysociety/alaveteli/issues/1009~~
 * Easier install scripts https://github.com/mysociety/alaveteli/issues/1008
 	
 ### Development requests from InfoProVsechny
