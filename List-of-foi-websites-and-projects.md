@@ -14,6 +14,7 @@
 * [Right to Know](http://www.righttoknow.org.au/) in Australia. In public beta Nov 2012 by [OpenAustralia Foundation](http://www.openaustraliafoundation.org.au/) ([theme](https://github.com/openaustralia/alavetelitheme/tree/production))
 * [Informace pro vsechny](http://www.infoprovsechny.cz/) in the Czech Republic. In public beta Nov 2012 ([theme repo](http://github.com/pepe/ipvtheme)) 
 * [Nu Va Suparati](http://nuvasuparati.info/) in Romania. Launched Autumn 2013. ([theme repo](https://github.com/andreicristianpetcu/nuvasuparati-theme))
+* [Marsoum41](http://www.marsoum41.org/en) in Tunisia ([theme repo](http://github.com/marsoum41/marsoum41))
 
 ## Request-and-answer websites not using Alaveteli
 
@@ -47,4 +48,3 @@
 * Chile (as front-end to Accesso Intelligente)
 * Nepal
 * Hungary
-* Tunisia (marsoum41)(http://github.com/marsoum41/marsoum41)
