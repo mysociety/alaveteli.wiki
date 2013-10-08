@@ -13,6 +13,7 @@
 * [Qué Sabés?](http://www.quesabes.org) in Uruguay. Launched October 2012 by [DATA](http://www.datauy.org) ([repo](http://github.com/datauy/alaveteli) and [theme](http://github.com/datauy/quesabes-theme))
 * [Right to Know](http://www.righttoknow.org.au/) in Australia. In public beta Nov 2012 by [OpenAustralia Foundation](http://www.openaustraliafoundation.org.au/) ([theme](https://github.com/openaustralia/alavetelitheme/tree/production))
 * [Informace pro vsechny](http://www.infoprovsechny.cz/) in the Czech Republic. In public beta Nov 2012 ([theme repo](http://github.com/pepe/ipvtheme)) 
+* [Nu Va Suparati](http://nuvasuparati.info/) in Romania. Launched Autumn 2013. ([theme repo](https://github.com/andreicristianpetcu/nuvasuparati-theme))
 
 ## Request-and-answer websites not using Alaveteli
 
