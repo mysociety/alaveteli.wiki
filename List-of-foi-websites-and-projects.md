@@ -40,7 +40,7 @@
 * Norway
 * Hawai'i
 * NATO
-* Indonesia
+* Indonesia http://www.aksesinfopolisi.org/ 
 * Israel - https://github.com/hasadna/alaveteli  / http://askdata.org.il
 * Albania
 * Cameroon
