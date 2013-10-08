@@ -41,7 +41,7 @@
 * Hawai'i
 * NATO
 * Indonesia
-* Israel - https://github.com/hasadna/alaveteli 
+* Israel - https://github.com/hasadna/alaveteli  / http://askdata.org.il
 * Albania
 * Cameroon
 * Nigeria
