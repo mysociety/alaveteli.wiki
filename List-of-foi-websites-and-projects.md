@@ -15,7 +15,7 @@
 * [Informace pro vsechny](http://www.infoprovsechny.cz/) in the Czech Republic. In public beta Nov 2012 ([theme repo](http://github.com/pepe/ipvtheme)) 
 * [Nu Va Suparati](http://nuvasuparati.info/) in Romania. Launched Autumn 2013. ([theme repo](https://github.com/andreicristianpetcu/nuvasuparati-theme))
 * [Marsoum41](http://www.marsoum41.org/en) in Tunisia (first requests May 2013) ([theme repo](http://github.com/marsoum41/marsoum41))
-* [Je Veux Savoir](http://www.jeveuxsavoir.org/) Québec (5 ministries currently) ([theme repo](https://github.com/opennorth/alavetelitheme))
+* [Je Veux Savoir](http://www.jeveuxsavoir.org/) Québec (5 ministries currently). Launched October 2013 ([theme repo](https://github.com/opennorth/alavetelitheme))
 
 ## Request-and-answer websites not using Alaveteli
 
