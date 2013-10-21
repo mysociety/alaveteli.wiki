@@ -38,6 +38,7 @@
 * Croatia
 * Uganda
 * Ukraine
+* Portugal
 * Norway
 * Hawai'i
 * NATO
