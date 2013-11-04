@@ -33,6 +33,7 @@
 ## Alaveteli-based under development or consideration
 * USA
 * Argentina - http://saberestuderecho.org.ar/ (Nov/Dec 2012)
+* Serbia
 * Canada (https://github.com/opennorth/alaveteli)
 * Bulgaria
 * Croatia
