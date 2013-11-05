@@ -35,13 +35,13 @@ As of August 2013 the Alaveteli team has started to work in two week sprints. Th
 * Batch requests feature	
 * More support for internal review & complaints processes - including timeline alerts	
 
-### Sprint Goals and Questions
+### Sprint Checklists
 
-Sprint 6
+Sprint 7 Checklist
 
-By the end of this sprint we hope to:
-* Answer the question of whether WhatDoTheyKnow transactions are growing at 10% year on year
-* Make a new release of Alaveteli - 0.15
-* Be no more than one further sprint away from the new WDTK designing running well on a dev vhost
-* Have improved page load times on high use deployments like WDTK
+* Did WDTK traffic show 10% or greater growth year on year? If not, what actions should we take?
+* Are we now within two weeks of the new WDTK design running more-or-less complete on a dev vhost?
+* How are load times looking on WDTK now?
+* Does the next Rails upgrade have significant implications for the likelihood that we can meet our January goals?
+
 
