@@ -43,5 +43,6 @@ Sprint 7 Checklist
 * Are we now within two weeks of the new WDTK design running more-or-less complete on a dev vhost?
 * How are load times looking on WDTK now?
 * Does the next Rails upgrade have significant implications for the likelihood that we can meet our January goals?
+* What do third parties think of the improved install experience?
 
 
