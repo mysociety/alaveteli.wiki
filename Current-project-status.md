@@ -37,7 +37,7 @@ As of August 2013 the Alaveteli team has started to work in two week sprints. Th
 
 ### Sprint Checklists
 
-Sprint 7 Checklist
+**Sprint 7 Checklist**
 
 * Did WDTK traffic show 10% or greater growth year on year? If not, what actions should we take?
 Yes - 15%
@@ -54,7 +54,7 @@ If we go with the suggestion of doing 'the easy bit' not the 'moving code from w
 
 So far, two bits of feedback, both positive. A user tried the vagrant file and said it worked. Another user is interested in hacking - failed first time (ruby gem server problem) but worked second time. 
 
-Sprint 8 Checklist
+**Sprint 8 Checklist**
 * Check again to see if the varnish caching improvements reduced the load time of the homepage.
 * How happy are the partners, after these calls?
 * Are there now unambiguous signs of progress on the performance improvements?
