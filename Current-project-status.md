@@ -56,4 +56,6 @@ So far, two bits of feedback, both positive. A user tried the vagrant file and s
 
 Sprint 8 Checklist
 * Check again to see if the varnish caching improvements reduced the load time of the homepage.
-*
+* How happy are the partners, after these calls?
+* Are there now unambiguous signs of progress on the performance improvements?
+* Are we now two weeks away from the WDTK test dev vhost being circulated?
