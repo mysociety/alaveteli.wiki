@@ -40,9 +40,20 @@ As of August 2013 the Alaveteli team has started to work in two week sprints. Th
 Sprint 7 Checklist
 
 * Did WDTK traffic show 10% or greater growth year on year? If not, what actions should we take?
+Yes - 15%
 * Are we now within two weeks of the new WDTK design running more-or-less complete on a dev vhost?
+No - probably further away than this.
 * How are load times looking on WDTK now?
+Spotted that hardly anything was being cached in varnish because of a cookie related architecture change. However this improvement is hard to quantify. Might show up in Google analytics - looks as if average homepage loading times have fallen. Let's keep an eye on this. 
+
 * Does the next Rails upgrade have significant implications for the likelihood that we can meet our January goals?
+
+If we go with the suggestion of doing 'the easy bit' not the 'moving code from where it is' bit that should take less than a couple of days. So no, in short. 
+
 * What do third parties think of the improved install experience?
 
+So far, two bits of feedback, both positive. A user tried the vagrant file and said it worked. Another user is interested in hacking - failed first time (ruby gem server problem) but worked second time. 
 
+Sprint 8 Checklist
+* Check again to see if the varnish caching improvements reduced the load time of the homepage.
+*
