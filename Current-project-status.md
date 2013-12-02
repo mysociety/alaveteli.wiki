@@ -59,3 +59,10 @@ So far, two bits of feedback, both positive. A user tried the vagrant file and s
 * How happy are the partners, after these calls?
 * Are there now unambiguous signs of progress on the performance improvements?
 * Are we now two weeks away from the WDTK test dev vhost being circulated?
+
+** Sprint 9 Checklist**
+* How do we determine what 'fast enough' is for this site, or any other?
+* What is the A/B testing plan?
+* What is the UA situation?
+* What effect did changing Robots.txt have
+* How happy are the partners?
