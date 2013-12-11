@@ -31,6 +31,7 @@
 * [RocketLawyer](https://www.rocketlawyer.com/secure/interview/new.aspx?id=175&try=1&v=3) in the U.S. - another tool for helping compose FOI letters (paid?)
 
 ## Alaveteli-based under development or consideration
+* Macedonia
 * USA
 * Argentina - http://saberestuderecho.org.ar/ (Nov/Dec 2012)
 * Serbia
