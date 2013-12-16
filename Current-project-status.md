@@ -69,4 +69,4 @@ So far, two bits of feedback, both positive. A user tried the vagrant file and s
 * How did the last release go?
 
 **Sprint 10 Checklist**
-* What should we be doing for Uganda, South Africa, Croatia, Czech Republic
+* What should we be doing for Uganda, South Africa, Croatia, Czech Republic, check international spreadsheet
