@@ -37,6 +37,59 @@ As of August 2013 the Alaveteli team has started to work in two week sprints. Th
 
 ### Sprint Checklists
 
+**Sprint 11 13/1/2014-24/10/2014**
+
+## Notes from start of sprint
+* What should we be doing for Uganda, South Africa, Croatia, Czech Republic, check international spreadsheet
+* What's the plan for documentation improvement
+
+## What happened during the sprint?
+
+## Questions to ask at the end of the sprint
+
+**Sprint 10 30/12/2014-10/1/2014**
+
+## Notes from start of sprint
+Days available for this sprint: 6 for Mark, 3 for Louise.
+
+## What happened during the sprint?
+
+## Questions to ask at the end of the sprint
+* Has the request list caching made a difference to performance?
+* Is there any evidence that the robots.txt ever made a difference?
+
+
+**Sprint 9 16/12/2014-30/12/2014**
+
+## Notes from start of sprint
+
+
+## What happened during the sprint?
+
+Post-hoc summary of sprint: Only have 3 or 4 days each. Mark spent most of that working on the deploy issues, so that there isn't too much downtime at each deploy. More work required in this sprint, and either Matthew or Louise.
+
+Over the holidays a couple of requests came up. One team wants some static content updating on their site, so that needs doing soon. Second group is having performance problems on their Amazon instances. Mark will enter into discussions with them about what to try. Also CFOI request came in. And a third from .ua , trying to find bugs in deployment. 
+
+## Questions to ask at the end of the sprint
+
+All questions moved to next sprint because not enough people were present
+
+
+
+* How do we determine what 'fast enough' is for this site, or any other?
+* What is the A/B testing plan?
+* What is the UA situation?
+* What effect did changing Robots.txt have
+* How happy are the partners?
+* How did the last release go?
+
+**Sprint 8 Checklist**
+* Check again to see if the varnish caching improvements reduced the load time of the homepage.
+* How happy are the partners, after these calls?
+* Are there now unambiguous signs of progress on the performance improvements?
+* Are we now two weeks away from the WDTK test dev vhost being circulated?
+
+
 **Sprint 7 Checklist**
 
 * Did WDTK traffic show 10% or greater growth year on year? If not, what actions should we take?
@@ -53,34 +106,3 @@ If we go with the suggestion of doing 'the easy bit' not the 'moving code from w
 * What do third parties think of the improved install experience?
 
 So far, two bits of feedback, both positive. A user tried the vagrant file and said it worked. Another user is interested in hacking - failed first time (ruby gem server problem) but worked second time. 
-
-**Sprint 8 Checklist**
-* Check again to see if the varnish caching improvements reduced the load time of the homepage.
-* How happy are the partners, after these calls?
-* Are there now unambiguous signs of progress on the performance improvements?
-* Are we now two weeks away from the WDTK test dev vhost being circulated?
-
-**Sprint 9 Checklist**
-
-Summary: Only have 3 or 4 days each. Mark spent most of that working on the deploy issues, so that there isn't too much downtime at each deploy. More work required in this sprint, and either Matthew or Louise.
-
-Over the holidays a couple of requests came up. One team wants some static content updating on their site, so that needs doing soon. Second group is having performance problems on their Amazon instances. Mark will enter into discussions with them about what to try. Also CFOI request came in. And a third from .ua , trying to find bugs in deployment. 
-
-* How do we determine what 'fast enough' is for this site, or any other?
-* What is the A/B testing plan?
-* What is the UA situation?
-* What effect did changing Robots.txt have
-* How happy are the partners?
-* How did the last release go?
-
-**Sprint 10 Checklist**
-
-Days available: 6 for Mark, 3 for Louise.
-
-**Sprint 11 Checklist** - Discuss on 13th Jan 2014
-
-* What should we be doing for Uganda, South Africa, Croatia, Czech Republic, check international spreadsheet
-* What's the plan for documentation improvement
-
-
-
