@@ -37,19 +37,19 @@ As of August 2013 the Alaveteli team has started to work in two week sprints. Th
 
 ### Sprint Checklists
 
-**Sprint 11 13/1/2014-24/10/2014**
+### **Sprint 11 13/1/2014-24/10/2014
 
-## Notes from start of sprint
+**Notes from start of sprint**
 * What should we be doing for Uganda, South Africa, Croatia, Czech Republic, check international spreadsheet
 * What's the plan for documentation improvement
 
-## What happened during the sprint?
+**What happened during the sprint?**
 
-## Questions to ask at the end of the sprint
+**Questions to ask at the end of the sprint**
 
-**Sprint 10 30/12/2014-10/1/2014**
+### **Sprint 10 30/12/2014-10/1/2014**
 
-## Notes from start of sprint
+** Notes from start of sprint**
 Days available for this sprint: 6 for Mark, 3 for Louise.
 
 ## What happened during the sprint?
