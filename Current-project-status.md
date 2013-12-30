@@ -61,6 +61,11 @@ So far, two bits of feedback, both positive. A user tried the vagrant file and s
 * Are we now two weeks away from the WDTK test dev vhost being circulated?
 
 **Sprint 9 Checklist**
+
+Summary: Only have 3 or 4 days each. Mark spent most of that working on the deploy issues, so that there isn't too much downtime at each deploy. More work required in this sprint, and either Matthew or Louise.
+
+Over the holidays a couple of requests came up. One team wants some static content updating on their site, so that needs doing soon. Second group is having performance problems on their Amazon instances. Mark will enter into discussions with them about what to try. Also CFOI request came in. And a third from .ua , trying to find bugs in deployment. 
+
 * How do we determine what 'fast enough' is for this site, or any other?
 * What is the A/B testing plan?
 * What is the UA situation?
@@ -69,5 +74,13 @@ So far, two bits of feedback, both positive. A user tried the vagrant file and s
 * How did the last release go?
 
 **Sprint 10 Checklist**
+
+Days available: 6 for Mark, 3 for Louise.
+
+**Sprint 11 Checklist** - Discuss on 13th Jan 2014
+
 * What should we be doing for Uganda, South Africa, Croatia, Czech Republic, check international spreadsheet
 * What's the plan for documentation improvement
+
+
+
