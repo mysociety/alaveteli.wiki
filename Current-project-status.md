@@ -46,7 +46,9 @@ Duration: 13th Jan 2014 to 24th Jan 2014
 * Days available - Mark 5, Louise 5, Dave ?, Martin 0
 
 **What happened during the sprint?**
-* n/y/k
+* Work to make the deployment process smoother, involving updating the general deploy script
+* Hungarian site runner wants to upgrade. The person running this site has pointed out translation improvements are needed.
+* Bug uncovered related to 0/1/2014 email date stamp
 
 **Questions to ask at the end of the sprint**
 * n/y/k
