@@ -43,6 +43,7 @@ Duration: 13th Jan 2014 to 24th Jan 2014
 **Notes from start of sprint**
 * What should we be doing for Uganda, South Africa, Croatia, Czech Republic, check international spreadsheet
 * What's the plan for documentation improvement
+* Days available - Mark 5, Louise 5, Dave ?, Martin 0
 
 **What happened during the sprint?**
 * n/y/k
