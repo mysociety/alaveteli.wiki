@@ -37,12 +37,45 @@ As of August 2013 the Alaveteli team has started to work in two week sprints. Th
 
 ## Sprints
 
+### Think of/discuss in every sprint
+1.  Something to improve or measure performance
+2.  Something to pay technical debt
+3.  Can we resolve at least one problem from one of our redeployers
+4.  Should we releasing a new version
+5.  Can we improve the design/UX?
+6.  Can we deliver an improvement to help the WDTK volunteers
+7.  Are there any commercial needs that need sorting?
+8.  What is the next 'big feature'?
+9.  Is there anything we could do to help with a deployment that otherwise won't happen?
+
+
+###Sprint 12
+Duration 27th Jan 2014 to 10th Feb 2014
+
+**Notes from start of sprint**
+* Might need to look at memory consumption in either this sprint, or one soon
+* Maybe we should tidy the names of attachments, as indexed by Google
+
+
+**What happened during the sprint?**
+
+**Questions to ask at the end of the sprint**
+
+
 ###Sprint 11 
 Duration: 13th Jan 2014 to 24th Jan 2014
 
 **Notes from start of sprint**
-* What should we be doing for Uganda, South Africa, Croatia, Czech Republic, check international spreadsheet
-* What's the plan for documentation improvement
+* What should we be doing for Uganda, South Africa, Croatia, Czech Republic? check international spreadsheet
+1.  Czech group happy for us to role out batch request
+2.  Uganda - needs us to improve message folding, which should make it into this sprint
+3.  ZA - nothing heard so far
+4.  Croatia - nothing recently
+5.  Total 10 dev days and 4-5 doc days available for this sprint.
+
+* Q. What's the plan for documentation improvement? A.  Dave W to work on this.
+
+
 * Days available - Mark 5, Louise 5, Dave ?, Martin 0
 
 **What happened during the sprint?**
