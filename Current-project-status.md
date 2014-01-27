@@ -57,6 +57,8 @@ Duration 10th Feb 2014 to 24th Feb 2014
 
 **Questions to ask at the end of the sprint**
 
+* Is the project suffering from lack of development time.
+
 ###Sprint 12
 Duration 27th Jan 2014 to 10th Feb 2014
 
