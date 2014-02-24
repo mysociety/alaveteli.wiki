@@ -60,6 +60,8 @@ department to whitelist email from your service (and of course send a message to
 
 An Alaveteli administrator will typically only become aware of this when a request has become very overdue without any correspondence at all from the authority.  Sometimes the authority's mail server will bounce the email, in which case it appears in the administrative interface as "needs admin attention".
 
+In some cases someone from an authority will get in touch saying that a request has not been received. If the authority's mail server has accepted the request email for delivery, there should be an extract from the mail logs on the Alaveteli server that demonstrates this on the admin page for the request. This can be sent to the authority to help the person show their IT department that the message has been lost on their end somewhere. 
+
 ## Requests to take down information
 ### Legal action
 
