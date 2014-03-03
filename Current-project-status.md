@@ -32,7 +32,7 @@ As of August 2013 the Alaveteli team has started to work in two week sprints. Th
 	
 ### Development requests from InfoProVsechny
 * Accent-independent search 
-* Batch requests feature	
+* ~~Batch requests feature~~	
 * More support for internal review & complaints processes - including timeline alerts	
 
 ## Sprints
