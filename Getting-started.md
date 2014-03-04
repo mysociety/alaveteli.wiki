@@ -103,8 +103,8 @@ especially if you want more RAM.
 ## Play around with it
 
 You'll need to understand how the website works. Until your own copy is
-available, you can try the copy running on the [[demo
-server|http://demo.alaveteli.org]] (though note this isn't guaranteed to be
+available, you can try the copy running on the [demo
+server](http://demo.alaveteli.org) (though note this isn't guaranteed to be
 available or working).
 
 Right now we don't have a guide book, so you'll just have to explore on your
