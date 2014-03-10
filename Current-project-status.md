@@ -54,6 +54,8 @@ As of August 2013 the Alaveteli team has started to work in two week sprints. Th
 Duration 10 March to 24 March
 
 **Notes from start of sprint**
+* No review of the sprint because of vacation
+* We didn't properly use the checklist because we were focusing on partner priorities
 
 **What happened during the sprint?**
 
