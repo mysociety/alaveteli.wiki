@@ -37,17 +37,8 @@ As of August 2013 the Alaveteli team has started to work in two week sprints. Th
 
 ## Sprints
 
-### Think of/discuss in every sprint
-1.  Something to improve or measure performance
-2.  Something to pay technical debt
-3.  Can we resolve at least one problem from one of our redeployers
-4.  Should we releasing a new version
-5.  Can we improve the design/UX?
-6.  Can we deliver an improvement to help the WDTK volunteers
-7.  Are there any commercial needs that need sorting?
-8.  What is the next 'big feature'?
-9.  Is there anything we could do to help with a deployment that otherwise won't happen?
-10. Is there anything we should tell Myf about?
+These sprint notes have been replaced by a Google doc, [here](https://docs.google.com/document/d/10JfC_ZIACJOvi91PzfukW4Qx9Yh-iq_i_vn8iaidwK4/edit)
+
 
 ###Sprint 16
 Duration 24 March to 7 April
