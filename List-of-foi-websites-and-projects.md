@@ -17,6 +17,7 @@
 * [Marsoum41](http://www.marsoum41.org/en) in Tunisia (first requests May 2013) ([theme repo](http://github.com/marsoum41/marsoum41))
 * [Je Veux Savoir](http://www.jeveuxsavoir.org/) Québec (5 ministries currently). Launched October 2013 ([theme repo](https://github.com/opennorth/alavetelitheme))
 * [Доступ до правди](https://dostup.pravda.com.ua) Ukraine. Launched March 2014
+* [Слободен пристап](http://slobodenpristap.mk/) Macedonia. Public Beta March 2014. 
 
 ## Request-and-answer websites not using Alaveteli
 
