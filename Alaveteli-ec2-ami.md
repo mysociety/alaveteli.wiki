@@ -1,1 +1,4 @@
-The instructions here were out of date, and you should now refer to [the installation instructions for our new AMI instead](https://github.com/mysociety/alaveteli/blob/master/doc/INSTALL.md#installing-from-an-ami-amazon-machine-image).
+This page has been superseded: it's now here:
+http://code.alaveteli.org/installing/ami/
+
+(eventually these pages will be removed)
