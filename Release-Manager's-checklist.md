@@ -10,6 +10,7 @@ The process begins when the rails-3-develop branch (almost) reflects the desired
 
 # On the release candidate date
 
+* Update the new relic gem if needed (bundle update newrelic)
 * Download (tx pull -a -f) the current translations
 * Convert the translations to a standard msgmerge format (bundle exec rake gettext:clean) and commit them (important: there's no revision history in Transifex!)
 * Check the translations for XSS insertion
