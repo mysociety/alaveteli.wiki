@@ -16,7 +16,7 @@ If you are interested, please
 preferably on the project mailing list.  Consider the *Getting started* guide below as required reading!
 
 * [[Features]]
-* [[Getting started]] guide
+* [[Getting started guide|http://code.alaveteli.org/getting_started/]]
 * [[Developers guide]]
 * [[Current project status]]
 
