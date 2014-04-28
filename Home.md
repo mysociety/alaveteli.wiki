@@ -17,6 +17,6 @@ preferably on the project mailing list.  Consider the *Getting started* guide be
 
 * [[Features]]
 * [[Getting started guide|http://code.alaveteli.org/getting_started/]]
-* [[Developers guide]]
+* [[Developers guide|http://code.alaveteli.org/developers/]]
 * [[Current project status]]
 
