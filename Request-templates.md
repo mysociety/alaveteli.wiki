@@ -21,7 +21,6 @@ This facility might be useful, both because it guides the user into making bette
 
 [[/muckrock-templates.png|frame|alt=Selecting a template]]
 
-[[/muckrock-templates2.png|frame|alt=A resulting prefilled textarea.
-Note form fields provided by user]]
+[[/muckrock-templates2.png|frame|alt=A resulting prefilled textarea. Note form fields provided by user]]
 
 
