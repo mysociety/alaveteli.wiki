@@ -1,10 +1,21 @@
+## This is the Alaveteli wiki
+
+The Alaveteli project home page: [www.alaveteli.org](http://www.alaveteli.org/)
+
+### See [code.alaveteli.org](http://code.alaveteli.org/) for docs!
+
+> This wiki contains some technical *notes* for developers working on the codebase -- 
+> for **real, helpful documentation**
+> go to [code.alaveteli.org](http://code.alaveteli.org/) instead
+
+### About Alaveteli
+
 Our goal is to increase transparency in official information channels
 around the world.  
 
-This is an open source project to create a standard, internationalised
+Alaveteli is an open source project to create a standard, internationalised
 platform for making Freedom of Information (FOI) requests in different
-countries and languages.
-
+countries and languages.  [More info...](http://www.alaveteli.org/).
 
 Alaveteli is usually installed and run by groups who campaign on
 Freedom of Information. Our goal is to support groups to get an
@@ -19,4 +30,3 @@ preferably on the project mailing list.  Consider the *Getting started* guide be
 * [[Getting started guide|http://code.alaveteli.org/getting_started/]]
 * [[Developers guide|http://code.alaveteli.org/developers/]]
 * [[Current project status]]
-
