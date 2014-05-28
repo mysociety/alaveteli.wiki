@@ -30,10 +30,10 @@ The process begins when the rails-3-develop branch (almost) reflects the desired
 * Tag all the dependent themes with a use-with-alaveteli-x.x.x tag
 * Download and commit all the current translations to the current release branch
 * Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/rails-3-develop/doc/CHANGES.md) file in the release branch - this should include:
-1. Are there any migrations?
-1. Is commonlib updated?
-1. Are templates changed? (needs a note for people who customise them in their theme)
-1. Anything else re-users need to know?
+* 1. Are there any migrations?
+* 1. Is commonlib updated?
+* 1. Are templates changed? (needs a note for people who customise them in their theme)
+* 1. Anything else re-users need to know?
 * Update the ALAVETELI_VERSION constant in the release branch.
 * Merge the release branch into master
 * Tag that commit on the master branch with the release number
