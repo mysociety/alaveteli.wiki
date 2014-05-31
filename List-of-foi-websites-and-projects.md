@@ -11,7 +11,7 @@
 * [tuderechoasaber.es](http://tuderechoasaber.es/) in Spain.  Launched March 2012 by [Access Info Europe](http://www.access-info.org/) and [Civio](http://www.civio.es/). ([Article in El Pais](http://politica.elpais.com/politica/2012/03/22/actualidad/1332442382_587760.html)) ([theme repo](https://github.com/dcabo/tuderechoasaber-theme))
 * [Ki Mit Tud](http://kimittud.atlatszo.hu/) in Hungary. Launched May 2012 by [Atlatszo.hu](http://atlatszo.hu/) ([theme repo](https://github.com/Claymanus/kimittud-theme))
 * [Qué Sabés?](http://www.quesabes.org) in Uruguay. Launched October 2012 by [DATA](http://www.datauy.org) ([repo](http://github.com/datauy/alaveteli) and [theme](http://github.com/datauy/quesabes-theme))
-* [Right to Know](http://www.righttoknow.org.au/) in Australia. In public beta Nov 2012 by [OpenAustralia Foundation](http://www.openaustraliafoundation.org.au/) ([theme](https://github.com/openaustralia/alavetelitheme/tree/production))
+* [Right to Know](http://www.righttoknow.org.au/) in Australia. Launched November 2012 by [OpenAustralia Foundation](http://www.openaustraliafoundation.org.au/) ([theme](https://github.com/openaustralia/alavetelitheme/tree/production))
 * [Informace pro vsechny](http://www.infoprovsechny.cz/) in the Czech Republic. In public beta Nov 2012 ([theme repo](http://github.com/pepe/ipvtheme)) 
 * [Nu Va Suparati](http://nuvasuparati.info/) in Romania. Launched Autumn 2013. ([theme repo](https://github.com/andreicristianpetcu/nuvasuparati-theme))
 * [Marsoum41](http://www.marsoum41.org/en) in Tunisia (first requests May 2013) ([theme repo](http://github.com/marsoum41/marsoum41))
