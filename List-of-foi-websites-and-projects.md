@@ -19,7 +19,7 @@
 * [Доступ до правди](https://dostup.pravda.com.ua) Ukraine. Launched March 2014
 * [Слободен пристап](http://slobodenpristap.mk/) Macedonia. In public beta March 2014 ([theme repo](https://github.com/mysociety/slobodenpristap-theme))
 * [Da Znamo Svi](http://www.daznamosvi.rs/) Serbia. Launched October 2013.
-* [AskData](http://askdata.org.il) Israel - Private Beta. ([repo][https://github.com/hasadna/alaveteli])  
+* [AskData](http://askdata.org.il) Israel - Private Beta. ([repo](https://github.com/hasadna/alaveteli)  
 
 ## Request-and-answer websites not using Alaveteli
 
