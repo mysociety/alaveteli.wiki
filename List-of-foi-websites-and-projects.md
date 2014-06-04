@@ -18,7 +18,7 @@
 * [Je Veux Savoir](http://www.jeveuxsavoir.org/) Québec (5 ministries currently). Launched October 2013 ([theme repo](https://github.com/opennorth/alavetelitheme))
 * [Доступ до правди](https://dostup.pravda.com.ua) Ukraine. Launched March 2014
 * [Слободен пристап](http://slobodenpristap.mk/) Macedonia. In public beta March 2014 ([theme repo](https://github.com/mysociety/slobodenpristap-theme))
-
+* [Da Znamo Svi](http://www.daznamosvi.rs/) Serbia. Launched October 2013.
 ## Request-and-answer websites not using Alaveteli
 
 * [Frag den Staat](https://fragdenstaat.de/) in Germany. Launched 2011 by [Open Knowledge Foundation Deutschland](http://okfn.de/).  Uses [custom open source Django software](https://github.com/stefanw/froide).
@@ -35,7 +35,6 @@
 ## Alaveteli-based under development or consideration
 * USA
 * Argentina - http://saberestuderecho.org.ar/ (Nov/Dec 2012)
-* Serbia http://www.daznamosvi.rs/
 * Canada (https://github.com/opennorth/alaveteli)
 * Bulgaria
 * Croatia
