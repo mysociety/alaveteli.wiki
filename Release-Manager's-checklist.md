@@ -40,4 +40,5 @@ The process begins when the rails-3-develop branch (almost) reflects the desired
 * Merge the release back into the rails-3-develop branch
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) with a link to the Changes file
 * Delete any topic branches that have been now merged to master (find candidates with `git branch --merged master`)
+* Update the AMI
 * Tweet and/or blog about the new release!
