@@ -1,4 +1,4 @@
-Some thoughts on how we could improve the [[administrator's manual|http://code.alaveteli.org/running/admin_manual/]].
+Some thoughts on how we could improve the [[administrator's manual|http://alaveteli.org/docs/running/admin_manual/]].
 
 There is also an ongoing moderators manual on Google Docs being made for AsktheEU, but can probably be adapted to other sites. https://docs.google.com/document/d/10Tzi5FXXYwBtpxS9-m7M_NuFm0IHzQneshH6EI7q4pM/edit
 
@@ -32,4 +32,3 @@ An ideal admin manual entry contains:
   - Making superusers
 - Other site management stuff
   - Consider setting up mail lists - at least a team@; tell everyone to use reply-to header and to reply-all when replying
-   
