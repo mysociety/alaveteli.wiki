@@ -29,7 +29,7 @@ This is complicated by the fact that there are two competing ways to define a lo
 
 ## I18n in templates
 
-How to add i18n strings to the source. Please also see [[Marking up text for translation]]:
+How to add i18n strings to the source. Please also see [[Internationalization][http://mysociety.github.io/internationalization.html]]:
 
 * Simple strings: ```<% = _("String to translate") %>```
 * Strings that include variables: give the translator a hand by inserting strings that can be interpolated, so the variable has meaning.  For example, ```<%= "Nothing found for '" + h(@query) + "'" %>``` might become ```<%= _("Nothing found for '{{search_terms}}'", :search_terms => h(@query)) %>```
