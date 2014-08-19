@@ -20,7 +20,6 @@ The process begins when the rails-3-develop branch (almost) reflects the desired
 * Re-pull from Transifex to remove the fuzzy strings from the local PO files
 * Clean the pulled files (bundle exec rake gettext:clean) and commit.
 * Create the release branch from the rails-3-develop branch - call it 'release/[release number]' 
-* Rename the current "Release N" milestone to "Release [release number]" and move any open issues to a new "Release N". 
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
 * Test/fix the release...
 
