@@ -17,7 +17,18 @@ The process begins when the `rails-3-develop` branch (almost) reflects the desir
 * Check the translations for XSS insertion
 * You should also commit these translations to a hotfix for the previous version, so they are preserved against the last known good msgids
 * Regenerate the POT file and individual PO files for each language, using `bundle exec rake gettext:store_model_attributes`, followed by `bundle exec rake gettext:find` (If the latter only creates the file `locale/im-config.pot` then [you need to unset the `TEXTDOMAIN` environment variable](https://github.com/grosser/gettext_i18n_rails/issues/110) and try again.)
-* Reupload (`tx push -s -t`) the POT and PO files to Transifex from the current development branch 
+* Reupload (`tx push -s -t`) the POT and PO files to Transifex from the current development branch
+
+  _NOTE:_ Transifex don't support `en_UG`, so you get what looks like an error when pushing the translations:
+
+```
+Pushing translations for resource alaveteli.apppot:
+Pushing source file (locale/en/app.po)
+Pushing 'aln' translations (file: locale/aln/app.po)
+Pushing 'en_UG' translations (file: locale/en_UG/app.po)
+Exception: Not Found
+```
+
 * Re-pull from Transifex to remove the fuzzy strings from the local PO files
 * Clean the pulled files (`bundle exec rake gettext:clean`) and commit.
 * Create the release branch from the `rails-3-develop` branch - call it `release/[release number]`
