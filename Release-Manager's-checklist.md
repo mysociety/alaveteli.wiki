@@ -12,7 +12,7 @@ The process begins when the `rails-3-develop` branch (almost) reflects the desir
 
 * Update the new relic gem if needed (`bundle update newrelic_rpm`)
 * Run `script/test-vagrant-provisioning` for all the supported operating systems to make sure there haven't been dependency/install regressions
-* Download (`tx pull -a -f`) the current translations
+* Download (`tx pull -a -f`) the current translations ([Install transifex-client](http://docs.transifex.com/developer/client/setup))
 * Convert the translations to a standard msgmerge format (`bundle exec rake gettext:clean`) and commit them (important: there's no revision history in Transifex!)
 * Check the translations for XSS insertion
 * You should also commit these translations to a hotfix for the previous version, so they are preserved against the last known good msgids
