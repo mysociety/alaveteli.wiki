@@ -29,7 +29,7 @@ Pushing 'en_UG' translations (file: locale/en_UG/app.po)
 Exception: Not Found
 ```
 
-* Re-pull from Transifex to remove the fuzzy strings from the local PO files
+* Re-pull from Transifex to remove the fuzzy strings from the local PO files (check `locale/en_UG/app.po` as it seems to be ignored by Transifex)
 * Clean the pulled files (`bundle exec rake gettext:clean`) and commit.
 * Create the release branch from the `rails-3-develop` branch - call it `release/[release number]`
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
