@@ -46,6 +46,7 @@ Exception: Not Found
    * Are templates changed? (needs a note for people who customise them in their theme)
    * Anything else re-users need to know?
 * Update the `ALAVETELI_VERSION` constant in the release branch.
+* Update the current version in `doc/CHANGES.md`
 * Merge the release branch into `master`
 * Tag that commit on the master branch with the release number
 * Merge the release back into the `rails-3-develop` branch
