@@ -26,7 +26,6 @@ If you are interested, please
 [[get in touch with us directly|http://alaveteli.org/community/]] --
 preferably on the project mailing list.  Consider the *Getting started* guide below as required reading!
 
-* [[Features]]
 * [[Getting started guide|http://alaveteli.org/docs/getting_started/]]
 * [[Developers guide|http://alaveteli.org/docs/developers/]]
-* [[Current project status]]
+
