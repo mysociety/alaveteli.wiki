@@ -17,7 +17,7 @@ The process begins when the `rails-3-develop` branch (almost) reflects the desir
 * Check the translations for XSS insertion
 * You should also commit these translations to a hotfix for the previous version, so they are preserved against the last known good msgids. This needs to be done **before pushing the new strings** for translation.
 * Regenerate the POT file and individual PO files for each language, using `bundle exec rake gettext:store_model_attributes`, followed by `bundle exec rake gettext:find` (If the latter only creates the file `locale/im-config.pot` then [you need to unset the `TEXTDOMAIN` environment variable](https://github.com/grosser/gettext_i18n_rails/issues/110) and try again.)
-* Reupload (`tx push -s -t`) the POT and PO files to Transifex from the current development branch
+* Reupload (`tx push -s -t --skip`) the POT and PO files to Transifex from the current development branch
 
   _NOTE:_ Transifex don't support `en_UG`, so you get what looks like an error when pushing the translations:
 
