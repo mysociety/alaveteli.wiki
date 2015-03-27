@@ -36,7 +36,9 @@ In short, the distinction in the UK could be dropped altogether, in favour of le
 There is no official language in the UK, English is the most widely used language and Welsh and Scottish Gaelic are the two most commonly used languages in official translations.
 
 ## Ireland
-In ROI, FOI requests are chargeable, but EIRs are not. Having said this, John Handelaar is of the opinion that we shouldn't support chargeable FOI requests on principle. *Well, he actually thinks that but has a more pressing concern that he'd have to manually sift all requests into chargeables and not-chargeables, requiring an entire moderation system just for Ireland, and that this isn't worth anyone's time or money. And there's a 90% chance the charges will be un-done by Easter 2011 anyway -- jh*
+FOI Act of 2014 abolished upfront charges (€15) for all requests in November 2014 and large numbers of new authorities are coming under the Act during 2015 after N months of warning/prep time.  Internal reviews and OIC appeals still carry fees (of €60 and €150), which may (will) result in trigger-happiness for initial denials. 
+
+Rules are similar to England and Wales re: lateness. Nothing about EIR requests is chargable, however, as with the old Acts. 
 
 ## New Zealand
 The respective laws are called OIA and LGOIMA.  
