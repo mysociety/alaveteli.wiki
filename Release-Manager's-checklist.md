@@ -4,7 +4,7 @@ The process begins when the `rails-3-develop` branch (almost) reflects the desir
 
 # Before the release candidate date
 
-* - [ ] Pick a date for the release branch to be cut ("release candidate date")
+- [ ] Pick a date for the release branch to be cut ("release candidate date")
 * Make an [announcement](https://www.transifex.com/projects/p/alaveteli/announcements/) to the translators that they should ensure they have any pending translations saved in Transifex before the release candidate date
 * Make an announcement to the developers that all new strings should be committed before the release candidate date
 
