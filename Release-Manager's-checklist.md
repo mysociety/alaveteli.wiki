@@ -1,6 +1,6 @@
 This is a checklist of things to do in order to make a new release of alaveteli, which involves creating a release branch according to the git flow model, updating translations, and letting various people know. For more details on translation, see [the translation documentation](https://github.com/mysociety/alaveteli/blob/master/doc/TRANSLATE.md). For more details on git flow, see [this description](http://nvie.com/posts/a-successful-git-branching-model/).
 
-The process begins when the `rails-3-develop` branch (almost) reflects the desired state of the new release.
+The process begins when the `develop` branch (almost) reflects the desired state of the new release.
 
 # Before the release candidate date
 
@@ -31,7 +31,7 @@ Exception: Not Found
 
 * Re-pull from Transifex to remove the fuzzy strings from the local PO files (check `locale/en_UG/app.po` as it seems to be ignored by Transifex)
 * Clean the pulled files (`bundle exec rake gettext:clean`) and commit.
-* Create the release branch from the `rails-3-develop` branch - call it `release/[release number]`
+* Create the release branch from the `develop` branch - call it `release/[release number]`
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
 * Test/fix the release...
 
@@ -40,8 +40,8 @@ Exception: Not Found
 * Make sure that all dependent themes (alavetelitheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
 * Tag all the dependent themes with a `use-with-alaveteli-x.x.x` tag
 * Download and commit all the current translations to the current release branch
-* Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/rails-3-develop/doc/CHANGES.md) file in the release branch - this should include:
-   * Are there any migrations?   
+* Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch - this should include:
+   * Are there any migrations?
    * Is commonlib updated?
    * Are templates changed? (needs a note for people who customise them in their theme)
    * Anything else re-users need to know?
@@ -49,7 +49,7 @@ Exception: Not Found
 * Update the current version in `doc/CHANGES.md`
 * Merge the release branch into `master`
 * Tag that commit on the master branch with the release number
-* Merge the release back into the `rails-3-develop` branch
+* Merge the release back into the `develop` branch
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) with a link to the Changes file
 * Delete any topic branches that have been now merged to master (find candidates with `git branch --merged master`)
 * Update the AMI
