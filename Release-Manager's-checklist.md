@@ -12,10 +12,10 @@ The process begins when the `develop` branch (almost) reflects the desired state
 
 * Update the new relic gem if needed (`bundle update newrelic_rpm`)
 * Run `script/test-vagrant-provisioning` for all the supported operating systems to make sure there haven't been dependency/install regressions
+* [[Commit new translations to a hotfix|Translation-Update-Hotfix-Release]] for the current release version, so they are preserved against the last known good msgids. This needs to be done **before pushing new strings** for translation.
 * Download (`tx pull -a -f`) the current translations ([Install transifex-client](http://docs.transifex.com/developer/client/setup))
 * Convert the translations to a standard msgmerge format (`bundle exec rake gettext:clean`) and commit them (important: there's no revision history in Transifex!)
 * Check the translations for XSS insertion
-* You should also [[commit these translations to a hotfix|Translation-Update-Hotfix-Release]] for the previous version, so they are preserved against the last known good msgids. This needs to be done **before pushing the new strings** for translation.
 * Regenerate the POT file and individual PO files for each language, using `bundle exec rake gettext:store_model_attributes`, followed by `bundle exec rake gettext:find` (If the latter only creates the file `locale/im-config.pot` then [you need to unset the `TEXTDOMAIN` environment variable](https://github.com/grosser/gettext_i18n_rails/issues/110) and try again.)
 * Reupload (`tx push -s -t --skip`) the POT and PO files to Transifex from the current development branch
 
