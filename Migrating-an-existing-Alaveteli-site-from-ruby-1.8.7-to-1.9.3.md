@@ -14,6 +14,7 @@ TODO how to switch ruby version on Ubuntu
 
 ##Cleaning up any badly-encoded data
 
+One of the big differences between ruby 1.8.7 and 1.9.3 is in the handling of character encodings. 
 TODO what to do about each of the issues in the rake task e.g. ideas about how to clean up.
 
 Note: if you first installed Alaveteli at version 0.19 or later, your database should be `UTF-8` by default, so you shouldn't have any badly encoded existing data in the database.
