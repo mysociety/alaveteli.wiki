@@ -10,14 +10,44 @@ The process begins when the `develop` branch (almost) reflects the desired state
 
 # On the release candidate date
 
-* Update the new relic gem if needed (`bundle update newrelic_rpm`)
-* Run `script/test-vagrant-provisioning` for all the supported operating systems to make sure there haven't been dependency/install regressions
+* Update the new relic gem if needed
+
+```
+bundle update newrelic_rpm
+```
+
+* Test supported operating systems to make sure there haven't been dependency/install regressions
+
+```
+script/test-vagrant-provisioning
+```
+
 * [[Commit translations to a hotfix|Translation-Update-Hotfix-Release]] for the current release version, so they are preserved against the last known good msgids. This needs to be done **before pushing new strings** for translation.
-* Download (`tx pull -a -f`) the current translations ([Install transifex-client](http://docs.transifex.com/developer/client/setup))
-* Convert the translations to a standard msgmerge format (`bundle exec rake gettext:clean`) and commit them (important: there's no revision history in Transifex!)
+* Download the current translations ([Install transifex-client](http://docs.transifex.com/developer/client/setup))
+
+```
+tx pull -a -f
+```
+
+* Convert the translations to a standard msgmerge format and commit them (**This is important!** There's no revision history in Transifex!)
+
+```
+bundle exec rake gettext:clean
+```
+
 * Check the translations for XSS insertion
-* Regenerate the POT file and individual PO files for each language, using `bundle exec rake gettext:store_model_attributes`, followed by `bundle exec rake gettext:find` (If the latter only creates the file `locale/im-config.pot` then [you need to unset the `TEXTDOMAIN` environment variable](https://github.com/grosser/gettext_i18n_rails/issues/110) and try again.)
-* Reupload (`tx push -s -t --skip`) the POT and PO files to Transifex from the current development branch
+* Regenerate the POT file and individual PO files for each language. (If the latter only creates the file `locale/im-config.pot` then [you need to unset the `TEXTDOMAIN` environment variable](https://github.com/grosser/gettext_i18n_rails/issues/110) and try again.)
+
+```
+bundle exec rake gettext:store_model_attributes
+bundle exec rake gettext:find
+```
+
+* Reupload the POT and PO files to Transifex from the current development branch
+
+```
+tx push -s -t --skip
+```
 
   _NOTE:_ Transifex don't support `en_UG`, so you get what looks like an error when pushing the translations:
 
@@ -30,8 +60,23 @@ Exception: Not Found
 ```
 
 * Re-pull from Transifex to remove the fuzzy strings from the local PO files (check `locale/en_UG/app.po` as it seems to be ignored by Transifex)
-* Clean the pulled files (`bundle exec rake gettext:clean`) and commit.
+
+```
+tx pull -a -f
+```
+
+* Clean the pulled files and commit.
+
+```
+bundle exec rake gettext:clean
+```
+
 * Create the release branch from the `develop` branch - call it `release/[release number]`
+
+```
+git checkout -b release/[release number] develop
+```
+
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
 * Test/fix the release...
 
