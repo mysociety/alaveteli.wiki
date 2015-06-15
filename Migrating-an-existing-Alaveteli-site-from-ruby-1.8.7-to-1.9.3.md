@@ -11,3 +11,7 @@ At mySociety, we set the ruby version per user for the Alaveteli installs that w
 TODO how to get right ruby version for mailin and handlemail under rbenv.
 
 TODO how to switch ruby version on Ubuntu 
+
+##Cleaning up any badly-encoded data
+
+TODO what to do about each of the issues in the rake task e.g. ideas about how to clean up.
