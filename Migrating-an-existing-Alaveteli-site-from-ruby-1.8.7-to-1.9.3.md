@@ -6,7 +6,7 @@ If you’re already running Alaveteli under ruby 1.8.7, it’s a good idea to up
 
 If you’re running on debian, https://wiki.debian.org/Ruby contains some information about selecting the default Ruby interpreter system-wide, or on a per-user basis. One advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your alaveteli install.
 
-At mySociety, we set the ruby version per user for the Alaveteli installs that we host using rbenv. The default `.profile` file for users on our system sources a `.profile.rbenv` file if one exists. The `.profile.rbenv` file initializes rbenv. Our deployment scripts add an `.rbenv-version` file to the alaveteli directory of the site, specifying the ruby version we want it to run under. At the top of each Alaveteli crontab and daemon file, we insert a line prepending the users’ rbenv shims to the PATH. 
+At mySociety, we set the ruby version per user for the Alaveteli installs that we host using rbenv. The default `.profile` file for users on our system sources a `.profile.rbenv` file if one exists. The `.profile.rbenv` file initializes rbenv. Our deployment scripts add an `.rbenv-version` file to the alaveteli directory of the site, specifying the ruby version we want it to run under. At the top of each Alaveteli crontab and daemon file, we insert a line prepending the users’ rbenv shims to the users' `PATH` variable.  
 
 TODO how to get right ruby version for mailin and handlemail under rbenv.
 
