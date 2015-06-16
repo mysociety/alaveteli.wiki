@@ -59,10 +59,16 @@ Pushing 'en_UG' translations (file: locale/en_UG/app.po)
 Exception: Not Found
 ```
 
-* Re-pull from Transifex to remove the fuzzy strings from the local PO files (check `locale/en_UG/app.po` as it seems to be ignored by Transifex)
+* Re-pull from Transifex to remove the fuzzy strings from the local PO files
 
 ```
 tx pull -a -f
+```
+
+* Manually clean files not supported by Transifex (`en_RW`, `en_UG`)
+
+```
+msgattrib --no-fuzzy -o locale/LANG/app.po locale/LANG/app.po
 ```
 
 * Clean the pulled files and commit.
