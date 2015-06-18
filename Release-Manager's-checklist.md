@@ -4,6 +4,11 @@ The process begins when the `develop` branch (almost) reflects the desired state
 
 # Before the release candidate date
 
+* Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch - this should include:
+   * Are there any migrations?
+   * Is commonlib updated?
+   * Are templates changed? (needs a note for people who customise them in their theme)
+   * Anything else re-users need to know?
 * Pick a date for the release branch to be cut ("release candidate date")
 * Make an [announcement](https://www.transifex.com/projects/p/alaveteli/announcements/) to the translators that they should ensure they have any pending translations saved in Transifex before the release candidate date
 * Make an announcement to the developers that all new strings should be committed before the release candidate date
@@ -91,11 +96,6 @@ git checkout -b release/[release number] develop
 * Make sure that all dependent themes (alavetelitheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
 * Tag all the dependent themes with a `use-with-alaveteli-x.x.x` tag
 * Download and commit all the current translations to the current release branch
-* Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch - this should include:
-   * Are there any migrations?
-   * Is commonlib updated?
-   * Are templates changed? (needs a note for people who customise them in their theme)
-   * Anything else re-users need to know?
 * Update the `ALAVETELI_VERSION` constant in the release branch.
 * Update the current version in `doc/CHANGES.md`
 * Merge the release branch into `master`
