@@ -18,7 +18,7 @@ You can switch  ruby system-wide, or just for the user that runs your Alaveteli 
 
 ###Switching ruby version system wide 
 
-If you’re running on debian, https://wiki.debian.org/Ruby contains some information about selecting the default Ruby interpreter system-wide. 
+If you’re running on Debian, https://wiki.debian.org/Ruby contains some information about selecting the default Ruby interpreter system-wide. 
 
 On Ubuntu Precise, you can switch the default ruby version for the system from 1.8.7 to 1.9.3 with:
 
