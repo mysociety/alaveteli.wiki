@@ -80,6 +80,18 @@ TODO: check these instructions
 
 At mySociety, we set the ruby version per user for the Alaveteli installs that we host using rbenv. The default `.profile` file for users on our system sources a `.profile.rbenv` file if one exists. The `.profile.rbenv` file initializes rbenv. Our deployment scripts add an `.rbenv-version` file to the alaveteli directory of the site, specifying the ruby version we want it to run under. At the top of each Alaveteli crontab and daemon file, we insert a line prepending the users’ rbenv shims to the users' `PATH` variable.  
 
+### Crons
+
+Uncomment line with shim path
+
+### Daemons 
+
+Uncomment line with shim path
+
+### Mail handling scripts
+
+Create wrapper in user's home directory using rake task
+Make it executable 
 
 TODO how to get right ruby version for mailin and handlemail under rbenv.
 
