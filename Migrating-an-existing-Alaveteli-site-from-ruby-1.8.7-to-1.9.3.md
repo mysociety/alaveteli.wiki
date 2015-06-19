@@ -12,7 +12,8 @@ On Ubuntu Precise, you can switch the default ruby version for the system from 1
 
 To install `rbenv` to allow you to set the default ruby interpreter on a per-user basis:
 
-`$ ruby -v
+```
+$ ruby -v
 ruby 1.8.7 (2011-06-30 patchlevel 352) [x86_64-linux]
 $ rbenv init
 The program 'rbenv' is currently not installed.  To run 'rbenv' please ask your administrator to install the package 'rbenv'
@@ -46,7 +47,8 @@ $ rbenv versions
   1.9.3-debian
 $ rbenv global 1.9.3-debian 
 $ ruby -v
-ruby 1.9.3p0 (2011-10-30 revision 33570) [x86_64-linux]`
+ruby 1.9.3p0 (2011-10-30 revision 33570) [x86_64-linux]
+```
 
 At mySociety, we set the ruby version per user for the Alaveteli installs that we host using rbenv. The default `.profile` file for users on our system sources a `.profile.rbenv` file if one exists. The `.profile.rbenv` file initializes rbenv. Our deployment scripts add an `.rbenv-version` file to the alaveteli directory of the site, specifying the ruby version we want it to run under. At the top of each Alaveteli crontab and daemon file, we insert a line prepending the users’ rbenv shims to the users' `PATH` variable.  
 
