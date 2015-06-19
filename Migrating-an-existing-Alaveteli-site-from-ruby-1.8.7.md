@@ -10,7 +10,7 @@ If you’re currently running Alaveteli under ruby 1.8.7, it’s a good idea to 
 
 ## Install or enable the new ruby version
 
-Alaveteli currently supports ruby 1.9.3 and 2.0.0. Although 1.9.3 [is end-of-life](https://www.ruby-lang.org/en/news/2015/02/23/support-for-ruby-1-9-3-has-ended/), our supported OS versions - Ubuntu Precise and Debian Wheezy - are both LTS (Long Term Support) versions [`[1]`](https://wiki.debian.org/LTS)[`[2]`](https://wiki.ubuntu.org/LTS), meaning that the maintainers will continue to provide security updates for the packaged ruby versions. If you want to run Alaveteli under ruby 2.0, you will need to install it and make sure you keep it up-to-date with security patches.
+Alaveteli currently supports ruby 1.9.3 and 2.0.0. Although 1.9.3 [is end-of-life](https://www.ruby-lang.org/en/news/2015/02/23/support-for-ruby-1-9-3-has-ended/), our supported OS versions - [Ubuntu Precise]((https://wiki.ubuntu.org/LTS)) and [Debian Wheezy](https://wiki.debian.org/LTS) - are both LTS (Long Term Support) versions, meaning that the maintainers will continue to provide security updates for the packaged ruby versions. If you want to run Alaveteli under ruby 2.0, you will need to install it and make sure you keep it up-to-date with security patches.
 
 ### Ways to switch ruby 
 
