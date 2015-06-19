@@ -2,7 +2,7 @@
 
 ### Upgrade from Squeeze to Wheezy
 
-If you're running Debian Squeeze, it's a good idea to upgrade to Wheezy as Squeeze will only be supported until [February 2016](https://wiki.debian.org/LTS).
+If you're running Debian Squeeze, it's a good idea to upgrade to Wheezy as Squeeze will only be supported until [February 2016](https://wiki.debian.org/LTS). Squeeze only has ruby 1.8.7 installed by default.
 
 ### Upgrade to Alaveteli version 0.22
 
