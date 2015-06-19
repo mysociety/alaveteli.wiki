@@ -93,6 +93,25 @@ Uncomment line with shim path
 Create wrapper in user's home directory using rake task
 Make it executable 
 
+##### Postfix
+
+Edit the line 
+
+```
+alaveteli unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/var/www/alaveteli/script/mailin
+```
+
+to read 
+
+```
+alaveteli unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/home/[deploy user]/run-with-ruby-path /var/www/alaveteli/script/mailin
+```
+
+```
+postfix reload
+```
 TODO how to get right ruby version for mailin and handlemail under rbenv.
 
 TODO how to switch ruby version on Ubuntu 
