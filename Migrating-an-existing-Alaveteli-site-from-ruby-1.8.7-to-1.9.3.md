@@ -6,9 +6,47 @@ If you’re already running Alaveteli under ruby 1.8.7, it’s a good idea to up
 
 If you’re running on debian, https://wiki.debian.org/Ruby contains some information about selecting the default Ruby interpreter system-wide, or on a per-user basis. One advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your alaveteli install.
 
-On Ubuntu Precise, you can switch the default ruby version for the system from 1.8.7 to 1.9.3 with 
+On Ubuntu Precise, you can switch the default ruby version for the system from 1.8.7 to 1.9.3 with:
 
 `sudo update-alternatives --set ruby /usr/bin/ruby1.9.1`
+
+To install `rbenv` to allow you to set the default ruby interpreter on a per-user basis:
+
+`$ ruby -v
+ruby 1.8.7 (2011-06-30 patchlevel 352) [x86_64-linux]
+$ rbenv init
+The program 'rbenv' is currently not installed.  To run 'rbenv' please ask your administrator to install the package 'rbenv'
+$ sudo apt-get install rbenv
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following NEW packages will be installed
+  rbenv
+0 to upgrade, 1 to newly install, 0 to remove and 45 not to upgrade.
+Need to get 15.3 kB of archives.
+After this operation, 79.9 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu/ precise/universe rbenv all 0.1.2+git20100922-1 [15.3 kB]
+Fetched 15.3 kB in 0s (150 kB/s) 
+Selecting previously unselected package rbenv.
+(Reading database ... 81080 files and directories currently installed.)
+Unpacking rbenv (from .../rbenv_0.1.2+git20100922-1_all.deb) ...
+Processing triggers for man-db ...
+Setting up rbenv (0.1.2+git20100922-1) ...
+$ rbenv init
+# Load rbenv automatically by adding
+# the following to ~/.bash_profile:
+
+eval "$(rbenv init -)"
+
+$ echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+$ rbenv versions
+$ rbenv alternatives
+$ rbenv versions
+  1.8.7-debian
+  1.9.3-debian
+$ rbenv global 1.9.3-debian 
+$ ruby -v
+ruby 1.9.3p0 (2011-10-30 revision 33570) [x86_64-linux]`
 
 At mySociety, we set the ruby version per user for the Alaveteli installs that we host using rbenv. The default `.profile` file for users on our system sources a `.profile.rbenv` file if one exists. The `.profile.rbenv` file initializes rbenv. Our deployment scripts add an `.rbenv-version` file to the alaveteli directory of the site, specifying the ruby version we want it to run under. At the top of each Alaveteli crontab and daemon file, we insert a line prepending the users’ rbenv shims to the users' `PATH` variable.  
 
