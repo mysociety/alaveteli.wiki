@@ -4,8 +4,7 @@ If you’re already running Alaveteli under ruby 1.8.7, it’s a good idea to up
 
 ## Ways to switch ruby 
 
-You can switch  ruby system-wide, or for the user that runs your Alaveteli site. 
-One advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your alaveteli install.
+You can switch  ruby system-wide, or just for the user that runs your Alaveteli site. Switching ruby system-wide is a bit simpler. However, one advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your alaveteli install. You may also have other ruby code running on your server that you want to keep running under 1.8.7. 
 
 ##Switching ruby version system wide 
 
@@ -14,6 +13,8 @@ If you’re running on debian, https://wiki.debian.org/Ruby contains some inform
 On Ubuntu Precise, you can switch the default ruby version for the system from 1.8.7 to 1.9.3 with:
 
 `sudo update-alternatives --set ruby /usr/bin/ruby1.9.1`
+
+##Switching ruby on a per-user basis
 
 To install `rbenv` to allow you to set the default ruby interpreter on a per-user basis:
 
