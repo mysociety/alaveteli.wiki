@@ -14,7 +14,7 @@ Alaveteli currently supports ruby 1.9.3 and 2.0.0. Although 1.9.3 [is end-of-lif
 
 ### Ways to switch ruby 
 
-You can switch  ruby system-wide, or just for the user that runs your Alaveteli site. Switching ruby system-wide is a bit simpler. However, one advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your alaveteli install. You may also have other ruby code running on your server that you want to keep running under 1.8.7. These instructions cover switching ruby on a per-user basis using `rbenv` - this is packaged in both our supported OSes and is [less invasive](https://github.com/sstephenson/rbenv/wiki/Why-rbenv%F) than `RVM`.
+You can switch  ruby system-wide, or just for the user that runs your Alaveteli site. Switching ruby system-wide is a bit simpler. However, one advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your alaveteli install. You may also have other ruby code running on your server that you want to keep running under 1.8.7. These instructions cover switching ruby on a per-user basis using [`rbenv`](https://github.com/sstephenson/rbenv) - this is packaged in both our supported OSes and is [less invasive](https://github.com/sstephenson/rbenv/wiki/Why-rbenv%F) than [`RVM`](https://rvm.io/).
 
 ###Switching ruby version system wide 
 
