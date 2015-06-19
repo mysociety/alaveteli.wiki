@@ -6,7 +6,7 @@ If you’re already running Alaveteli under ruby 1.8.7, it’s a good idea to up
 
 If you’re running on debian, https://wiki.debian.org/Ruby contains some information about selecting the default Ruby interpreter system-wide, or on a per-user basis. One advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your alaveteli install.
 
-On Ubuntu Trusty, you can switch the default ruby version for the system from 1.8.7 to 1.9.3 with 
+On Ubuntu Precise, you can switch the default ruby version for the system from 1.8.7 to 1.9.3 with 
 
 `sudo update-alternatives --set ruby /usr/bin/ruby1.9.1`
 
