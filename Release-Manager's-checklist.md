@@ -97,6 +97,7 @@ git checkout -b release/[release number] develop
 * Tag all the dependent themes with a `use-with-alaveteli-x.x.x` tag
 * Download and commit all the current translations to the current release branch
 * Update the `ALAVETELI_VERSION` constant in the release branch.
+* Check `doc/CHANGES.md` is up to date with any fixes made on the release branch.
 * Update the current version in `doc/CHANGES.md`
 * Merge the release branch into `master`
 * Tag that commit on the master branch with the release number
