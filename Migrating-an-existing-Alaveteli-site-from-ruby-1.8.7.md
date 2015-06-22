@@ -109,6 +109,7 @@ alaveteli unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/home/[deploy user]/run-with-ruby-path /var/www/alaveteli/script/mailin
 ```
 
+Reload postfix
 ```
 postfix reload
 ```
@@ -120,6 +121,12 @@ Edit the file `/var/www/alaveteli/config/aliases` to read
 ^foi\\+.*: "|/home/[deploy user]/run-with-ruby-path /var/www/alaveteli/script/mailin", backupfoi
 ```
 
+Reload exim
+
+```
+update-exim4.conf
+service exim4 restart
+```
 
 TODO how to get right ruby version for mailin and handlemail under rbenv.
 
