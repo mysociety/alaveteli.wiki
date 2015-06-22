@@ -128,9 +128,6 @@ update-exim4.conf
 service exim4 restart
 ```
 
-TODO how to get right ruby version for mailin and handlemail under rbenv.
-
-TODO how to switch ruby version on Ubuntu 
 
 ## 2) Clean up any badly-encoded data
 
