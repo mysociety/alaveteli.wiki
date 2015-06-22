@@ -118,7 +118,7 @@ TODO how to switch ruby version on Ubuntu
 
 ##Cleaning up any badly-encoded data
 
-One of the big differences between ruby 1.8.7 and 1.9.3 is in the handling of character encodings. You can read more about this in http://yehudakatz.com/2010/05/05/ruby-1-9-encodings-a-primer-and-the-solution-for-rails/.
+One of the big differences between ruby 1.8.7 and later versions of ruby is in the handling of character encodings. You can read more about this in http://yehudakatz.com/2010/05/05/ruby-1-9-encodings-a-primer-and-the-solution-for-rails/.
 
 TODO what to do about each of the issues in the rake task e.g. ideas about how to clean up. More detail on how to run the script.
 
