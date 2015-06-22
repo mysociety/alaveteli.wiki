@@ -112,6 +112,15 @@ alaveteli unix  - n n - 50 pipe
 ```
 postfix reload
 ```
+
+##### Exim
+
+Edit the file `/var/www/alaveteli/config/aliases` to read
+```
+^foi\\+.*: "|/home/[deploy user]/run-with-ruby-path /var/www/alaveteli/script/mailin", backupfoi
+```
+
+
 TODO how to get right ruby version for mailin and handlemail under rbenv.
 
 TODO how to switch ruby version on Ubuntu 
