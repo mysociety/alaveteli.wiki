@@ -115,7 +115,7 @@ update-alternatives: using /usr/bin/gem1.8 to provide /usr/bin/gem (gem) in auto
 # ruby -v
 ruby 1.8.7 (2011-06-30 patchlevel 352) [x86_64-linux]
 ```
-####Precise
+####Ubuntu Precise
 On Ubuntu Precise, you can switch the default ruby version for the system from 1.8.7 to 1.9.3 with:
 
 `sudo update-alternatives --set ruby /usr/bin/ruby1.9.1`
