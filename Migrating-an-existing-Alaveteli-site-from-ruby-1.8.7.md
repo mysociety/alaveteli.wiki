@@ -18,7 +18,26 @@ You can switch  ruby system-wide, or just for the user that runs your Alaveteli 
 
 ###Switching ruby version system wide 
 
-If you’re running on Debian, https://wiki.debian.org/Ruby contains some information about selecting the default Ruby interpreter system-wide. 
+####Debian
+If you’re running on Debian, you can switch the default ruby version with `ruby-switch` as follows (instructions taken from https://wiki.debian.org/Ruby):
+
+```
+# ruby -v
+ruby 1.8.7 (2011-06-30 patchlevel 352) [x86_64-linux]
+# ruby-switch --list
+ruby1.8
+ruby1.9.1
+# ruby-switch --set ruby1.9.1
+update-alternatives: using /usr/bin/gem1.9.1 to provide /usr/bin/gem (gem) in manual mode.
+update-alternatives: using /usr/bin/ruby1.9.1 to provide /usr/bin/ruby (ruby) in manual mode.
+# ruby -v
+ruby 1.9.3p0 (2011-10-30 revision 33570) [x86_64-linux]
+# ruby-switch --auto
+update-alternatives: using /usr/bin/ruby1.8 to provide /usr/bin/ruby (ruby) in auto mode.
+update-alternatives: using /usr/bin/gem1.8 to provide /usr/bin/gem (gem) in auto mode.
+# ruby -v
+ruby 1.8.7 (2011-06-30 patchlevel 352) [x86_64-linux]
+```
 
 On Ubuntu Precise, you can switch the default ruby version for the system from 1.8.7 to 1.9.3 with:
 
