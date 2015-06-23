@@ -52,7 +52,27 @@ Install rbenv
 ```
 sudo apt-get install rbenv
 ```
-Again, for Debian, follow the instructions in https://wiki.debian.org/Ruby.
+
+Follow the instructions from https://wiki.debian.org/Ruby:
+
+```
+$ ruby -v
+ruby 1.8.7 (2011-06-30 patchlevel 352) [x86_64-linux]
+$ rbenv init 
+# Load rbenv automatically by adding
+# the following to ~/.bash_profile:
+
+eval "$(rbenv init -)"
+$ echo 'eval "$(rbenv init -)"' >> ~/.bash_profile # or ~/.bashrc, depends on your setup
+$ rbenv versions
+$ rbenv alternatives 
+$ rbenv versions
+  1.8.7-debian
+  1.9.3-debian
+$ rbenv global 1.9.3-debian 
+$ ruby -v
+ruby 1.8.7 (2011-06-30 patchlevel 352) [x86_64-linux]
+```
 
 #### Ubuntu Precise
 
