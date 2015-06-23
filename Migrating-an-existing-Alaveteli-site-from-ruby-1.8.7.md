@@ -1,4 +1,4 @@
-## 0) Preparation
+## 1. Preparation
 
 ### Upgrade from Squeeze to Wheezy
 
