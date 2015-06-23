@@ -8,7 +8,7 @@ If you're running Debian Squeeze, it's a good idea to upgrade to Wheezy as Squee
 
 If you’re currently running Alaveteli under ruby 1.8.7, it’s a good idea to upgrade to release 0.22 before you switch to running under a later version of ruby. A big difference between ruby 1.8.7 and later versions is the difference in [handling string encodings](http://yehudakatz.com/2010/05/05/ruby-1-9-encodings-a-primer-and-the-solution-for-rails/). Alaveteli version 0.22 resolves a number of bugs related to this and adds some features to handle issues with existing data in the database and elsewhere, including a script for finding poorly encoded strings and cleaning them up prior to upgrading.
 
-## 1) Install or enable the new ruby version
+## 1) Install a new ruby version (optional)
 
 Alaveteli currently supports ruby 1.9.3 and 2.0.0. Although 1.9.3 [is end-of-life](https://www.ruby-lang.org/en/news/2015/02/23/support-for-ruby-1-9-3-has-ended/), our supported OS versions - [Ubuntu Precise](https://wiki.ubuntu.org/LTS) and [Debian Wheezy](https://wiki.debian.org/LTS) - are both LTS (Long Term Support) versions, meaning that the maintainers will continue to provide security updates for the packaged ruby versions. Both package ruby 1.8.7 and 1.9.3 as alternatives. If you want to run Alaveteli under ruby 2.0, you will need to install it and make sure you keep it up-to-date with security patches.
 
