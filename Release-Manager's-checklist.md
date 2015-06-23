@@ -90,7 +90,7 @@ git checkout -b release/[release number] develop
 
 * Run brakeman
 
-```
+```sh
 # Make sure brakeman is up to date
 gem update brakeman
 # Generate a report
