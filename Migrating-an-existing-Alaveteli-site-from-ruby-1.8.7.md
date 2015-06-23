@@ -73,6 +73,8 @@ $ rbenv global 1.9.3-debian
 $ ruby -v
 ruby 1.8.7 (2011-06-30 patchlevel 352) [x86_64-linux]
 ```
+Logout and login again and you'll be able to switch the default user back and forth.
+
 
 #### Ubuntu Precise
 
