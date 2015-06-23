@@ -117,8 +117,6 @@ On Ubuntu Precise, you can switch the default ruby version for the system from 1
 
 `sudo update-alternatives --set ruby /usr/bin/ruby1.9.1`
 
-###Switching ruby on a per-user basis
-
 
 
 ### Install ruby dependencies
