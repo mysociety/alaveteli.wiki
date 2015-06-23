@@ -89,6 +89,22 @@ git checkout -b release/[release number] develop
 ```
 
 * Run brakeman
+
+```
+# Make sure brakeman is up to date
+gem update brakeman
+# Generate a report
+brakeman
+open tmp/brakeman.html
+
+# Compare new/fixed against last release
+git checkout master
+brakeman
+git checkout -
+brakeman -o tmp/brakeman-compare.json --compare tmp/brakeman.json
+open tmp/brakeman.json
+```
+
 * Look for deprecation notices - remove code
 
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
