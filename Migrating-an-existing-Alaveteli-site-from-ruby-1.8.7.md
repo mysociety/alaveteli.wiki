@@ -47,13 +47,12 @@ On Ubuntu Precise, you can switch the default ruby version for the system from 1
 
 #### Debian Wheezy
 
-Install rbenv
+Install rbenv:
 
 ```
 sudo apt-get install rbenv
 ```
-
-Follow the instructions from https://wiki.debian.org/Ruby:
+Then follow the instructions from https://wiki.debian.org/Ruby:
 
 ```
 $ ruby -v
