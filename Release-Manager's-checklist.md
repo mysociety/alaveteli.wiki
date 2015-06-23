@@ -88,6 +88,9 @@ bundle exec rake gettext:clean
 git checkout -b release/[release number] develop
 ```
 
+* Run brakeman
+* Look for deprecation notices - remove code
+
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
 * Test/fix the release...
 
