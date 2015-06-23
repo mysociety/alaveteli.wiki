@@ -8,11 +8,11 @@ If you're running Debian Squeeze, it's a good idea to upgrade to Wheezy as Squee
 
 If you’re currently running Alaveteli under ruby 1.8.7, it’s a good idea to upgrade to release 0.22 before you switch to running under a later version of ruby. A big difference between ruby 1.8.7 and later versions is the difference in [handling string encodings](http://yehudakatz.com/2010/05/05/ruby-1-9-encodings-a-primer-and-the-solution-for-rails/). Alaveteli version 0.22 resolves a number of bugs related to this and adds some features to handle issues with existing data in the database and elsewhere, including a script for finding poorly encoded strings and cleaning them up prior to upgrading.
 
-## 1) Install a new ruby version (optional)
+## 1. Install a new ruby version (optional)
 
 Alaveteli currently supports ruby 1.9.3 and 2.0.0. Although 1.9.3 [is end-of-life](https://www.ruby-lang.org/en/news/2015/02/23/support-for-ruby-1-9-3-has-ended/), our supported OS versions - [Ubuntu Precise](https://wiki.ubuntu.org/LTS) and [Debian Wheezy](https://wiki.debian.org/LTS) - are both LTS (Long Term Support) versions, meaning that the maintainers will continue to provide security updates for the packaged ruby versions. Both package ruby 1.8.7 and 1.9.3 as alternatives. If you want to run Alaveteli under ruby 2.0, you will need to install it and make sure you keep it up-to-date with security patches.
 
-## 2) Install a ruby version manager (optional)
+## 1. Install a ruby version manager (optional)
 
 You can switch  ruby system-wide, or just for the user that runs your Alaveteli site. Switching ruby system-wide is a bit simpler. However, one advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your alaveteli install. You may also have other ruby code running on your server that you want to keep running under 1.8.7. These instructions cover switching ruby on a per-user basis using the ruby version manager [`rbenv`](https://github.com/sstephenson/rbenv) - this is packaged in both our supported OSes and is [less invasive](https://github.com/sstephenson/rbenv/wiki/Why-rbenv%F) than [`RVM`](https://rvm.io/). At mySociety, we set the ruby version per user for the Alaveteli installs that we host using `rbenv`. 
 
@@ -90,9 +90,9 @@ ruby 1.9.3p0 (2011-10-30 revision 33570) [x86_64-linux]
 
 TODO: check these instructions
 
-## 3) Bring your site down
+## 1. Bring your site down
 
-## 4) Switch ruby version 
+## 1. Switch ruby version 
 
 ### System wide switch 
 ####Debian Wheezy
@@ -126,18 +126,18 @@ On Ubuntu Precise, you can switch the default ruby version for the system from 1
 
 If you're using `rbenv` you need to make sure that the correct ruby version will be used in all contexts in which Alaveteli runs code: 
 
-### App
+#### App
 
 Uncomment [the line](https://github.com/mysociety/alaveteli/blob/develop/config/httpd.conf-example#L30) in `httpd.conf` that sets `PassengerRuby` to the `rbenv` ruby. If the name of your deployment user is not `alaveteli`, you will need to update the line to reference the home directory of your own deployment user.
-### Crons
+#### Crons
 
 Uncomment line with shim path
 
-### Daemons 
+#### Daemons 
 
 Uncomment line with shim path
 
-### Mail handling scripts
+#### Mail handling scripts
 
 Create wrapper in user's home directory using rake task
 Make it executable 
@@ -179,11 +179,11 @@ service exim4 restart
 
 
 
-## 5) Install ruby dependencies
+## 1.  Install ruby dependencies
 
 `script/rails-post-deploy`
 
-## 2) Clean up any badly-encoded data
+## 1.  Clean up any badly-encoded data
 
 One of the big differences between ruby 1.8.7 and later versions of ruby is in the handling of character encodings. You can read more about this in http://yehudakatz.com/2010/05/05/ruby-1-9-encodings-a-primer-and-the-solution-for-rails/.
 
