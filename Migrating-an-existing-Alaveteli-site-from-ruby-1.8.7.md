@@ -87,7 +87,7 @@ At mySociety, we set the ruby version per user for the Alaveteli installs that w
 
 ### App
 
-Uncomment line with shim path in httpd.conf
+Uncomment [the line](https://github.com/mysociety/alaveteli/blob/develop/config/httpd.conf-example#L30) in `httpd.conf` that sets `PassengerRuby` to the `rbenv` ruby.
 ### Crons
 
 Uncomment line with shim path
