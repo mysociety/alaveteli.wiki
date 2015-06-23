@@ -105,10 +105,10 @@ brakeman -o tmp/brakeman-compare.json --compare tmp/brakeman.json
 open tmp/brakeman.json
 ```
 
-* Look for deprecation notices - remove code
-
+* Look for deprecation notices; remove code
+* Test/fix the release
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
-* Test/fix the release...
+* Fix any issues reported by testers 
 
 # On the release date
 
