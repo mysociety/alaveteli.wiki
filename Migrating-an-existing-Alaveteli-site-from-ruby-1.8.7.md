@@ -106,7 +106,7 @@ to read
 
 ```
 alaveteli unix  - n n - 50 pipe
-  flags=R user=alaveteli argv=/home/[deploy user]/run-with-ruby-path /var/www/alaveteli/script/mailin
+  flags=R user=alaveteli argv=/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin
 ```
 
 Reload postfix
@@ -118,7 +118,7 @@ postfix reload
 
 Edit the file `/var/www/alaveteli/config/aliases` to read
 ```
-^foi\\+.*: "|/home/[deploy user]/run-with-ruby-path /var/www/alaveteli/script/mailin", backupfoi
+^foi\\+.*: "|/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin", backupfoi
 ```
 
 Reload exim
