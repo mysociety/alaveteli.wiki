@@ -124,10 +124,7 @@ On Ubuntu Precise, you can switch the default ruby version for the system from 1
 
 ### Per-user switch 
 
-## 5) Install ruby dependencies
-
-`script/rails-post-deploy`
-
+If you're using `rbenv` you need to make sure that the correct ruby version will be used in all contexts in which Alaveteli runs code: 
 
 ### App
 
@@ -180,6 +177,11 @@ update-exim4.conf
 service exim4 restart
 ```
 
+
+
+## 5) Install ruby dependencies
+
+`script/rails-post-deploy`
 
 ## 2) Clean up any badly-encoded data
 
