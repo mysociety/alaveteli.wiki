@@ -14,7 +14,7 @@ Alaveteli currently supports ruby 1.9.3 and 2.0.0. Although 1.9.3 [is end-of-lif
 
 ## 2) Install a ruby version manager (optional)
 
-You can switch  ruby system-wide, or just for the user that runs your Alaveteli site. Switching ruby system-wide is a bit simpler. However, one advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your alaveteli install. You may also have other ruby code running on your server that you want to keep running under 1.8.7. These instructions cover switching ruby on a per-user basis using the ruby version manager [`rbenv`](https://github.com/sstephenson/rbenv) - this is packaged in both our supported OSes and is [less invasive](https://github.com/sstephenson/rbenv/wiki/Why-rbenv%F) than [`RVM`](https://rvm.io/).
+You can switch  ruby system-wide, or just for the user that runs your Alaveteli site. Switching ruby system-wide is a bit simpler. However, one advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your alaveteli install. You may also have other ruby code running on your server that you want to keep running under 1.8.7. These instructions cover switching ruby on a per-user basis using the ruby version manager [`rbenv`](https://github.com/sstephenson/rbenv) - this is packaged in both our supported OSes and is [less invasive](https://github.com/sstephenson/rbenv/wiki/Why-rbenv%F) than [`RVM`](https://rvm.io/). At mySociety, we set the ruby version per user for the Alaveteli installs that we host using `rbenv`. 
 
 #### Debian Wheezy
 
@@ -90,8 +90,11 @@ ruby 1.9.3p0 (2011-10-30 revision 33570) [x86_64-linux]
 
 TODO: check these instructions
 
-###Switching ruby version system wide 
+## 3) Bring your site down
 
+## 4) Switch ruby version 
+
+### System wide switch 
 ####Debian Wheezy
 If you’re running on Debian, you can switch the default ruby version with `ruby-switch` as follows (instructions taken from https://wiki.debian.org/Ruby):
 
@@ -119,11 +122,12 @@ On Ubuntu Precise, you can switch the default ruby version for the system from 1
 
 
 
-### Install ruby dependencies
+### Per-user switch 
+
+## 5) Install ruby dependencies
 
 `script/rails-post-deploy`
 
-At mySociety, we set the ruby version per user for the Alaveteli installs that we host using rbenv. The default `.profile` file for users on our system sources a `.profile.rbenv` file if one exists. The `.profile.rbenv` file initializes rbenv. Our deployment scripts add an `.rbenv-version` file to the alaveteli directory of the site, specifying the ruby version we want it to run under. At the top of each Alaveteli crontab and daemon file, we insert a line prepending the users’ rbenv shims to the users' `PATH` variable.  
 
 ### App
 
