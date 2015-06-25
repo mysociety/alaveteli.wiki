@@ -85,9 +85,6 @@ $ rbenv versions
 ```
 Logout and login again and you'll be able to switch the default user back and forth.
 
-
-TODO: check these instructions
-
 ## 4. Bring your site down
 
 Make sure your webserver config redirects traffic to a `down.html` maintenance page if one exists in the `public` directory of alaveteli
