@@ -135,7 +135,7 @@ with
 ```alaveteli unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/var/www/alaveteli/script/defer```
 
-If you have alaveteli set up to filter messages to site admin addresses, redirect that to the `defer` script too - replace the line
+If you have alaveteli set up to filter messages to site admin addresses, redirect that to the `defer` script too. Replace the line
 
 ```
 alaveteli_replies unix  - n n - 50 pipe
@@ -146,6 +146,8 @@ with
 
 ```alaveteli_replies unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/var/www/alaveteli/script/defer```
+
+Reload postfix:
 
 ```postfix reload```
 
