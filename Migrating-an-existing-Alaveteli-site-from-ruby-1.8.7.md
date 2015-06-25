@@ -345,6 +345,44 @@ Restart your app server
 
 Allow mail to be piped to the incoming mail handler scripts.
 
+
+### Exim
+
+
+
+In `/var/www/alaveteli/config/aliases`, uncomment the line 
+
+```
+#^foi\\+.*: "|/home/vagrant/alaveteli/script/mailin", backupfoi
+```
+if you're switching ruby system wide or  
+```
+#^foi\\+.*: "|/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin", backupfoi
+```
+if you're switching using rbenv. 
+Remove the line 
+
+```
+^foi\\+.*: "|/home/vagrant/alaveteli/script/defer"
+```
+
+If you have alaveteli set up to filter messages to site admin addresses, uncomment the line
+
+```
+#user-support:     |/var/www/alaveteli/script/handle-mail-replies
+```
+
+for site-wide ruby or 
+
+```
+#user-support:     "|/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies"
+```
+for `rbenv` ruby. Remove the line 
+```
+user-support:     |/var/www/alaveteli/script/defer
+```
+
+
 ### Postfix
 
 In /etc/postfix/master.cf, uncomment the line
@@ -353,7 +391,14 @@ In /etc/postfix/master.cf, uncomment the line
 #alaveteli unix - n n - 50 pipe flags=R user=alaveteli argv=/var/www/alaveteli/script/mailin
 ```
 
-and remove the line 
+for site-wide ruby, or 
+
+```
+#alaveteli unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin
+```
+
+for per-user ruby with `rbenv`. Remove the line 
 
 ```
 alaveteli unix - n n - 50 pipe flags=R user=alaveteli argv=/var/www/alaveteli/script/defer
@@ -366,8 +411,14 @@ If you have alaveteli set up to filter messages to site admin addresses, restore
 #alaveteli_replies unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/var/www/alaveteli/script/handle-mail-replies
 ```
+for site-wide ruby, or 
 
-and remove the line 
+```
+#alaveteli_replies unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies
+```
+
+for per-user ruby with `rbenv`. Remove the line 
 
 ```
 alaveteli_replies unix - n n - 50 pipe flags=R user=alaveteli argv=/var/www/alaveteli/script/defer
@@ -378,3 +429,4 @@ Reload postfix:
 ```
 postfix reload
 ```
+
