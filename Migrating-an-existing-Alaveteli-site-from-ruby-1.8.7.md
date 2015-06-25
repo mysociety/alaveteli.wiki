@@ -262,9 +262,6 @@ To fix the data:
 bundle exec rake temp:fix_invalid_utf8 DRYRUN=0
 ```
 
-
-
-
 ## 8. Bring your site back up
 
 Remove `public/down.html` 
