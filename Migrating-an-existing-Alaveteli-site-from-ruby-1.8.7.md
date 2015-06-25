@@ -135,6 +135,18 @@ with
 ```alaveteli unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/var/www/alaveteli/script/defer```
 
+If you have alaveteli set up to filter messages to site admin addresses, redirect that to the `defer` script too - replace the line
+
+```
+alaveteli_replies unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/var/www/alaveteli/script/handle-mail-replies
+```
+
+with  
+
+```alaveteli_replies unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/var/www/alaveteli/script/defer```
+
 ```postfix reload```
 
 ## 5. Switch ruby version 
