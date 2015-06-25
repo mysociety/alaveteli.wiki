@@ -25,7 +25,7 @@ Install rbenv:
 ```
 sudo apt-get install rbenv
 ```
-Then follow the instructions from https://wiki.debian.org/Ruby:
+Then follow the instructions from https://wiki.debian.org/Ruby, as your deployment user:
 
 ```
 $ ruby -v
@@ -47,7 +47,7 @@ Logout and login again and you'll be able to switch the default user back and fo
 
 #### Ubuntu Precise
 
-For Ubuntu, to install `rbenv` to allow you to set the default ruby interpreter on a per-user basis:
+For Ubuntu, to install `rbenv` to allow you to set the default ruby interpreter on a per-user basis, run the following as your deployment user:
 
 ```
 $ ruby -v
