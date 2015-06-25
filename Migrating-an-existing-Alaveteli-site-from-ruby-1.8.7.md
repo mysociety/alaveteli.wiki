@@ -106,10 +106,6 @@ Create the `down.html` page in `public` (there's an example `down.default.html` 
 
 Make sure incoming email will be deferred by your MTA. 
 
-### Exim example
-
-### Postfix example 
-
 Create a `defer` script: 
 
 ```
@@ -124,6 +120,10 @@ Make it executable:
 ```
 chmod a+x /var/www/alaveteli/script/defer
 ```
+
+### Exim example
+
+### Postfix example 
 
 In `/etc/postfix/master.cf`, replace the line 
 
