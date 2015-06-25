@@ -102,7 +102,7 @@ https://github.com/mysociety/alaveteli/blob/upgrade-support/config/nginx.conf.ex
 
 https://github.com/mysociety/alaveteli/blob/release/0.22/config/httpd.conf-example#L56-76
 
-Create the `down.html` page in `public` (there's an example `down.default.html` that you can customise.
+Create the `down.html` page in `public` (there's an example `down.default.html` that you can customise.)
 
 Make sure incoming email will be deferred by your MTA. 
 
