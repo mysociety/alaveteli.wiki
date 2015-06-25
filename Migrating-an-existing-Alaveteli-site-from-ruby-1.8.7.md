@@ -1,3 +1,5 @@
+Note: Throughout this guide we assume that the Alaveteli deployment user is called `alaveteli`. If this is not true for your install, you will need to modify the home directory paths referenced to the home directory of your deployment user.
+
 ## 1. Preparation
 
 ### Upgrade from Squeeze to Wheezy
