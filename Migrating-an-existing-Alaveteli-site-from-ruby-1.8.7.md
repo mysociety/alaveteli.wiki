@@ -220,7 +220,7 @@ Uncomment [the line](https://github.com/mysociety/alaveteli/blob/develop/config/
 
 #### Daemons 
 
-Uncomment [the line](https://github.com/mysociety/alaveteli/blob/develop/config/alert-tracks-debian.example#L29) that adds the `rbenv` shims to the script's `PATH` 
+Uncomment [the line](https://github.com/mysociety/alaveteli/blob/develop/config/alert-tracks-debian.example#L29) that adds the `rbenv` shims to each script's `PATH` 
 
 #### Mail handling scripts
 
