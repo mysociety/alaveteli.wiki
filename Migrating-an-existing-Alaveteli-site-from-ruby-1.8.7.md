@@ -112,14 +112,18 @@ Make sure incoming email will be deferred by your MTA.
 
 Create a `defer` script: 
 
-```cat >> /var/www/alaveteli/script/defer << EOF
+```
+cat >> /var/www/alaveteli/script/defer << EOF
 #!/bin/bash
 exit 75
-EOF```
+EOF
+```
 
 Make it executable:
 
-```chmod a+x /var/www/alaveteli/script/defer```
+```
+chmod a+x /var/www/alaveteli/script/defer
+```
 
 In `/etc/postfix/master.cf`, replace the line 
 
