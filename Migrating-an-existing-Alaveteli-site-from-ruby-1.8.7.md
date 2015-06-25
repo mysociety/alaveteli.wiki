@@ -198,7 +198,7 @@ Uncomment line with shim path
 
 #### Daemons 
 
-Uncomment line with shim path
+Uncomment [the line](https://github.com/mysociety/alaveteli/blob/develop/config/alert-tracks-debian.example#L29) that adds the `rbenv` shims to the script's `$PATH` 
 
 #### Mail handling scripts
 
