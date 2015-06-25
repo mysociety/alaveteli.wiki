@@ -243,6 +243,21 @@ to read
 #alaveteli unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin
 ```
+If you have alaveteli set up to filter messages to site admin addresses, edit the commented-out line
+
+```
+#alaveteli_replies unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/var/www/alaveteli/script/handle-mail-replies
+
+```
+
+to read 
+
+```
+#alaveteli_replies unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies
+
+```
 
 Reload postfix
 ```
@@ -251,9 +266,29 @@ postfix reload
 
 ##### Exim
 
-Edit the file `/var/www/alaveteli/config/aliases` to read
+Edit the commented out pipe line in the file `/var/www/alaveteli/config/aliases`
+
 ```
-^foi\\+.*: "|/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin", backupfoi
+#^foi\\+.*: "|/home/vagrant/alaveteli/script/mailin", backupfoi
+```
+
+ to read
+
+```
+#^foi\\+.*: "|/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin", backupfoi
+```
+
+
+If you have alaveteli set up to filter messages to site admin addresses, edit the commented-out line
+
+```
+#user-support:     |/var/www/alaveteli/script/handle-mail-replies
+```
+
+to read
+
+```
+#user-support:     "|/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies"
 ```
 
 Reload exim
