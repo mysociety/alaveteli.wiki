@@ -246,9 +246,24 @@ service exim4 restart
 
 One of the big differences between ruby 1.8.7 and later versions of ruby is in the handling of character encodings. You can read more about this in http://yehudakatz.com/2010/05/05/ruby-1-9-encodings-a-primer-and-the-solution-for-rails/.
 
-TODO what to do about each of the issues in the rake task e.g. ideas about how to clean up. More detail on how to run the script.
+We've added a temporary task to Alaveteli in Release 0.22 to help clean up any badly encoded data already in the database. 
 
 Note: if you first installed Alaveteli at version 0.19 or later, your database should be `UTF-8` by default, so you shouldn't have any badly encoded existing data in the database.
+
+To run the task in `dryrun` mode to get a preview of the data to be fixed:
+
+```
+bundle exec rake temp:fix_invalid_utf8
+```
+
+To fix the data:
+
+```
+bundle exec rake temp:fix_invalid_utf8 DRYRUN=0
+```
+
+
+
 
 ## 8. Bring your site back up
 
