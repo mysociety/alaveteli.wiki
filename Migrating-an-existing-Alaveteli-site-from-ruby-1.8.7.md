@@ -225,8 +225,16 @@ Uncomment [the line](https://github.com/mysociety/alaveteli/blob/develop/config/
 
 #### Mail handling scripts
 
-Create wrapper in user's home directory using rake task
+Create a mail script wrapper in your deployment user's home directory 
+
+```
+bundle exec rake config_files:convert_wrapper DEPLOY_USER=alaveteli SCRIPT_FILE=config/run-with-rbenv-path.example > /home/alaveteli/run-with-rbenv-path
+```
 Make it executable 
+
+```
+chmod a+x /home/alaveteli/run-with-rbenv-path
+```
 
 ##### Postfix
 
