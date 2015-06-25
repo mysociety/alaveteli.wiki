@@ -188,6 +188,13 @@ If you're using `rbenv` you need to make sure that the correct ruby version will
 #### App
 
 Uncomment [the line](https://github.com/mysociety/alaveteli/blob/develop/config/httpd.conf-example#L30) in `httpd.conf` that sets `PassengerRuby` to the `rbenv` ruby. If the name of your deployment user is not `alaveteli`, you will need to update the line to reference the home directory of your own deployment user.
+
+Set the new ruby version globally for the Alaveteli deployment user. From their account: 
+
+```
+rbenv global ruby1.9.1
+```
+
 #### Crons
 
 Uncomment [the line](https://github.com/mysociety/alaveteli/blob/develop/config/crontab-example#L10) that adds the `rbenv` shims to the cron file's `PATH`.
