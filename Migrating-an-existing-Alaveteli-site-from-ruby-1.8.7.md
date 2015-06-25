@@ -92,6 +92,10 @@ TODO: check these instructions
 
 ## 4. Bring your site down
 
+* Make sure your webserver config redirects traffic to a maintenance page if one exists
+* Put up the maintenance page
+* Make sure incoming email will be deferred
+
 ## 5. Switch ruby version 
 
 ### System wide switch 
