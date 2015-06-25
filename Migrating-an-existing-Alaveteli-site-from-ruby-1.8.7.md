@@ -16,7 +16,7 @@ Alaveteli currently supports ruby 1.9.3 and 2.0.0. Although 1.9.3 [is end-of-lif
 
 ## 3. Install a ruby version manager (optional)
 
-You can switch  ruby system-wide, or just for the user that runs your Alaveteli site. Switching ruby system-wide is a bit simpler. However, one advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your alaveteli install. You may also have other ruby code running on your server that you want to keep running under 1.8.7. These instructions cover switching ruby on a per-user basis using the ruby version manager [`rbenv`](https://github.com/sstephenson/rbenv) - this is packaged in both our supported OSes and is [less invasive](https://github.com/sstephenson/rbenv/wiki/Why-rbenv%F) than [`RVM`](https://rvm.io/). At mySociety, we set the ruby version per user for the Alaveteli installs that we host using `rbenv`. 
+You can switch  ruby system-wide, or just for the user that runs your Alaveteli site. Switching ruby system-wide is a bit simpler. However, one advantage of setting the ruby version on a per-user basis is that you can run the script to detect poorly encoded data under your new ruby version _before_ upgrading your Alaveteli install. You may also have other ruby code running on your server that you want to keep running under 1.8.7. These instructions cover switching ruby on a per-user basis using the ruby version manager [`rbenv`](https://github.com/sstephenson/rbenv) - this is packaged in both our supported OSes and is [less invasive](https://github.com/sstephenson/rbenv/wiki/Why-rbenv%F) than [`RVM`](https://rvm.io/). At mySociety, we set the ruby version per user for the Alaveteli installs that we host using `rbenv`. 
 
 #### Debian Wheezy
 
@@ -87,7 +87,7 @@ Logout and login again and you'll be able to switch the default user back and fo
 
 ## 4. Bring your site down
 
-Make sure your webserver config redirects traffic to a `down.html` maintenance page if one exists in the `public` directory of alaveteli
+Make sure your webserver config redirects traffic to a `down.html` maintenance page if one exists in the `public` directory of Alaveteli.
 
 ###Nginx example 
 
@@ -131,7 +131,7 @@ and add a line
 ^foi\\+.*: "|/home/vagrant/alaveteli/script/defer"
 ```
 
-If you have alaveteli set up to filter messages to site admin addresses, redirect that to the `defer` script too. Comment out the line
+If you have Alaveteli set up to filter messages to site admin addresses, redirect that to the `defer` script too. Comment out the line
 
 ```
 user-support:     |/var/www/alaveteli/script/handle-mail-replies
@@ -154,7 +154,7 @@ and add a line below it:
 ```alaveteli unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/var/www/alaveteli/script/defer```
 
-If you have alaveteli set up to filter messages to site admin addresses, redirect that to the `defer` script too. Comment out the line
+If you have Alaveteli set up to filter messages to site admin addresses, redirect that to the `defer` script too. Comment out the line
 
 ```
 alaveteli_replies unix  - n n - 50 pipe
@@ -286,7 +286,7 @@ Edit the commented out pipe line in the file `/var/www/alaveteli/config/aliases`
 ```
 
 
-If you have alaveteli set up to filter messages to site admin addresses, edit the commented-out line
+If you have Alaveteli set up to filter messages to site admin addresses, edit the commented-out line
 
 ```
 #user-support:     |/var/www/alaveteli/script/handle-mail-replies
@@ -365,7 +365,7 @@ Remove the line
 ^foi\\+.*: "|/home/vagrant/alaveteli/script/defer"
 ```
 
-If you have alaveteli set up to filter messages to site admin addresses, uncomment the line
+If you have Alaveteli set up to filter messages to site admin addresses, uncomment the line
 
 ```
 #user-support:     |/var/www/alaveteli/script/handle-mail-replies
@@ -404,7 +404,7 @@ alaveteli unix - n n - 50 pipe flags=R user=alaveteli argv=/var/www/alaveteli/sc
 ```
 
 
-If you have alaveteli set up to filter messages to site admin addresses, restore that pipe too. Uncomment the line
+If you have Alaveteli set up to filter messages to site admin addresses, restore that pipe too. Uncomment the line
 
 ```
 #alaveteli_replies unix  - n n - 50 pipe
