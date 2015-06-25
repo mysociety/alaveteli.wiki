@@ -237,3 +237,7 @@ TODO what to do about each of the issues in the rake task e.g. ideas about how t
 Note: if you first installed Alaveteli at version 0.19 or later, your database should be `UTF-8` by default, so you shouldn't have any badly encoded existing data in the database.
 
 ## 8. Bring your site back up
+
+Remove `public/down.html` 
+
+Allow mail to be piped to the incoming mail handler scripts.
