@@ -121,9 +121,9 @@ Make it executable:
 chmod a+x /var/www/alaveteli/script/defer
 ```
 
-### Exim example
+### Exim
 
-### Postfix example 
+### Postfix
 
 In `/etc/postfix/master.cf`, replace the line 
 
