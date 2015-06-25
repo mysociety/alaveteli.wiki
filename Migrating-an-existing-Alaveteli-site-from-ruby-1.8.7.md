@@ -249,7 +249,7 @@ to read
 
 ```
 #alaveteli unix  - n n - 50 pipe
-  flags=R user=alaveteli argv=/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin
+  flags=R user=alaveteli argv=/home/alaveteli/run-with-rbenv-path /var/www/alaveteli/script/mailin
 ```
 If you have alaveteli set up to filter messages to site admin addresses, edit the commented-out line
 
@@ -263,7 +263,7 @@ to read
 
 ```
 #alaveteli_replies unix  - n n - 50 pipe
-  flags=R user=alaveteli argv=/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies
+  flags=R user=alaveteli argv=/home/alaveteli/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies
 
 ```
 
@@ -283,7 +283,7 @@ Edit the commented out pipe line in the file `/var/www/alaveteli/config/aliases`
  to read
 
 ```
-#^foi\\+.*: "|/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin", backupfoi
+#^foi\\+.*: "|/home/alaveteli/run-with-rbenv-path /var/www/alaveteli/script/mailin", backupfoi
 ```
 
 
@@ -296,7 +296,7 @@ If you have alaveteli set up to filter messages to site admin addresses, edit th
 to read
 
 ```
-#user-support:     "|/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies"
+#user-support:     "|/home/alaveteli/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies"
 ```
 
 Reload exim
@@ -357,7 +357,7 @@ In `/var/www/alaveteli/config/aliases`, uncomment the line
 ```
 if you're switching ruby system wide or  
 ```
-#^foi\\+.*: "|/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin", backupfoi
+#^foi\\+.*: "|/home/alaveteli/run-with-rbenv-path /var/www/alaveteli/script/mailin", backupfoi
 ```
 if you're switching using rbenv. 
 Remove the line 
@@ -375,7 +375,7 @@ If you have alaveteli set up to filter messages to site admin addresses, uncomme
 for site-wide ruby or 
 
 ```
-#user-support:     "|/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies"
+#user-support:     "|/home/alaveteli/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies"
 ```
 for `rbenv` ruby. Remove the line 
 ```
@@ -395,7 +395,7 @@ for site-wide ruby, or
 
 ```
 #alaveteli unix  - n n - 50 pipe
-  flags=R user=alaveteli argv=/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin
+  flags=R user=alaveteli argv=/home/alaveteli/run-with-rbenv-path /var/www/alaveteli/script/mailin
 ```
 
 for per-user ruby with `rbenv`. Remove the line 
@@ -415,7 +415,7 @@ for site-wide ruby, or
 
 ```
 #alaveteli_replies unix  - n n - 50 pipe
-  flags=R user=alaveteli argv=/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies
+  flags=R user=alaveteli argv=/home/alaveteli/run-with-rbenv-path /var/www/alaveteli/script/handle-mail-replies
 ```
 
 for per-user ruby with `rbenv`. Remove the line 
