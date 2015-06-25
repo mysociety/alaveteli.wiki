@@ -1,4 +1,4 @@
-Note: Throughout this guide we assume that the Alaveteli deployment user is called `alaveteli`. If this is not true for your install, you will need to modify the home directory paths referenced to the home directory of your deployment user.
+Note: Throughout this guide we assume that the Alaveteli deployment user is called `alaveteli`. If this is not true for your install, you will need to modify the home directory paths referenced to the home directory of your deployment user. We also assume that your Alaveteli application is installed in `/var/www/alaveteli`. Again, if this is not true, adjust the paths in this guide to match the location of your Alaveteli install.
 
 ## 1. Preparation
 
