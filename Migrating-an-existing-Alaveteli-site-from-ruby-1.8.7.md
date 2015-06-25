@@ -39,9 +39,6 @@ $ rbenv alternatives
 $ rbenv versions
   1.8.7-debian
   1.9.3-debian
-$ rbenv global 1.9.3-debian 
-$ ruby -v
-ruby 1.8.7 (2011-06-30 patchlevel 352) [x86_64-linux]
 ```
 Logout and login again and you'll be able to switch the default user back and forth.
 
@@ -83,10 +80,9 @@ $ rbenv alternatives
 $ rbenv versions
   1.8.7-debian
   1.9.3-debian
-$ rbenv global 1.9.3-debian 
-$ ruby -v
-ruby 1.9.3p0 (2011-10-30 revision 33570) [x86_64-linux]
 ```
+Logout and login again and you'll be able to switch the default user back and forth.
+
 
 TODO: check these instructions
 
