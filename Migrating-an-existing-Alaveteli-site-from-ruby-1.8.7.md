@@ -102,8 +102,36 @@ https://github.com/mysociety/alaveteli/blob/upgrade-support/config/nginx.conf.ex
 
 https://github.com/mysociety/alaveteli/blob/release/0.22/config/httpd.conf-example#L56-76
 
-* Put up the maintenance page
-* Make sure incoming email will be deferred
+Create the `down.html` page in `public` (there's an example `down.default.html` that you can customise.
+
+Make sure incoming email will be deferred by your MTA. 
+
+### Exim example
+
+### Postfix example 
+
+Create a `defer` script: 
+
+```cat >> /var/www/alaveteli/script/defer << EOF
+#!/bin/bash
+exit 75
+EOF```
+
+Make it executable:
+
+```chmod a+x /var/www/alaveteli/script/defer```
+
+In `/etc/postfix/master.cf`, replace the line 
+
+```alaveteli unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/var/www/alaveteli/script/mailin```
+
+with 
+
+```alaveteli unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/var/www/alaveteli/script/defer```
+
+```postfix reload```
 
 ## 5. Switch ruby version 
 
