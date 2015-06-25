@@ -104,6 +104,8 @@ https://github.com/mysociety/alaveteli/blob/release/0.22/config/httpd.conf-examp
 
 Create the `down.html` page in `public` (there's an example `down.default.html` that you can customise.)
 
+## 5. Defer incoming email
+
 Make sure incoming email will be deferred by your MTA. 
 
 Create a `defer` script: 
@@ -127,24 +129,24 @@ TODO
 
 ### Postfix
 
-In `/etc/postfix/master.cf`, replace the line 
+In `/etc/postfix/master.cf`, comment out the line 
 
 ```alaveteli unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/var/www/alaveteli/script/mailin```
 
-with 
+and add a line below it:
 
 ```alaveteli unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/var/www/alaveteli/script/defer```
 
-If you have alaveteli set up to filter messages to site admin addresses, redirect that to the `defer` script too. Replace the line
+If you have alaveteli set up to filter messages to site admin addresses, redirect that to the `defer` script too. Comment out the line
 
 ```
 alaveteli_replies unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/var/www/alaveteli/script/handle-mail-replies
 ```
 
-with  
+and add a line below it:
 
 ```alaveteli_replies unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/var/www/alaveteli/script/defer```
@@ -153,7 +155,7 @@ Reload postfix:
 
 ```postfix reload```
 
-## 5. Switch ruby version 
+## 6. Switch ruby version 
 
 ### System wide switch 
 ####Debian Wheezy
@@ -208,14 +210,14 @@ Make it executable
 Edit the line 
 
 ```
-alaveteli unix  - n n - 50 pipe
+#alaveteli unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/var/www/alaveteli/script/mailin
 ```
 
 to read 
 
 ```
-alaveteli unix  - n n - 50 pipe
+#alaveteli unix  - n n - 50 pipe
   flags=R user=alaveteli argv=/home/[deploy user]/run-with-rbenv-path /var/www/alaveteli/script/mailin
 ```
 
@@ -240,11 +242,11 @@ service exim4 restart
 
 
 
-## 6.  Install ruby dependencies
+## 7.  Install ruby dependencies under the new ruby version
 
 `script/rails-post-deploy`
 
-## 7.  Clean up any badly-encoded data
+## 8.  Clean up any badly-encoded data
 
 One of the big differences between ruby 1.8.7 and later versions of ruby is in the handling of character encodings. You can read more about this in http://yehudakatz.com/2010/05/05/ruby-1-9-encodings-a-primer-and-the-solution-for-rails/.
 
@@ -264,7 +266,7 @@ To fix the data:
 bundle exec rake temp:fix_invalid_utf8 DRYRUN=0
 ```
 
-## 8. Bring your site back up
+## 9. Bring your site back up
 
 Remove `public/down.html` 
 
@@ -273,33 +275,36 @@ Restart your app server
 ```service alaveteli restart```
 
 
+## 10. Restore incoming email handling
+
 Allow mail to be piped to the incoming mail handler scripts.
 
 ### Postfix
 
-In /etc/postfix/master.cf, replace the line
+In /etc/postfix/master.cf, uncomment the line
+
+```
+#alaveteli unix - n n - 50 pipe flags=R user=alaveteli argv=/var/www/alaveteli/script/mailin
+```
+
+and remove the line 
 
 ```
 alaveteli unix - n n - 50 pipe flags=R user=alaveteli argv=/var/www/alaveteli/script/defer
 ```
 
-with
+
+If you have alaveteli set up to filter messages to site admin addresses, restore that pipe too. Uncomment the line
 
 ```
-alaveteli unix - n n - 50 pipe flags=R user=alaveteli argv=/var/www/alaveteli/script/mailin
+#alaveteli_replies unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/var/www/alaveteli/script/handle-mail-replies
 ```
 
-If you have alaveteli set up to filter messages to site admin addresses, restore that pipe too. Replace the line
+and remove the line 
 
 ```
-alaveteli_replies unix  - n n - 50 pipe
-  flags=R user=alaveteli argv=/var/www/alaveteli/script/defer
-```
-
-with
-
-```
-alaveteli_replies unix - n n - 50 pipe flags=R user=alaveteli argv=/var/www/alaveteli/script/handle-mail-replies
+alaveteli_replies unix - n n - 50 pipe flags=R user=alaveteli argv=/var/www/alaveteli/script/defer
 ```
 
 Reload postfix:
