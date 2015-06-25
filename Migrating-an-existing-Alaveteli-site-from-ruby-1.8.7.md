@@ -269,4 +269,9 @@ bundle exec rake temp:fix_invalid_utf8 DRYRUN=0
 
 Remove `public/down.html` 
 
+Restart your app server 
+
+```service alaveteli restart```
+
+
 Allow mail to be piped to the incoming mail handler scripts.
