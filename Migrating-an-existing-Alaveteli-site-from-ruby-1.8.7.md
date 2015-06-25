@@ -121,7 +121,27 @@ chmod a+x /var/www/alaveteli/script/defer
 
 ### Exim
 
-TODO
+In `/var/www/alaveteli/config/aliases`, comment out the line
+
+```
+^foi\\+.*: "|/home/vagrant/alaveteli/script/mailin"
+```
+and add a line 
+
+```
+^foi\\+.*: "|/home/vagrant/alaveteli/script/defer"
+```
+
+If you have alaveteli set up to filter messages to site admin addresses, redirect that to the `defer` script too. Comment out the line
+
+```
+user-support:     |/var/www/alaveteli/script/handle-mail-replies
+```
+and add a line 
+```
+user-support:     |/var/www/alaveteli/script/defer
+```
+
 
 ### Postfix
 
