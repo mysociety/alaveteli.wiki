@@ -92,7 +92,16 @@ TODO: check these instructions
 
 ## 4. Bring your site down
 
-* Make sure your webserver config redirects traffic to a `down.html` maintenance page if one exists in the `public` directory of alaveteli
+Make sure your webserver config redirects traffic to a `down.html` maintenance page if one exists in the `public` directory of alaveteli
+
+###Nginx example 
+
+https://github.com/mysociety/alaveteli/blob/upgrade-support/config/nginx.conf.example#L25
+
+###Apache example
+
+https://github.com/mysociety/alaveteli/blob/release/0.22/config/httpd.conf-example#L56-76
+
 * Put up the maintenance page
 * Make sure incoming email will be deferred
 
