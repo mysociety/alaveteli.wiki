@@ -113,6 +113,12 @@ open tmp/brakeman.json
 # On the release date
 
 * Download and commit all the current translations to the current release branch
+
+```
+tx pull -a -f
+bundle exec rake gettext:clean
+```
+
 * Check `doc/CHANGES.md` is up to date with any fixes made on the release branch.
 * Update the current version in `doc/CHANGES.md`
 * Update the `ALAVETELI_VERSION` constant in the release branch.
