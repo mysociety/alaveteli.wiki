@@ -112,15 +112,15 @@ open tmp/brakeman.json
 
 # On the release date
 
-* Make sure that all dependent themes (alavetelitheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
-* Tag all the dependent themes with a `use-with-alaveteli-x.x.x` tag
 * Download and commit all the current translations to the current release branch
-* Update the `ALAVETELI_VERSION` constant in the release branch.
 * Check `doc/CHANGES.md` is up to date with any fixes made on the release branch.
 * Update the current version in `doc/CHANGES.md`
+* Update the `ALAVETELI_VERSION` constant in the release branch.
 * Merge the release branch into `master`
 * Tag that commit on the master branch with the release number
 * Merge the release back into the `develop` branch
+* Make sure that all dependent themes (alavetelitheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
+* Tag all the dependent themes with a `use-with-alaveteli-x.x.x` tag
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) with a link to the Changes file
 * Delete any topic branches that have been now merged to master (find candidates with `git branch --merged master`)
 * Update the AMI
