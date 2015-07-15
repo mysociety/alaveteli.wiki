@@ -48,6 +48,8 @@ tx pull -a -f
 
 ```
 bundle exec rake gettext:clean
+git add locale/
+git commit -m 'Update translations'
 ```
 
 * Check the translations for XSS insertion
