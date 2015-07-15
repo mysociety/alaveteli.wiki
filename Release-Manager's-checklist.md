@@ -44,15 +44,20 @@ script/test-vagrant-provisioning
 tx pull -a -f
 ```
 
-* Convert the translations to a standard msgmerge format and commit them (**This is important!** There's no revision history in Transifex!)
+* Convert the translations to a standard msgmerge format
 
 ```
 bundle exec rake gettext:clean
+```
+
+* Check the translations for XSS insertion
+* Commit the translations (**This is important!** There's no revision history in Transifex!)
+
+```
 git add locale/
 git commit -m 'Update translations'
 ```
 
-* Check the translations for XSS insertion
 * Regenerate the POT file and individual PO files for each language. (If the latter only creates the file `locale/im-config.pot` then [you need to unset the `TEXTDOMAIN` environment variable](https://github.com/grosser/gettext_i18n_rails/issues/110) and try again.)
 
 ```
