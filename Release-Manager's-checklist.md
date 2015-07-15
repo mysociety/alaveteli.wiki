@@ -8,6 +8,11 @@ The process begins when the `develop` branch (almost) reflects the desired state
    * Are there any migrations?
    * Is commonlib updated?
    * Are templates changed? (needs a note for people who customise them in their theme)
+
+````
+git diff --name-only master..release/[release number] app/views
+```
+
    * Anything else re-users need to know?
 * Pick a date for the release branch to be cut ("release candidate date")
 * Make an [announcement](https://www.transifex.com/projects/p/alaveteli/announcements/) to the translators that they should ensure they have any pending translations saved in Transifex before the release candidate date
