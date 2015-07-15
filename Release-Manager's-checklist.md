@@ -6,6 +6,11 @@ The process begins when the `develop` branch (almost) reflects the desired state
 
 * Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch - this should include:
    * Are there any migrations?
+
+```
+git diff --name-only master..release/[release number] db/migrate
+```
+
    * Is commonlib updated?
    * Are templates changed? (needs a note for people who customise them in their theme)
 
