@@ -99,12 +99,6 @@ msgattrib --no-fuzzy -o locale/LANG/app.po locale/LANG/app.po
 bundle exec rake gettext:clean
 ```
 
-* Create the release branch from the `develop` branch - call it `release/[release number]`
-
-```
-git checkout -b release/[release number] develop
-```
-
 * Run brakeman
 
 ```sh
@@ -124,6 +118,12 @@ open tmp/brakeman.json
 
 * Look for deprecation notices; remove code
 * Test/fix the release
+* Create the release branch from the `develop` branch - call it `release/[release number]`
+
+```
+git checkout -b release/[release number] develop
+git push origin release/[release number]
+```
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
 * Fix any issues reported by testers 
 
