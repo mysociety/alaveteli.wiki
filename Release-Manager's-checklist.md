@@ -162,7 +162,7 @@ git push origin master --tags
 
 ```
 git checkout develop
-git merge master
+git merge --no-ff master
 git push origin develop
 ```
 
