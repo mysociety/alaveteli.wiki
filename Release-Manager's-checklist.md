@@ -152,7 +152,20 @@ git merge --no-ff release/[release number]
 git tag -a [release number] -m "[release number]"
 ```
 
+* Push the release and the tag
+
+```
+git push origin master --tags
+```
+
 * Merge the release back into the `develop` branch
+
+```
+git checkout develop
+git merge master
+git push origin develop
+```
+
 * Make sure that all dependent themes (alavetelitheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
 * Tag all the dependent themes with a `use-with-alaveteli-x.x.x` tag
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) with a link to the Changes file
