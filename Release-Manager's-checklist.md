@@ -140,7 +140,18 @@ bundle exec rake gettext:clean
 * Update the current version in `doc/CHANGES.md`
 * Update the `ALAVETELI_VERSION` constant in the release branch.
 * Merge the release branch into `master`
+
+```
+git checkout master
+git merge --no-ff release/[release number]
+```
+
 * Tag that commit on the master branch with the release number
+
+```
+git tag -a [release number] -m "[release number]"
+```
+
 * Merge the release back into the `develop` branch
 * Make sure that all dependent themes (alavetelitheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
 * Tag all the dependent themes with a `use-with-alaveteli-x.x.x` tag
