@@ -97,6 +97,8 @@ msgattrib --no-fuzzy -o locale/LANG/app.po locale/LANG/app.po
 
 ```
 bundle exec rake gettext:clean
+git add locale/
+git commit -m 'Generate translations'
 ```
 
 * Run brakeman
