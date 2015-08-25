@@ -18,6 +18,10 @@ bundle exec rake gettext:clean
 git add locale
 git commit -m 'Update translations'
 
+#
+# Bump the ALAVETELI_VERSION constant in config/initializers/alaveteli.rb
+#
+
 # Merge the hotfix branch
 git checkout master
 git merge --no-ff hotfix/x.x.x.x
