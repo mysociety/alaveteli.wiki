@@ -36,6 +36,6 @@ git push --tags origin master
 git checkout develop
 git fetch origin
 git rebase origin/develop
-git merge --no-ff hotfix/x.x.x.x
+git merge --no-ff master
 git push origin develop
 ```
