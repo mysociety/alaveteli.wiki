@@ -4,6 +4,7 @@ The process begins when the `develop` branch (almost) reflects the desired state
 
 # Before the release candidate date
 
+* Remove any deprecated code scheduled for removal in this release - you can find it by grepping for `[DEPRECATION]` in the code
 * Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch - this should include:
    * Are there any migrations?
 
