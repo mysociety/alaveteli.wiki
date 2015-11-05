@@ -16,7 +16,7 @@ git diff --name-only master..release/[release number] db/migrate
    * Are templates changed? (needs a note for people who customise them in their theme)
 
 ````
-git diff --name-only master..release/[release number] app/views
+git --no-pager diff --name-only --diff-filter=DMRT master..develop app/views
 ```
 
    * Anything else re-users need to know?
