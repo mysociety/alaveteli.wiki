@@ -17,11 +17,11 @@ Generate the source `.pot`
 
 Manually add `THEME_DIR/locale-theme/app.pot` to the theme's Transifex project
 
-![]()
+![Add the source file](http://i.imgur.com/kaqlMyM.png)
 
 Manually add the available translation languages to the theme's Transifex project
 
-![]()
+![Add theme languages](http://i.imgur.com/nLXQPwJ.png)
 
 Pull, clean and re-push the translations
 
