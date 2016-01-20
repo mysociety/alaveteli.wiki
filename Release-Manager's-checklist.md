@@ -161,12 +161,16 @@ git tag -a [release number] -m "[release number]"
 git push origin master --tags
 ```
 
-* Merge the release back into the `develop` branch
+* Merge the release back into the `develop` and `wdtk` branches
 
 ```
 git checkout develop
 git merge --no-ff master
 git push origin develop
+
+git checkout wdtk
+git merge --no-ff master
+git push origin wdtk
 ```
 
 * Make sure that all dependent themes (alavetelitheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
