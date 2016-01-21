@@ -13,7 +13,7 @@
 [Customize the site](http://alaveteli.org/docs/getting_started/#step-three-customise-the-site)
 - [ ] Create a logo for the site (partner)
 - [ ] Choose photo for homepage banner and send to mySociety (partner)
-- [ ] Choose a primary colour for the site banner and other UI elements (partner)
+- [ ] Choose a primary colour for the site (banner and other UI elements) (partner)
 - [ ] Set up social media accounts for the site, tell mySociety what they are (partner)
 - [ ] Configure social media accounts for the site (mySociety)
 - [ ] Buy domain name (partner)
