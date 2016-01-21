@@ -1,10 +1,11 @@
 [Set up and get to know the site] (http://alaveteli.org/docs/getting_started/#step-one-get-a-working-uncustomised-version-running)
-- [x] Get an uncustomised version of the site running (mySociety). Here it is: http://colombia.alaveteli.org/ 
+- [ ] Get an uncustomised version of the site running (mySociety).
 - [ ] Give mySociety a list of email addresses to be used for support mail - so when someone using the site needs help and mails `team@[sitename]`, who should receive the emails? (partner) 
 - [ ] Create accounts on the site for partner team (partner)
 - [ ] Set up admin accounts for the partner team (mySociety)
-- [x] Add email override for authorities so that all emails go to `team@` address (mySociety)
+- [ ] Add email override for authorities so that all emails go to `team@` address (mySociety)
 - [ ] Play with the site to see how it works as a user, as an administrator, and as a public authority (partner)
+- [ ] Add some authorities the site using the admin interface (partner)
 
 [Gather public authority information](http://alaveteli.org/docs/getting_started/#step-two-start-to-gather-data-about-public-authorities)
 - [ ] Gather authority email addresses (partner) - [format template](https://docs.google.com/spreadsheets/d/13EIEydU9tufH53VMNHb_oU7vBBpR_QVk6K0s6jpW5Dw/edit?hl=en_US#gid=0) and [format help](http://alaveteli.org/docs/running/admin_manual/#creating-changing-and-uploading-public-authority-data).
@@ -25,7 +26,7 @@
 - [ ] Choose photo for homepage banner and send to mySociety (partner)
 
 [Translate the site]( http://alaveteli.org/docs/getting_started/#step-four-translate-everything)
-- [ ] Look at the Spanish translation in Transifex and let us know if okay to use as it is, or if changes need to be made (partner)
+- [ ] Translate the text in Transifex, or see if an existing translation can be used (partner)
 - [ ] Write the help pages for the site (partner). Common help pages are [here](http://alaveteli.org/docs/customising/themes/#customising-the-help-pages), but others can be added and some omitted. 
 
 Launch the site 
