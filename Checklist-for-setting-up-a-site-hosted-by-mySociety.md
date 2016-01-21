@@ -11,7 +11,9 @@
 - [ ] Gather authority email addresses (partner) - [format template](https://docs.google.com/spreadsheets/d/13EIEydU9tufH53VMNHb_oU7vBBpR_QVk6K0s6jpW5Dw/edit?hl=en_US#gid=0) and [format help](http://alaveteli.org/docs/running/admin_manual/#creating-changing-and-uploading-public-authority-data).
 
 [Customize the site](http://alaveteli.org/docs/getting_started/#step-three-customise-the-site)
-- [ ] Create a logo for the site (partner) 
+- [ ] Create a logo for the site (partner)
+- [ ] Choose photo for homepage banner and send to mySociety (partner)
+- [ ] Choose a primary colour for the site banner and other UI elements (partner)
 - [ ] Set up social media accounts for the site, tell mySociety what they are (partner)
 - [ ] Configure social media accounts for the site (mySociety)
 - [ ] Buy domain name (partner)
@@ -23,7 +25,6 @@
 - [ ] Configure the analytics account on the site and in ProjectDB (mySociety)
 - [ ] Acquire and install an SSL certificate for the site (mySociety)
 - [ ] Add public holidays to the site using the admin interface (partner)
-- [ ] Choose photo for homepage banner and send to mySociety (partner)
 
 [Translate the site]( http://alaveteli.org/docs/getting_started/#step-four-translate-everything)
 - [ ] Translate the text in Transifex, or see if an existing translation can be used (partner)
