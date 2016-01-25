@@ -11,9 +11,16 @@
 - [ ] Gather authority email addresses (partner) - [format template](https://docs.google.com/spreadsheets/d/13EIEydU9tufH53VMNHb_oU7vBBpR_QVk6K0s6jpW5Dw/edit?hl=en_US#gid=0) and [format help](http://alaveteli.org/docs/running/admin_manual/#creating-changing-and-uploading-public-authority-data).
 
 ## [Customize the site](http://alaveteli.org/docs/getting_started/#step-three-customise-the-site)
+
+### Provide your theme colours
+
 - [ ] Create a logo for the site (partner)
 - [ ] Choose photo for homepage banner and send to mySociety (partner)
 - [ ] Choose a primary colour for the site (banner and other UI elements) (partner)
+
+Take a look at our [[example theme|initial-theme-customisation]] to get an idea of how your Alaveteli will look.
+
+### More customization
 - [ ] Set up social media accounts for the site, tell mySociety what they are (partner)
 - [ ] Configure social media accounts for the site (mySociety)
 - [ ] Buy domain name (partner)
