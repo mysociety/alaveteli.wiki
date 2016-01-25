@@ -91,7 +91,7 @@ Make sure your webserver config redirects traffic to a `down.html` maintenance p
 
 ###Nginx example 
 
-https://github.com/mysociety/alaveteli/blob/upgrade-support/config/nginx.conf.example#L25
+https://github.com/mysociety/alaveteli/blob/release/0.22/config/nginx.conf.example#L25
 
 ###Apache example
 
