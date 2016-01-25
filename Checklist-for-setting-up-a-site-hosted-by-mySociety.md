@@ -1,4 +1,4 @@
-[Set up and get to know the site] (http://alaveteli.org/docs/getting_started/#step-one-get-a-working-uncustomised-version-running)
+## [Set up and get to know the site] (http://alaveteli.org/docs/getting_started/#step-one-get-a-working-uncustomised-version-running)
 - [ ] Get an uncustomised version of the site running (mySociety).
 - [ ] Give mySociety a list of email addresses to be used for support mail - so when someone using the site needs help and mails `team@[sitename]`, who should receive the emails? (partner) 
 - [ ] Create accounts on the site for partner team (partner)
@@ -7,10 +7,10 @@
 - [ ] Play with the site to see how it works as a user, as an administrator, and as a public authority (partner)
 - [ ] Add some authorities the site using the admin interface (partner)
 
-[Gather public authority information](http://alaveteli.org/docs/getting_started/#step-two-start-to-gather-data-about-public-authorities)
+## [Gather public authority information](http://alaveteli.org/docs/getting_started/#step-two-start-to-gather-data-about-public-authorities)
 - [ ] Gather authority email addresses (partner) - [format template](https://docs.google.com/spreadsheets/d/13EIEydU9tufH53VMNHb_oU7vBBpR_QVk6K0s6jpW5Dw/edit?hl=en_US#gid=0) and [format help](http://alaveteli.org/docs/running/admin_manual/#creating-changing-and-uploading-public-authority-data).
 
-[Customize the site](http://alaveteli.org/docs/getting_started/#step-three-customise-the-site)
+## [Customize the site](http://alaveteli.org/docs/getting_started/#step-three-customise-the-site)
 - [ ] Create a logo for the site (partner)
 - [ ] Choose photo for homepage banner and send to mySociety (partner)
 - [ ] Choose a primary colour for the site (banner and other UI elements) (partner)
@@ -26,21 +26,21 @@
 - [ ] Acquire and install an SSL certificate for the site (mySociety)
 - [ ] Add public holidays to the site using the admin interface (partner)
 
-[Translate the site]( http://alaveteli.org/docs/getting_started/#step-four-translate-everything)
+## [Translate the site]( http://alaveteli.org/docs/getting_started/#step-four-translate-everything)
 - [ ] Send a list of letters in in alphabetical order for each site language (except English) for the "Beginning with" list on http://demo.alaveteli.org/body/list/all (partner)
 - [ ] Translate the text in Transifex, or see if an existing translation can be used (partner)
 - [ ] Write the help pages for the site (partner). Common help pages are [here](http://alaveteli.org/docs/customising/themes/#customising-the-help-pages), but others can be added and some omitted. 
 
-Launch the site 
+## Launch the site 
 - [ ] Populate the site with some requests pre-launch with help from own contacts (partner)
 - [ ] Remove test data (mySociety)
 - [ ] Remove email override for authorities (mySociety)
 
-[Market the site](http://alaveteli.org/docs/getting_started/#step-six-market-the-website)
+## [Market the site](http://alaveteli.org/docs/getting_started/#step-six-market-the-website)
 - [ ] Think about launch event (partner) 
 - [ ] Apply for an adwords grant (partner)
 - [ ] Consider press releases to relevant organisations (partner)
 - [ ] Think about audience and how to engage them in the platform before and after launch - for example; workshops with NGOs about how the site can help them get info for their work etc (partner)
 - [ ] Watch for interesting or high traffic requests/responses and consider how to market them (partner)
 
-[Maintain the site](http://alaveteli.org/docs/getting_started/#step-seven-maintain-the-website)
+## [Maintain the site](http://alaveteli.org/docs/getting_started/#step-seven-maintain-the-website)
