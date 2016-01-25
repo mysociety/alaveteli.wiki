@@ -27,6 +27,7 @@
 - [ ] Add public holidays to the site using the admin interface (partner)
 
 [Translate the site]( http://alaveteli.org/docs/getting_started/#step-four-translate-everything)
+- [ ] Send a list of letters in in alphabetical order for each site language (except English) for the "Beginning with" list on http://demo.alaveteli.org/body/list/all (partner)
 - [ ] Translate the text in Transifex, or see if an existing translation can be used (partner)
 - [ ] Write the help pages for the site (partner). Common help pages are [here](http://alaveteli.org/docs/customising/themes/#customising-the-help-pages), but others can be added and some omitted. 
 
