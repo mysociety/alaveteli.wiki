@@ -22,6 +22,6 @@ Usually the default is fine, but we can tweak it if you need us to.
 
 ### 6. Your alphabet
 
-If your using any non-English translations of Alaveteli, we'll need you to send us your alphabet in alphabetic order so that we can use it in place of the English alphabet on search pages.
+If you're using any non-English translations of Alaveteli, we'll need you to send us your alphabet in alphabetic order so that we can use it in place of the English alphabet on search pages.
 
 ![Alphabet customisation](http://i.imgur.com/eWgw7m8.jpg)
