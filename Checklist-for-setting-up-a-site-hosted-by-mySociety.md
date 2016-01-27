@@ -4,7 +4,7 @@
 - [ ] Create accounts on the site for partner team (partner)
 - [ ] Set up admin accounts for the partner team (mySociety)
 - [ ] Add email override for authorities so that all emails go to `team@` address (mySociety)
-- [ ] Play with the site to see how it works as a user, as an administrator, and as a public authority (partner)
+- [ ] Play with the site to see how it works as a user, as an [administrator](http://alaveteli.org/docs/running/admin_manual/), and as a public authority (partner)
 - [ ] Add some authorities to the site using the admin interface (partner)
 
 ## [Gather public authority information](http://alaveteli.org/docs/getting_started/#step-two-start-to-gather-data-about-public-authorities)
