@@ -9,7 +9,7 @@ The process begins when the `develop` branch (almost) reflects the desired state
    * Are there any migrations?
 
 ```
-git diff --name-only master..release/[release number] db/migrate
+git diff --name-only master..develop db/migrate
 ```
 
    * Is commonlib updated?
