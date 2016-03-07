@@ -94,10 +94,16 @@ tx pull -a -f
 msgattrib --no-fuzzy -o locale/LANG/app.po locale/LANG/app.po
 ```
 
-* Clean the pulled files and commit.
+* Clean the pulled files and run the specs.
 
 ```
 bundle exec rake gettext:clean
+bundle exec rspec
+```
+
+Assuming the specs pass, commit.
+
+```
 git add locale/
 git commit -m 'Generate translations'
 ```
