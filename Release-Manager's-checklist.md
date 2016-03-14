@@ -144,6 +144,7 @@ git push origin release/[release number]
 ```
 tx pull -a -f
 bundle exec rake gettext:clean
+bundle exec rspec && git commit -m "Update translations" locale/
 ```
 
 * Check `doc/CHANGES.md` is up to date with any fixes made on the release branch.
