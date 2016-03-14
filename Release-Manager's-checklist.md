@@ -149,7 +149,7 @@ bundle exec rspec && git commit -m "Update translations" locale/
 
 * Check `doc/CHANGES.md` is up to date with any fixes made on the release branch.
 * Update the current version in `doc/CHANGES.md`
-* Update the `ALAVETELI_VERSION` constant in the release branch.
+* Update the `ALAVETELI_VERSION` constant in the release branch (`config/initializers/alaveteli.rb`).
 * Merge the release branch into `master`
 
 ```
