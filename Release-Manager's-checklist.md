@@ -101,7 +101,7 @@ bundle exec rake gettext:clean
 bundle exec rspec
 ```
 
-You may need to [manually remove obsolete msgids](https://gist.github.com/garethrees/67a830b8d2fc3b68270b).
+You may need to [manually remove obsolete msgids](https://gist.github.com/crowbot/2a2e576d791ceac5f24f564f1d32db89).
 Assuming the specs pass, commit.
 
 ```
