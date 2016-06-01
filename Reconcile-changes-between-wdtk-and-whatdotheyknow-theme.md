@@ -18,7 +18,7 @@ find $(script/current-theme -v) -type f -name "*.erb" -exec \
   script/diff-theme-override -d "vim -d" {} \; 2>/dev/null
 ```
 
-- Commit changes to whatdotheyknow-theme, push and review.
+- Commit changes to whatdotheyknow-theme, push and [review](https://github.com/mysociety/whatdotheyknow-theme/compare/master...develop).
 
 - Review [changes](https://github.com/mysociety/alaveteli/compare/wdtk...develop) between alaveteli `wdtk` and `develop`. Consider that you're about to deploy these to production.
 
