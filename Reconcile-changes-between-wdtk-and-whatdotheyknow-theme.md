@@ -25,5 +25,5 @@ find $(script/current-theme -v) -type f -name "*.erb" -exec \
 ------
 
 - Merge `develop` in to `wdtk` in alaveteli and push
-- Merge `develop` in to `master in whatdotheyknow-theme and push
+- Merge `develop` in to `master` in whatdotheyknow-theme and push
 - Deploy WDTK
