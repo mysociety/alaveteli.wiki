@@ -3,7 +3,7 @@
 - Ensure local `master`, `wdtk` and `develop` branches are up to date with `origin` in your local alaveteli checkout
 - Ensure local `master` and `develop` branches are up to date with `origin` in your local whatdotheyknow-theme checkout
 
-- Ensure whatdotheyknow-theme `develop` [is up to date](https://github.com/mysociety/whatdotheyknow-theme/compare/master...develop) with whatdotheyknow-theme `master`
+- Ensure whatdotheyknow-theme `develop` [is up to date](https://github.com/mysociety/whatdotheyknow-theme/compare/develop...master) with whatdotheyknow-theme `master`
 
 - Switch your current alaveteli theme to whatdotheyknow-theme (`script/switch-theme.rb whatdotheyknow-theme`)
 
