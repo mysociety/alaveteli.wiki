@@ -13,8 +13,10 @@
 
 - Reconcile views/overrides between alaveteli and whatdotheyknow-theme:
 
-    find $(script/current-theme -v) -type f -name "*.erb" -exec \
-      script/diff-theme-override -d "vim -d" {} \; 2>/dev/null
+```
+find $(script/current-theme -v) -type f -name "*.erb" -exec \
+  script/diff-theme-override -d "vim -d" {} \; 2>/dev/null
+```
 
 - Commit changes to whatdotheyknow-theme, push and review.
 
