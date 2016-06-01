@@ -5,7 +5,7 @@
 
 - Ensure whatdotheyknow-theme `develop` [is up to date](https://github.com/mysociety/whatdotheyknow-theme/compare/develop...master) with whatdotheyknow-theme `master`
 
-- Switch your current alaveteli theme to whatdotheyknow-theme (`script/switch-theme.rb whatdotheyknow-theme`)
+- Switch your current alaveteli theme to whatdotheyknow-theme (`script/switch-theme.rb whatdotheyknow-theme && bundle exec rake assets:clean`)
 
 - Check out `develop` in both alaveteli and whatdotheyknow-theme
 
