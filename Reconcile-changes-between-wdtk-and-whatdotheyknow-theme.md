@@ -1,0 +1,27 @@
+# Deploying WDTK
+
+- Ensure local `master`, `wdtk` and `develop` branches are up to date with `origin` in your local alaveteli checkout
+- Ensure local `master` and `develop` branches are up to date with `origin` in your local whatdotheyknow-theme checkout
+
+- Ensure whatdotheyknow-theme `develop` is up to date with whatdotheyknow-theme `master`
+
+- Switch your current alaveteli theme to whatdotheyknow-theme (`script/switch-theme.rb whatdotheyknow-theme)
+
+- Check out `develop` in both alaveteli and whatdotheyknow-theme
+
+- SSH to vagrant (if thats where your dev version is)
+
+- Reconcile views/overrides between alaveteli and whatdotheyknow-theme:
+
+    find $(script/current-theme -v) -type f -name "*.erb" -exec \
+      script/diff-theme-override -d "vim -d" {} \; 2>/dev/null
+
+- Commit changes to whatdotheyknow-theme, push and review.
+
+- Review [changes](https://github.com/mysociety/alaveteli/compare/wdtk...develop) between alaveteli `wdtk` and `develop`. Consider that you're about to deploy these to production.
+
+------
+
+- Merge `develop` in to `wdtk` in alaveteli and push
+- Merge `develop` in to `master in whatdotheyknow-theme and push
+- Deploy WDTK
