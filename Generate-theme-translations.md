@@ -1,3 +1,5 @@
+## Setup
+
 Add a `.tx/config`
 
     [main]
@@ -36,3 +38,33 @@ Pull, clean and re-push the translations
 
     # From the theme directory
     tx push -s -t
+
+## Updates
+
+Pull any updates, clean and re-push the translations
+
+    # From the theme directory
+    tx pull -f -a
+    # For some reason the --all flag (-a) doesn't pull the .po
+    # for the source language
+    tx pull -f -l en
+
+    # From the main alaveteli directory
+    bundle exec rake gettext:clean_theme THEME=asktheeu-theme
+
+    # From the theme directory
+    git commit locale-theme -m 'Update translations'
+
+    # From the main alaveteli directory
+    bundle exec rake gettext:find_theme THEME=asktheeu-theme
+
+    # From the theme directory
+    tx push -s -t
+    tx pull -f -a
+    tx pull -f -l en
+
+    # From the main alaveteli directory
+    bundle exec rake gettext:clean_theme THEME=asktheeu-theme
+
+    # From the theme directory
+    git commit locale-theme -m 'Generate translations'
