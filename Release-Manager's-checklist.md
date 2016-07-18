@@ -189,5 +189,4 @@ git push origin wdtk
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) with a link to the Changes file
 * Delete any topic branches that have been now merged to master (find candidates with `git branch --merged master`)
 * Add the release details to the [GitHub releases page](https://github.com/mysociety/alaveteli/releases/new)
-* Update the AMI
 * Tweet and/or blog about the new release!
