@@ -129,6 +129,8 @@ open tmp/brakeman.json
 
 * Look for deprecation notices; remove code
 * Test/fix the release
+  * Test the happy paths of new features
+  * Check that bugfixes actually fix the bugs
 * Create the release branch from the `develop` branch - call it `release/[release number]`
 
 ```
