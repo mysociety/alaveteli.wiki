@@ -25,3 +25,9 @@ Usually the default is fine, but we can tweak it if you need us to.
 If you're using any non-English translations of Alaveteli, we'll need you to send us your alphabet in alphabetic order so that we can use it in place of the English alphabet on search pages.
 
 ![Alphabet customisation](http://i.imgur.com/eWgw7m8.jpg)
+
+### 7. Facebook Logo
+
+We'll need a `256x256` image to be shown next to pages from your site when shared on Facebook.
+
+![Opengraph Image](https://www.mysociety.org/files/2016/03/opengraph-image.png)
