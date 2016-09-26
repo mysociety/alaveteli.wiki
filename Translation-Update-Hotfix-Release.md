@@ -38,11 +38,6 @@ git fetch origin
 git rebase origin/develop
 git merge --no-ff master
 git push origin develop
-
-# Update wdtk
-git checkout wdtk
-git fetch origin
-git rebase origin/wdtk
-git merge --no-ff master
-git push origin wdtk
 ```
+
+To update WDTK, follow the guide on [[updating WDTK|Reconcile-changes-between-wdtk-and-whatdotheyknow-theme]].
