@@ -1,6 +1,6 @@
 ```sh
 # Checkout master and update it
-git checkout maser
+git checkout master
 git fetch origin
 git rebase origin/master
 
