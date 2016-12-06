@@ -44,6 +44,8 @@ script/test-vagrant-provisioning
 
 ```
 tx pull -a -f
+# For some reason tx doesn't pull the en locale with -a
+tx pull -l en -f
 ```
 
 * Convert the translations to a standard msgmerge format
@@ -71,6 +73,7 @@ bundle exec rake gettext:find
 
 ```
 tx push -s -t --skip
+tx push -s -t --skip -l en
 ```
 
   _NOTE:_ Transifex don't support `en_UG`, so you get what looks like an error when pushing the translations:
@@ -87,6 +90,8 @@ Exception: Not Found
 
 ```
 tx pull -a -f
+tx pull -l en -f
+
 ```
 
 * Manually clean files not supported by Transifex (`en_RW`, `en_UG`)
