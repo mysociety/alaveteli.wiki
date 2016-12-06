@@ -19,6 +19,10 @@ git add locale
 git commit -m 'Update translations'
 
 #
+# Add some release notes to doc/CHANGES.md
+#
+
+#
 # Bump the ALAVETELI_VERSION constant in config/initializers/alaveteli.rb
 #
 
