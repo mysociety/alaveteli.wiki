@@ -185,7 +185,7 @@ git merge --no-ff master
 git push origin develop
 
 git checkout wdtk
-git merge --no-ff master
+git merge --no-ff develop
 git push origin wdtk
 ```
 
