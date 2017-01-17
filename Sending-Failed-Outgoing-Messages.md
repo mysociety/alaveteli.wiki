@@ -29,14 +29,16 @@ if message.sendable?
 end
 
 # If it's a followup, use OutgoingMailer.followup
-mail_message = OutgoingMailer.followup(
-  message.info_request,
-  message,
-  message.incoming_message_followup
-).deliver
+if message.sendable?
+  mail_message = OutgoingMailer.followup(
+    message.info_request,
+    message,
+    message.incoming_message_followup
+  ).deliver
 
-message.record_email_delivery(
-  mail_message.to_addrs.join(', '),
-  mail_message.message_id
-)
+  message.record_email_delivery(
+    mail_message.to_addrs.join(', '),
+    mail_message.message_id
+  )
+end
 ```
