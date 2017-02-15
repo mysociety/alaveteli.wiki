@@ -1,6 +1,6 @@
 # Deploying WDTK
 
-<sup>If you've never done this before, or never used `diff-theme-override` with vim, I've made a [screencast](https://youtu.be/TdwWzqXsg6o) of me going through it.</sup>
+<sup>If you've never used `diff-theme-override` with vim, I've made a [screencast](https://youtu.be/TdwWzqXsg6o) of me going through it.</sup>
 
 - Ensure local `master`, `wdtk` and `develop` branches are up to date with `origin` in your local alaveteli checkout
 - Ensure local `master` and `develop` branches are up to date with `origin` in your local whatdotheyknow-theme checkout
