@@ -16,7 +16,7 @@ git diff --name-only master..develop db/migrate
    * Is commonlib updated?
    * Are templates changed? (needs a note for people who customise them in their theme)
 
-````
+```
 git --no-pager diff --name-only --diff-filter=DMRT master..develop app/views
 ```
 
