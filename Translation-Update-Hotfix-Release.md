@@ -15,6 +15,13 @@ tx pull -a -f
 # NOTE: Check the translations for XSS insertion
 # IMPORTANT: there's no revision history in Transifex!
 bundle exec rake gettext:clean
+
+# You may need to manually remove obsolete msgids
+# https://gist.github.com/crowbot/2a2e576d791ceac5f24f564f1d32db89.
+find locale/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
+bundle exec rake gettext:remove_fuzzy
+bundle exec rake gettext:clean
+
 git add locale
 git commit -m 'Update translations'
 
