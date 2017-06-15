@@ -150,6 +150,7 @@ git checkout -b release/[release number] develop
 git push origin release/[release number]
 ```
 * Send a message to the [dev group](http://groups.google.com/group/alaveteli-dev) to let people know they can try the release branch
+* Make sure that all dependent themes (alavetelitheme, whatdotheyknow-theme) have develop branches that are compatible with the release branch
 * Send a message to the designers to review how design changes have integrated
 * Fix any issues reported by testers & designers
 
