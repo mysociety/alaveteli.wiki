@@ -8,7 +8,7 @@ The Alaveteli project home page: [www.alaveteli.org](http://alaveteli.org/)
 > for **real, helpful documentation**
 > go to [alaveteli.org](http://alaveteli.org/docs) instead
 
-### About Alaveteli
+### About Alaveteli
 
 Our goal is to increase transparency in official information channels
 around the world.
