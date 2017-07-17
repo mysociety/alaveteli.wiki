@@ -1,5 +1,3 @@
-# Daily Dev Admin
-
 ## Email
 
 * **[Liz]** Exception notifications:
