@@ -25,6 +25,13 @@
 * Transifex Notifications
   * Check with site owner and add member to team
 
+* alaveteli-dev emails
+  * Read the message
+  * Either fix the problem, or ticket it
+  * Reply to keep them in the loop
+  * Mention the issue in standup and/or sprint planning
+  * Add notes to the sprint planning doc to discuss the issue if it warrants special attention
+
 * dev@wdtk emails
   * Read the message
   * Either fix the problem, or ticket it
