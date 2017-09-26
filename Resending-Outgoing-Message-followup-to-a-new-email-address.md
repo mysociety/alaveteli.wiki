@@ -8,7 +8,7 @@ EMAIL_ADDRESS = 'authority@example.com'
 #
 #
 
-@outgoing_message.find(MESSAGE_ID)
+@outgoing_message = OutgoingMessage.find(MESSAGE_ID)
 
 def @outgoing_message.to
   EMAIL_ADDRESS
