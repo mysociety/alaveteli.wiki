@@ -16,15 +16,17 @@ end
 
 @outgoing_message.prepare_message_for_resend
 
-mail_message = OutgoingMailer.followup(
-  @outgoing_message.info_request,
-  @outgoing_message,
-  @outgoing_message.incoming_message_followup
-).deliver_now
+if @outgoing_message.sendable?
+  mail_message = OutgoingMailer.followup(
+    @outgoing_message.info_request,
+    @outgoing_message,
+    @outgoing_message.incoming_message_followup
+  ).deliver_now
 
-@outgoing_message.record_email_delivery(
-  mail_message.to_addrs.join(', '),
-  mail_message.message_id,
-  'resent'
-)
+  @outgoing_message.record_email_delivery(
+    mail_message.to_addrs.join(', '),
+    mail_message.message_id,
+    'resent'
+  )
+end
 ```
