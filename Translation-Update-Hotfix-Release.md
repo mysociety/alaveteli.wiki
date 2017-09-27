@@ -21,9 +21,12 @@ bundle exec rake gettext:clean
 find locale/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
 bundle exec rake gettext:remove_fuzzy
 bundle exec rake gettext:clean
+bundle exec rake gettext:clean_alaveteli_pro
 
 git add locale
 git commit -m 'Update translations'
+
+
 
 #
 # Add some release notes to doc/CHANGES.md
