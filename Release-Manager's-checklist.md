@@ -104,6 +104,7 @@ msgattrib --no-fuzzy -o locale/LANG/app.po locale/LANG/app.po
 
 ```
 bundle exec rake gettext:clean
+bundle exec rake gettext:clean_alaveteli_pro
 bundle exec rspec
 ```
 
