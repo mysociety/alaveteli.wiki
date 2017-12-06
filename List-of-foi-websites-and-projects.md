@@ -28,6 +28,7 @@
 * [Muckrock](http://www.muckrock.com/) in US. Launched 2010, and aimed at journalists.
 * [InfoMex](https://www.infomex.org.mx/gobiernofederal/home.action) is an official government site in Mexico for Federal and state-level requests. Launched in 2008. (Older version 2003).
 * [Portal de Transparencia IAIP](http://www.iaip.gob.hn/index.php?option=com_wrapper&view=wrapper&Itemid=297) is the official website of the Honduras information commission.
+* [Chcemvediet.sk](https://www.chcemvediet.sk/sk/o-projekte/) Slovakian site, crowdfunded in 2015
 
 ## Other FOI-related tools
 * [FOI letter generator](http://www.rcfp.org/foialetter/index.php) in the US. A wizard / tool for helping compose FOI letters, launched 1996.
