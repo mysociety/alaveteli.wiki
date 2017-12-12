@@ -28,7 +28,9 @@ message.last_parsed = Time.zone.now
 message.save
 ```
 
-- Generate the FOI Officer upload URL from Generate foi officer upload URL from https://www.whatdotheyknow.com/admin/raw_emails/RAW_EMAIL_ID. Navigate to the URL in a private browsing window (you can't be logged in).
+- Generate the FOI Officer upload URL from Generate foi officer upload URL from https://www.whatdotheyknow.com/admin/raw_emails/RAW_EMAIL_ID.
+
+- Navigate to the FOI Officer upload URL in a private browsing window (you shouldn't be logged in).
 
 - Add the contents of the original message and upload the extracted attachments.
 
