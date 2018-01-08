@@ -17,7 +17,7 @@ message.cached_main_body_text_unfolded = ''
 message.cached_attachment_text_clipped = ''
 
 
-# Copy details from the raw email
+# Copy details from the raw email (for example...)
 message.subject = 'FOI - 109249 - Jen Dalestone - response'
 message.mail_from_domain = 'justice.gsi.gov.uk'
 message.sent_at = Time.parse('Mon, 20 Mar 2017 16:37:05 +0000')
