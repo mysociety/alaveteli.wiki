@@ -19,6 +19,8 @@ bundle exec rake gettext:clean
 # You may need to manually remove obsolete msgids
 # https://gist.github.com/crowbot/2a2e576d791ceac5f24f564f1d32db89.
 find locale/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
+find locale_alaveteli_pro/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
+
 bundle exec rake gettext:remove_fuzzy
 bundle exec rake gettext:clean
 bundle exec rake gettext:clean_alaveteli_pro
