@@ -24,6 +24,7 @@ bundle exec rake gettext:clean
 bundle exec rake gettext:clean_alaveteli_pro
 
 git add locale
+git add locale_alaveteli_pro
 git commit -m 'Update translations'
 
 
