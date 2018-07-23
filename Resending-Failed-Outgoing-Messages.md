@@ -1,3 +1,5 @@
+This is generally highlighted by an `internal error, last_event_forming_initial_request gets nil for request REQUEST_ID outgoing messages count 1 all events` error.
+
 ```ruby
 # Find messages that are unsent. Note that one of these will probably be the
 # holding pen.
