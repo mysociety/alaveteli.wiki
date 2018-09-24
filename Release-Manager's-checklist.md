@@ -6,6 +6,11 @@ The process begins when the `develop` branch (almost) reflects the desired state
 
 * Make sure any recent migrations have corresponding model annotations (`bundle exec annotate`). Make sure you don't have any feature branch migrations applied to your development database while running this.
 * Remove any deprecated code scheduled for removal in this release - you can find it by grepping for `[DEPRECATION]` in the code
+* Test supported operating systems to make sure there haven't been dependency/install regressions
+
+```
+script/test-vagrant-provisioning
+```
 * Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch - this should include:
    * Are there any migrations?
 
@@ -31,12 +36,6 @@ git --no-pager diff --name-only --diff-filter=DMRT master..develop app/views
 
 ```
 bundle update newrelic_rpm
-```
-
-* Test supported operating systems to make sure there haven't been dependency/install regressions
-
-```
-script/test-vagrant-provisioning
 ```
 
 * [[Commit translations to a hotfix|Translation-Update-Hotfix-Release]] for the current release version, so they are preserved against the last known good msgids. This needs to be done **before pushing new strings** for translation.
