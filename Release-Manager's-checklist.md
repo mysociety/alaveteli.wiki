@@ -51,6 +51,7 @@ tx pull -l en -f
 
 ```
 bundle exec rake gettext:clean
+bundle exec rake gettext:clean_alaveteli_pro
 ```
 
 * Check the translations for XSS insertion
@@ -113,6 +114,7 @@ You may need to [manually remove obsolete msgids](https://gist.github.com/crowbo
 find locale/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
 bundle exec rake gettext:remove_fuzzy
 bundle exec rake gettext:clean
+bundle exec rake gettext:clean_alaveteli_pro
 ```
 
 Assuming the specs pass, commit.
@@ -161,6 +163,7 @@ git push origin release/[release number]
 ```
 tx pull -a -f
 bundle exec rake gettext:clean
+bundle exec rake gettext:clean_alaveteli_pro
 bundle exec rspec && git commit -m "Update translations" locale/
 ```
 
