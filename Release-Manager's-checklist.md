@@ -112,7 +112,6 @@ You may need to [manually remove obsolete msgids](https://gist.github.com/crowbo
 ```
 find locale/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
 bundle exec rake gettext:remove_fuzzy
-rake gettext:clean_alaveteli_pro
 bundle exec rake gettext:clean
 ```
 
