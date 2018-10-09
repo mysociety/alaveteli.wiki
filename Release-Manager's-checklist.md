@@ -162,8 +162,6 @@ git push origin release/[release number]
 
 ```
 tx pull -a -f
-bundle exec rake gettext:clean
-bundle exec rake gettext:clean_alaveteli_pro
 # You may need to manually remove obsolete msgids
 # https://gist.github.com/crowbot/2a2e576d791ceac5f24f564f1d32db89.
 find locale/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
