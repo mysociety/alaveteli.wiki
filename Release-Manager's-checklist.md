@@ -76,13 +76,13 @@ tx push -s -t --skip
 tx push -s -t --skip -l en
 ```
 
-  _NOTE:_ Transifex don't support `en_UG`, so you get what looks like an error when pushing the translations:
+  _NOTE:_ Transifex don't support `en_RW`, so you get what looks like an error when pushing the translations:
 
 ```
 Pushing translations for resource alaveteli.apppot:
 Pushing source file (locale/en/app.po)
 Pushing 'aln' translations (file: locale/aln/app.po)
-Pushing 'en_UG' translations (file: locale/en_UG/app.po)
+Pushing 'en_RW' translations (file: locale/en_RW/app.po)
 Exception: Not Found
 ```
 
@@ -94,7 +94,7 @@ tx pull -l en -f
 
 ```
 
-* Manually clean files not supported by Transifex (`en_RW`, `en_UG`)
+* Manually clean files not supported by Transifex (`en_RW`, ~`en_UG`~)
 
 ```
 msgattrib --no-fuzzy -o locale/LANG/app.po locale/LANG/app.po
