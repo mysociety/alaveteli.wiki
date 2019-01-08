@@ -54,7 +54,6 @@
 
 ## GitHub Notifications
 
-  * Mark new issues as new
   * Reply if there's something you can say, or if you think you might know what the issue is
   * Just fix the issue if its trivial and you have some headspace for it
   * Mark partner PR requests as awaiting review. If its their first PR, just say thanks and that we'll get to it soon as they might not understand the process.
