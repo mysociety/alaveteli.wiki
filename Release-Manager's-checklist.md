@@ -12,6 +12,12 @@ The process begins when the `develop` branch (almost) reflects the desired state
 script/test-vagrant-provisioning
 ```
 * Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch - this should include:
+   * A list of all major features
+
+```
+git log --oneline --topo-order --show-linear-break master...develop
+```
+
    * Are there any migrations?
 
 ```
