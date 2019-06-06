@@ -144,7 +144,7 @@ git checkout master
 brakeman
 git checkout develop
 brakeman -o tmp/brakeman-compare.json --compare tmp/brakeman.json
-open tmp/brakeman.json
+open tmp/brakeman-compare.json
 ```
 
 * Look for deprecation notices; remove code
