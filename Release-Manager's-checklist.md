@@ -142,7 +142,7 @@ open tmp/brakeman.html
 # Compare new/fixed against last release
 git checkout master
 brakeman
-git checkout -
+git checkout develop
 brakeman -o tmp/brakeman-compare.json --compare tmp/brakeman.json
 open tmp/brakeman.json
 ```
