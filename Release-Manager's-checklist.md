@@ -73,6 +73,7 @@ git commit -m 'Update translations'
 ```
 bundle exec rake gettext:store_model_attributes
 bundle exec rake gettext:find
+bundle exec rake gettext:find_alaveteli_pro
 ```
 
 * Reupload the POT and PO files to Transifex from the current development branch
