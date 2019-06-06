@@ -34,7 +34,6 @@ git --no-pager diff --name-only --diff-filter=DMRT master..develop app/views
    * Anything else re-users need to know?
 * Pick a date for the release branch to be cut ("release candidate date")
 * Make an [announcement](https://www.transifex.com/projects/p/alaveteli/announcements/) to the translators that they should ensure they have any pending translations saved in Transifex before the release candidate date
-* Make an announcement to the developers that all new strings should be committed before the release candidate date
 
 # On the release candidate date
 
