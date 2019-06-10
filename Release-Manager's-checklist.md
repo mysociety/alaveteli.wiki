@@ -60,6 +60,7 @@ bundle exec rake gettext:clean_alaveteli_pro
 ```
 
 * Check the translations for XSS insertion
+* Check as far as possible for mistakes which may break translations (missing variables, wrong variable names, broken HTML tags)
 * Commit the translations (**This is important!** There's no revision history in Transifex!)
 
 ```
