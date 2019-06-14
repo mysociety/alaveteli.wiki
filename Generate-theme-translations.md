@@ -52,6 +52,10 @@ Pull any updates, clean and re-push the translations
     # From the main alaveteli directory
     bundle exec rake gettext:clean_theme THEME=asktheeu-theme
 
+Check the translations for XSS insertion
+
+Check as far as possible for mistakes which may break translations (missing variables, wrong variable names, broken HTML tags)
+
     # From the theme directory
     git commit locale-theme -m 'Update translations'
 
@@ -65,6 +69,10 @@ Pull any updates, clean and re-push the translations
 
     # From the main alaveteli directory
     bundle exec rake gettext:clean_theme THEME=asktheeu-theme
+
+You may need to manually remove obsolete msgids.
+
+    find locale-theme/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
 
     # From the theme directory
     git commit locale-theme -m 'Generate translations'
