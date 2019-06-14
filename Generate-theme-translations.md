@@ -74,5 +74,7 @@ You may need to manually remove obsolete msgids.
 
     find locale-theme/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
 
+Commit the new translations:
+
     # From the theme directory
     git commit locale-theme -m 'Generate translations'
