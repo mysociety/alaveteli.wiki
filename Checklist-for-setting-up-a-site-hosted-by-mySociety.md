@@ -1,4 +1,4 @@
-## [Set up and get to know the site] (http://alaveteli.org/docs/getting_started/#step-one-get-a-working-uncustomised-version-running)
+## [Set up and get to know the site](http://alaveteli.org/docs/getting_started/#step-one-get-a-working-uncustomised-version-running)
 - [ ] Get an uncustomised version of the site running (mySociety).
 - [ ] Give mySociety a list of email addresses to be used for support mail - so when someone using the site needs help and mails `team@[sitename]`, who should receive the emails? (partner) 
 - [ ] Create accounts on the site for partner team (partner)
