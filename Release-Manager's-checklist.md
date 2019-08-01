@@ -5,7 +5,7 @@ The process begins when the `develop` branch (almost) reflects the desired state
 # Before the release candidate date
 
 * Decide what features should be in the release - are there any must-have bug fixes there are in progress (or could be worked on) that the release should wait for, are there any things that are out of scope that shouldn't be merged until after the release?
-* * Pick a date for the release branch to be cut ("release candidate date")
+* Pick a date for the release branch to be cut ("release candidate date")
 * Make an [announcement](https://www.transifex.com/projects/p/alaveteli/announcements/) to the translators that they should ensure they have any pending translations saved in Transifex before the release candidate date (ideally this should made on a Wednesday or Thursday with the date set to early the following week to give volunteer translators a mix of work hours and a full weekend to get their work finished off). Be prepared for possible replies asking for a short delay!
 * Make sure any recent migrations have corresponding model annotations (`bundle exec annotate`). Make sure you don't have any feature branch migrations applied to your development database while running this.
 * Remove any deprecated code scheduled for removal in this release - you can find it by grepping for `[DEPRECATION]` in the code
