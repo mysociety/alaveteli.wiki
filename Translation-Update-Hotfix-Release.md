@@ -47,7 +47,8 @@ git merge --no-ff hotfix/x.x.x.x
 git tag -a x.x.x.x -m 'x.x.x.x'
 
 # Make the release
-git push --tags origin master
+git push origin master
+git push origin refs/tags/x.x.x.x
 
 # Update develop
 git checkout develop
