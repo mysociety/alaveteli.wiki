@@ -66,6 +66,7 @@ bundle exec rake gettext:clean_alaveteli_pro
 
 ```
 git add locale/
+git add locale_alaveteli_pro/
 git commit -m 'Update translations'
 ```
 
@@ -130,6 +131,7 @@ Assuming the specs pass, commit.
 
 ```
 git add locale/
+git add locale_alaveteli_pro/
 git commit -m 'Generate translations'
 ```
 
@@ -177,7 +179,7 @@ find locale/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
 find locale_alaveteli_pro/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
 bundle exec rake gettext:clean
 bundle exec rake gettext:clean_alaveteli_pro
-bundle exec rspec && git commit -m "Update translations" locale/
+bundle exec rspec && git commit -m "Update translations" locale/ locale_alaveteli_pro/
 ```
 
 * Check `doc/CHANGES.md` is up to date with any fixes made on the release branch.
@@ -199,7 +201,8 @@ git tag -a [release number] -m "[release number]"
 * Push the release and the tag
 
 ```
-git push origin master --tags
+git push origin master
+git push origin refs/tags/[release number]
 ```
 
 * Merge the release back into the `develop` and `wdtk` branches
