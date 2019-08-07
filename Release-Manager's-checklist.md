@@ -100,7 +100,6 @@ Exception: Not Found
 ```
 tx pull -a -f
 tx pull -l en -f
-
 ```
 
 * Manually clean files not supported by Transifex (`en_RW`, ~`en_UG`~)
