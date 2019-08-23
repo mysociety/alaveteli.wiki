@@ -18,7 +18,7 @@
 - [ ] Choose photo for homepage banner and send to mySociety (partner)
 - [ ] Choose a primary colour for the site (banner and other UI elements) (partner)
 
-Take a look at our [[example theme|initial-theme-customisation]] to get an idea of how your Alaveteli will look.
+Take a look at our [example theme](https://github.com/mysociety/alaveteli/wiki/Initial-theme-customisation) to get an idea of how your Alaveteli will look.
 
 ### More customization
 - [ ] Set up social media accounts for the site, tell mySociety what they are (partner)
