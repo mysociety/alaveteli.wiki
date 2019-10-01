@@ -22,6 +22,7 @@ find locale/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
 find locale_alaveteli_pro/* -name *.po | xargs -I % msgattrib --no-obsolete -o % %
 
 bundle exec rake gettext:remove_fuzzy
+bundle exec rake gettext:remove_fuzzy_alaveteli_pro
 bundle exec rake gettext:clean
 bundle exec rake gettext:clean_alaveteli_pro
 
