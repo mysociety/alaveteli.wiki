@@ -8,7 +8,7 @@ git rebase origin/master
 git checkout -b hotfix/x.x.x.x
 
 # Download the current translations
-# Install transifex-client: http://docs.transifex.com/developer/client/setup
+# Install transifex-client: https://docs.transifex.com/client/installing-the-client
 tx pull -a -f
 
 # Convert the translations to a standard msgmerge format and commit them
