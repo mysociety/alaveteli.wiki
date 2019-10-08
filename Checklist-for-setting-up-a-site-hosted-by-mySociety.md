@@ -6,6 +6,7 @@
 - [ ] Add email override for authorities so that all emails go to `team@` address (mySociety)
 - [ ] Play with the site to see how it works as a user, as an [administrator](http://alaveteli.org/docs/running/admin_manual/), and as a public authority (partner)
 - [ ] Add some authorities to the site using the admin interface (partner)
+- [ ] Send [data sharing agreement](https://wiki.mysociety.org/wiki/General_Data_Protection_Regulation_(GDPR)) to partner (mySociety)
 
 ## [Gather public authority information](http://alaveteli.org/docs/getting_started/#step-two-start-to-gather-data-about-public-authorities)
 - [ ] Gather authority email addresses (partner) - [format template](https://docs.google.com/spreadsheets/d/13EIEydU9tufH53VMNHb_oU7vBBpR_QVk6K0s6jpW5Dw/edit?hl=en_US#gid=0) and [format help](http://alaveteli.org/docs/running/admin_manual/#creating-changing-and-uploading-public-authority-data).
