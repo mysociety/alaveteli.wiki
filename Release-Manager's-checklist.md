@@ -78,6 +78,8 @@ bundle exec rake gettext:find
 bundle exec rake gettext:find_alaveteli_pro
 ```
 
+* Check source language files (`locale/en/app.po` & `locale_alaveteli_pro/en/app.po`) for fuzzy strings and correct msgstr otherwise Transifex might not accept the new strings. This can happen when translates have been changed slightly.
+
 * Reupload the POT and PO files to Transifex from the current development branch
 
 ```
