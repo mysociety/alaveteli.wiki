@@ -15,6 +15,7 @@ tx pull -a -f
 # NOTE: Check the translations for XSS insertion
 # IMPORTANT: there's no revision history in Transifex!
 bundle exec rake gettext:clean
+bundle exec rake gettext:clean_alaveteli_pro
 
 # You may need to manually remove obsolete msgids
 # https://gist.github.com/crowbot/2a2e576d791ceac5f24f564f1d32db89
