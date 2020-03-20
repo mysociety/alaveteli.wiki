@@ -13,7 +13,7 @@ This page is designed to capture functional requirements for allowing users to e
 1. All correspondence from the regulator should appear on the thread using a different background colour to that used for correspondence from the requester and that used for correspondence from the public authority.
 1. The requester should be allowed to correspond with the regulator once the regulator responds (or if the regulator fails to respond within twenty working days)
 
-##Feature 2 - appealing to the regulator following an internal review
+## Feature 2 - appealing to the regulator following an internal review
 1. The proposed feature is to allow complaints to the regulator to be made through the site in the same way as site currently handles internal review requests and related correspondence.
 1. The feature should not be available unless the request is in or has already gone through the awaiting 'internal_review' status.
 1. The feature should not be available if the request status is any of the following: not_foi, vexatious, error_message, user_withdrawn.
@@ -23,16 +23,16 @@ This page is designed to capture functional requirements for allowing users to e
 1. All correspondence from the regulator should appear on the thread using a different background colour to that used for correspondence from the requester and that used for correspondence from the public authority.
 1. The requester should be allowed to correspond with the regulator on the request thread from this point forward.
 
-##UK specific issues
+## UK specific issues
 1. In most cases in the UK the name of regulator would be the Information Commissioner's Office. Some bodies are covered by the Freedom of Information (Scotland) Act 2002 and regulated by the Scottish Information Commissioner. All or almost all of these bodies are tagged with "[Scotland](http://www.whatdotheyknow.com/body/list/scotland)".
 1. "[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)", is the tag used on WhatDoTheyKnow for bodies not subject to FOI. Other Alaveteli sites may use a different tag.
 1. The ICO's email address for complaints is: casework@ico.gov.uk.
 1. The Scottish Information Commissioner's email address is: enquiries@itspublicknowledge.info.
 
-##General technicalities that we may not want to address
+## General technicalities that we may not want to address
 1. Some requests will have "gone_postal" meaning the regulator cannot see the full correspondence trail.
 
-##UK Technicalities that we may not want to address
+## UK Technicalities that we may not want to address
 1. Schools sometimes get longer than twenty working days to deal with FOI requests.
 1. You cannot appeal to the Scottish Information Commissioner in [certain exceptional cases](if your request was to [a procurator fiscal](http://www.whatdotheyknow.com/body/crown_office_and_procurator_fiscal_scotland), in some cases, the Lord Advocate, or the Scottish Information Commissioner herself.)
 
