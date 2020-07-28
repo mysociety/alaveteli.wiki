@@ -19,6 +19,8 @@ Main documentation at https://alaveteli.org/docs/pro/
 - [ ] [Configure](https://alaveteli.org/docs/pro/) pro-related settings
 - [ ] Create first `pro_admin` through the console
   * Missing from docs ([#5835](https://github.com/mysociety/alaveteli/issues/5835))
+- [ ] Check all cron tasks and daemons are enabled
+  * **TODO:* Check that there's no extra manual work to do to enable these
 
 ## `ENABLE_PRO_PRICING`
 
