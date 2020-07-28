@@ -146,13 +146,17 @@ user-support:     |/var/www/alaveteli/script/defer
 
 In `/etc/postfix/master.cf`, comment out the line 
 
-```alaveteli unix  - n n - 50 pipe
-  flags=R user=alaveteli argv=/var/www/alaveteli/script/mailin```
+```
+alaveteli unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/var/www/alaveteli/script/mailin
+```
 
 and add a line below it:
 
-```alaveteli unix  - n n - 50 pipe
-  flags=R user=alaveteli argv=/var/www/alaveteli/script/defer```
+```
+alaveteli unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/var/www/alaveteli/script/defer
+```
 
 If you have Alaveteli set up to filter messages to site admin addresses, redirect that to the `defer` script too. Comment out the line
 
@@ -163,17 +167,23 @@ alaveteli_replies unix  - n n - 50 pipe
 
 and add a line below it:
 
-```alaveteli_replies unix  - n n - 50 pipe
-  flags=R user=alaveteli argv=/var/www/alaveteli/script/defer```
+```
+alaveteli_replies unix  - n n - 50 pipe
+  flags=R user=alaveteli argv=/var/www/alaveteli/script/defer
+```
 
 Reload postfix:
 
-```postfix reload```
+```
+postfix reload
+```
 
-## 6. Switch ruby version 
+## 6. Switch ruby version
 
-### System wide switch 
-####Debian Wheezy
+### System wide switch
+
+#### Debian Wheezy
+
 If you’re running on Debian, you can switch the default ruby version with `ruby-switch` as follows (instructions taken from https://wiki.debian.org/Ruby):
 
 ```
@@ -193,7 +203,7 @@ update-alternatives: using /usr/bin/gem1.8 to provide /usr/bin/gem (gem) in auto
 # ruby -v
 ruby 1.8.7 (2011-06-30 patchlevel 352) [x86_64-linux]
 ```
-####Ubuntu Precise
+#### Ubuntu Precise
 On Ubuntu Precise, you can switch the default ruby version for the system from 1.8.7 to 1.9.3 with:
 
 `sudo update-alternatives --set ruby /usr/bin/ruby1.9.1`
