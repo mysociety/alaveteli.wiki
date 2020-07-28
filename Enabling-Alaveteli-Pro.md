@@ -16,3 +16,30 @@ Main documentation at https://alaveteli.org/docs/pro/
 - [ ] [Configure](https://alaveteli.org/docs/pro/) pro-related settings
 - [ ] Create first `pro_admin` through the console
   * Missing from docs ([#5835](https://github.com/mysociety/alaveteli/issues/5835))
+
+## `ENABLE_PRO_PRICING`
+
+Main documentation at https://alaveteli.org/docs/pro/pricing. Requires `ENABLE_ALAVETELI_PRO`.
+
+- [ ] Translate /pro/pages/legal
+  * Missing from docs ([#5836](https://github.com/mysociety/alaveteli/issues/5836))
+- [ ] [Create Stripe account](https://alaveteli.org/docs/pro/pricing/#stripe-configuration)
+- [ ] Activate Stripe account
+- [ ] Generate Stripe API keys 
+- [ ] Set `STRIPE_PUBLISHABLE_KEY` and `STRIPE_SECRET_KEY` in `config/general.yml`
+- [ ] Create Stripe webhook `bin/rails stripe:create_webhook_endpoint`
+- [ ] Set `STRIPE_WEBHOOK_SECRET` in `config/general.yml`
+- [ ] (Recommended) Set `STRIPE_NAMESPACE`
+- [ ] Set `ISO_CURRENCY_CODE`
+  * Missing from docs ([#5831](https://github.com/mysociety/alaveteli/issues/5831))
+- [ ] Set `STRIPE_TAX_RATE`
+  * Missing from docs ([#5832](https://github.com/mysociety/alaveteli/issues/5832))
+- [ ] Create a Stripe Product
+- [ ] Create a recurring, single tier pricing plan with ID of `pro`
+- [ ] (Optional) Set `PRO_REFERRAL_COUPON`
+- [ ] Set up [Stripe email notifications](https://alaveteli.org/docs/pro/pricing/#stripe-email-notifications)
+- [ ] Turn on "3D Secure" and "Successful payments" email notifications
+  * Missing from docs ([#5838](https://github.com/mysociety/alaveteli/issues/5838))
+- [ ] Create always-free admin coupon
+- [ ] Manually give admins pro accounts
+  * Missing from docs ([#5837](https://github.com/mysociety/alaveteli/issues/5837))
