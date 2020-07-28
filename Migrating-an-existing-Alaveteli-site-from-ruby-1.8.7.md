@@ -89,11 +89,11 @@ Logout and login again and you'll be able to switch the default user back and fo
 
 Make sure your webserver config redirects traffic to a `down.html` maintenance page if one exists in the `public` directory of Alaveteli.
 
-###Nginx example 
+### Nginx example 
 
 https://github.com/mysociety/alaveteli/blob/release/0.22/config/nginx.conf.example#L25
 
-###Apache example
+### Apache example
 
 https://github.com/mysociety/alaveteli/blob/release/0.22/config/httpd.conf-example#L56-76
 
