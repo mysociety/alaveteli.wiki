@@ -27,18 +27,18 @@ Main documentation at https://alaveteli.org/docs/pro/pricing. Requires `ENABLE_A
   * Missing from docs ([#5836](https://github.com/mysociety/alaveteli/issues/5836))
 - [ ] [Create Stripe account](https://alaveteli.org/docs/pro/pricing/#stripe-configuration)
 - [ ] Activate Stripe account
-- [ ] Generate Stripe API keys 
+- [ ] [Generate Stripe API keys](https://alaveteli.org/docs/pro/pricing/#api-keys)
 - [ ] Set `STRIPE_PUBLISHABLE_KEY` and `STRIPE_SECRET_KEY` in `config/general.yml`
-- [ ] Create Stripe webhook `bin/rails stripe:create_webhook_endpoint`
+- [ ] [Create Stripe webhook](https://alaveteli.org/docs/pro/pricing/#webhook-endpoint) `bin/rails stripe:create_webhook_endpoint`
 - [ ] Set `STRIPE_WEBHOOK_SECRET` in `config/general.yml`
-- [ ] (Recommended) Set `STRIPE_NAMESPACE`
+- [ ] (Recommended) [Set `STRIPE_NAMESPACE`](https://alaveteli.org/docs/pro/pricing/#using-a-namespace)
 - [ ] Set `ISO_CURRENCY_CODE`
   * Missing from docs ([#5831](https://github.com/mysociety/alaveteli/issues/5831))
 - [ ] Set `STRIPE_TAX_RATE`
   * Missing from docs ([#5832](https://github.com/mysociety/alaveteli/issues/5832))
-- [ ] Create a Stripe Product
+- [ ] Create a [Stripe Product](https://alaveteli.org/docs/pro/pricing/#setting-up-the-subscription-product)
 - [ ] Create a recurring, single tier pricing plan with ID of `pro`
-- [ ] (Optional) Set `PRO_REFERRAL_COUPON`
+- [ ] (Optional) [Create](https://alaveteli.org/docs/pro/pricing/#creating-coupons) and set `PRO_REFERRAL_COUPON`
 - [ ] Set up [Stripe email notifications](https://alaveteli.org/docs/pro/pricing/#stripe-email-notifications)
 - [ ] Turn on "3D Secure" and "Successful payments" email notifications
   * Missing from docs ([#5838](https://github.com/mysociety/alaveteli/issues/5838))
