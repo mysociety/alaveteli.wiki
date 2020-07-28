@@ -9,6 +9,8 @@ Main documentation at https://alaveteli.org/docs/pro/
   * We haven't had experience of running this outside of mySociety infrastructure yet.
 - [ ] ~Create `pro`, `pro_admin` roles~
   * _Should_ be done automatically since [#4029](https://github.com/mysociety/alaveteli/issues/4029)
+- [ ] Decide on self-service access or invite-only
+  * Missing from docs ([#5839](https://github.com/mysociety/alaveteli/issues/5839))
 - [ ] Add `/help/pro`
   * Missing from docs ([#5834](https://github.com/mysociety/alaveteli/issues/5834))
 - [ ] Add `/help/pro` translations
