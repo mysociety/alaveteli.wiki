@@ -48,3 +48,4 @@ Main documentation at https://alaveteli.org/docs/pro/pricing. Requires `ENABLE_A
 - [ ] Create always-free admin coupon
 - [ ] Manually give admins pro accounts
   * Missing from docs ([#5837](https://github.com/mysociety/alaveteli/issues/5837))
+- [ ] **TODO** Convert existing Pro users to subscriptions (if they were using invite-only / non-payment self-serve)
