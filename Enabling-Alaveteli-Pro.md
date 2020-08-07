@@ -4,7 +4,6 @@ Scratchpad document for enabling Alaveteli Pro.
 
 Main documentation at https://alaveteli.org/docs/pro/
 
-- [ ] Make sure Alaveteli Pro Transifex resource is translated
 - [ ] Configure [POP poller](https://alaveteli.org/docs/customising/config/#production_mailer_retriever_method)
   * Requires a [Virtual Mailbox Service](https://wiki.mysociety.org/wiki/Virtual_Mailbox_Service) if running on mySociety infrastructure
   * We haven't had experience of running this outside of mySociety infrastructure yet.
