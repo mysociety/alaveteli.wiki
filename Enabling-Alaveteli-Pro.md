@@ -10,15 +10,11 @@ Main documentation at https://alaveteli.org/docs/pro/
   * We haven't had experience of running this outside of mySociety infrastructure yet.
 - [ ] ~Create `pro`, `pro_admin` roles~
   * _Should_ be done automatically since [#4029](https://github.com/mysociety/alaveteli/issues/4029)
-- [ ] Decide on self-service access or invite-only
-  * Missing from docs ([#5839](https://github.com/mysociety/alaveteli/issues/5839))
-- [ ] Add `/help/pro`
-  * Missing from docs ([#5834](https://github.com/mysociety/alaveteli/issues/5834))
-- [ ] Add `/help/pro` translations
-  * Missing from docs ([#5834](https://github.com/mysociety/alaveteli/issues/5834))
+- [ ] Decide on [self-service access or invite-only](https://alaveteli.org/docs/pro/#signup-options)
+- [ ] [Translate](https://alaveteli.org/docs/pro/#translations) the Alaveteli Pro resource on Transifex
+- [ ] [Translate](https://alaveteli.org/docs/pro/#translations) the `/help/pro` page
 - [ ] [Configure](https://alaveteli.org/docs/pro/) pro-related settings
-- [ ] Create first `pro_admin` through the console
-  * Missing from docs ([#5835](https://github.com/mysociety/alaveteli/issues/5835))
+- [ ] [Create first `pro_admin`](https://alaveteli.org/docs/pro/#assigning-your-first-pro-admin) through the console
 - [ ] Check all cron tasks and daemons are enabled
   * **TODO:** Check that there's no extra manual work to do to enable these
 
