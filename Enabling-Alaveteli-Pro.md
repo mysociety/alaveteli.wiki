@@ -13,9 +13,8 @@ Main documentation at https://alaveteli.org/docs/pro/
 - [ ] [Translate](https://alaveteli.org/docs/pro/#translations) the Alaveteli Pro resource on Transifex
 - [ ] [Translate](https://alaveteli.org/docs/pro/#translations) the `/help/pro` page
 - [ ] [Configure](https://alaveteli.org/docs/pro/) pro-related settings
+- [ ] Create [Notifications Daemon](https://alaveteli.org/docs/pro/#configuration-settings)
 - [ ] [Create first `pro_admin`](https://alaveteli.org/docs/pro/#assigning-your-first-pro-admin) through the console
-- [ ] Check all cron tasks and daemons are enabled
-  * **TODO:** Check that there's no extra manual work to do to enable these
 
 ## `ENABLE_PRO_PRICING`
 
