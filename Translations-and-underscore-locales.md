@@ -20,3 +20,5 @@ We're stuck on an old version of i18n because of the way they've made the loadin
 We're stuck on an old version of gettext (and therefore fast_gettext and gettext_i18n_rails) as version 3.0.0 introduced breaking changes so we'd need to revise our translation workflow and rewrite a bunch of customisations around translation generation and cleaning to be able to used the updated API. https://github.com/ruby-gettext/gettext/blob/master/doc/text/news.md#300-2013-08-31-version-3-0-0
 
 There's a bug in setting and using current locale - we apply the default before considering the user's browser preference https://github.com/mysociety/alaveteli/issues/5080
+
+Fallbacks don't work correctly when the default locale is an underscore locale https://github.com/mysociety/alaveteli/issues/5890
