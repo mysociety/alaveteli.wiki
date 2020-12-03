@@ -38,6 +38,7 @@ git --no-pager diff --name-only --diff-filter=DMRT master..develop app/views
 
 # On the release candidate date
 
+* Remove any [`temp` tasks](https://github.com/mysociety/alaveteli/blob/develop/lib/tasks/temp.rake) that are no longer needed.
 * [[Commit translations to a hotfix|Translation-Update-Hotfix-Release]] for the current release version, so they are preserved against the last known good msgids. This needs to be done **before pushing new strings** for translation.
 * Download the current translations ([Install transifex-client](http://docs.transifex.com/developer/client/setup))
 
