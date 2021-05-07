@@ -2,6 +2,14 @@
 
 ## Alaveteli-based
 
+---
+
+**The most up-to-date list is at [alaveteli.org/deployments](https://alaveteli.org/deployments/)**.
+
+---
+
+This list is exists to preserve links to some non-mySociety hosted theme repos.
+
 * [WhatDoTheyKnow?](http://whatdotheyknow.com): United Kingdom.  Launched in 2008 by [mySociety](http://mysociety.org).  Origin of the Alaveteli software. ([theme repo](http://github.com/mysociety/whatdotheyknow-theme))
 * [AskTheEu](http://asktheeu.org): European Union.  Launched 2011 by [Access Info Europe](http://accessinfo.org) ([theme repo](https://github.com/dcabo/asktheeu-theme)).
 * [InformataZyrtare](http://informatazyrtare.org): Kosovo.  Launched 2011 by [FLOSS Kosovo] (http://www.flossk.org/) ([theme repo](https://github.com/sebbacon/informatazyrtare-theme)).
