@@ -62,3 +62,33 @@ installed.
 
 Next we need to upgrade the environment PATH in the crontab and init scripts.
 
+## Update Alaveteli init script
+
+
+We need to edit `/etc/init.d/alaveteli`, replace `bundle exec thin` with `$CMD` throughout the file.
+
+Then add the following after the line starting with `PATH=`:
+
+```
+CMD="bundle exec thin"
+RBENV_ROOT="/home/alaveteli/.rbenv"
+PATH="$RBENV_ROOT/bin:$RBENV_ROOT/shims:$PATH"
+CMD="cd /var/www/alaveteli/alaveteli; rbenv rehash; rbenv local 2.6.7; $CMD"
+```
+
+## Update Crontab and other init scripts
+
+There are a number of file installed by Alaveteli which need updating manually.
+
+* `/etc/cron.d/alaveteli`
+* `/etc/init.d/alaveteli-alert-tracks`
+* `/etc/init.d/alaveteli-poll-for-incoming`
+* `/etc/init.d/alaveteli-send-notifications`
+
+These all require the PATH to Rbenv to be set, add the following after the line starting with `PATH=`:
+
+```
+RBENV_ROOT="/home/alaveteli/.rbenv"
+PATH="$RBENV_ROOT/bin:$RBENV_ROOT/shims:$PATH"
+SET_PATH="cd /var/www/alaveteli/alaveteli; rbenv rehash; rbenv local 2.6.7"
+``` 
