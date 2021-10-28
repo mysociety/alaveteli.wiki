@@ -60,4 +60,6 @@ git merge --no-ff master
 git push origin develop
 ```
 
+Create a new [release](https://github.com/mysociety/alaveteli/releases) on GitHub.
+
 To update WDTK, follow the guide on [[updating WDTK|Reconcile-changes-between-wdtk-and-whatdotheyknow-theme]].
