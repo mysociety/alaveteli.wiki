@@ -201,16 +201,12 @@ git push origin master
 git push origin refs/tags/[release number]
 ```
 
-* Merge the release back into the `develop` and `wdtk` branches
+* Merge the release back into the `develop` branches
 
 ```
 git checkout develop
 git merge --no-ff master
 git push origin develop
-
-git checkout wdtk
-git merge --no-ff develop
-git push origin wdtk
 ```
 
 * Make sure that all dependent themes (alavetelitheme, whatdotheyknow-theme) have master branches that are compatible with the release branch
