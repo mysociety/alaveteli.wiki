@@ -1,5 +1,6 @@
 _See also more extensive vision-type proposal at [[Escalating privileges system]]_
-#Goals
+
+# Goals
 
 The goals for later versions will be to help with the administrative burden.  The initial version will be focused on improving the quality of requests. The idea is to:
 
@@ -8,15 +9,18 @@ The goals for later versions will be to help with the administrative burden.  Th
 * Specify and implement a first version release promptly
     * ...but ensure we provide solid foundation for future iterations (and envisaged future features such as a public request queue, and a bulk request system to which access is limited, perhaps in part depending on privileges, or support/approval from those with privileges) 
 
-#Risks
+# Risks
+
 * Appearance of, or actually, turning using Alaveteli sites into a game where people make requests for the purpose of obtaining points on our site. Awareness of this risk ought lead to caution eg. with publicly displaying user's "scores" and in respect of any leader boards etc. 
 
-#Tactics
+# Tactics
+
 * Make good quality requests stand out throughout the system
 * Conversely, make bad quality requests less visible
 * Provide incentives to people to ask good quality requests for information in the form of privileges.
 
-#Specifically
+# Specifically
+
 * Provide upvote and downvote buttons for requests.  When a button is clicked for the first time, ask people to check our "guidelines for a good request" first. 
 (An alternative to a binary up or down vote would be a score say 1-5 stars with possibly other options eg. -2 for contrary to site policies). Consider a "report to admin" button for use with subject access requests / personal info published, else people may wonder how to score such requests?  )
 
@@ -52,7 +56,8 @@ The goals for later versions will be to help with the administrative burden.  Th
 * Would we want to highlight controversial requests, ie those many people upvote and many people also downvote?
 
 
-#Implementation
+# Implementation
+
 * Put some thought into designing user authorization system: roles, permissions, groups? (see [[Fine grained user roles and permissions]]. Should be able to grant privileges on a per-user basis): 1d
 * Design the points earning data structure (around events, so we can explain them to users?): 1d
 * Wireframe / design new UI components: 1d
