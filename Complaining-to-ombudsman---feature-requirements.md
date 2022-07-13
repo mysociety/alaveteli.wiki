@@ -27,7 +27,7 @@ This page is designed to capture functional requirements for allowing users to e
 ## UK specific issues
 1. In most cases in the UK the name of regulator would be the Information Commissioner's Office. Some bodies are covered by the Freedom of Information (Scotland) Act 2002 and regulated by the Scottish Information Commissioner. All or almost all of these bodies are tagged with "**[scotland](http://www.whatdotheyknow.com/body/list/scotland)**".
 1. "**[foi_no](http://www.whatdotheyknow.com/body/list/foi_no)**", is the tag used on WhatDoTheyKnow for bodies not subject to FOI. Other Alaveteli sites may use a different tag.
-1. The ICO's email address for complaints is: casework@ico.org.uk.
+1. The ICO's email address for complaints is: icocasework@ico.org.uk.
 1. The Scottish Information Commissioner's email address is: enquiries@itspublicknowledge.info.
 
 ## General technicalities that we may not want to address
@@ -35,7 +35,7 @@ This page is designed to capture functional requirements for allowing users to e
 
 ## UK Technicalities that we may not want to address
 1. Schools sometimes get longer than twenty working days to deal with FOI requests.
-1. You cannot appeal to the Scottish Information Commissioner in [certain exceptional cases](http://www.legislation.gov.uk/asp/2002/13/section/48)(if your request was to [a procurator fiscal](http://www.whatdotheyknow.com/body/crown_office_and_procurator_fiscal_scotland), in some cases, the Lord Advocate, or the Scottish Information Commissioner himself.)
+1. You cannot appeal to the Scottish Information Commissioner in [certain exceptional cases](http://www.legislation.gov.uk/asp/2002/13/section/48)(if your request was to [a procurator fiscal](http://www.whatdotheyknow.com/body/crown_office_and_procurator_fiscal_scotland), in some cases, the Lord Advocate, or the Scottish Information Commissioner themselves.)
 
 ## References
 1. https://github.com/mysociety/alaveteli/issues/703
