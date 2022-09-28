@@ -48,5 +48,10 @@ Note that `order` must be unique per `KeySet`.
 ## Generate an invite token
 
 ```ruby
-project.update(invite_token: SecureRandom.hex(6))
+token = SecureRandom.hex(6)
+# => "b2b4ae955453"
+
+project.update(invite_token: token)
 ```
+
+Visit `/p/b2b4ae955453`.
