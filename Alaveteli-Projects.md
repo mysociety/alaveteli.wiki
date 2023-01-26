@@ -55,3 +55,7 @@ project.update(invite_token: token)
 ```
 
 Visit `/p/b2b4ae955453`.
+
+## Export a leaderboard
+
+See [#7542](https://github.com/mysociety/alaveteli/issues/7542#issuecomment-1401698902).
