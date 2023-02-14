@@ -51,7 +51,7 @@ Note that `order` must be unique per `KeySet`.
 token = SecureRandom.hex(6)
 # => "b2b4ae955453"
 
-project.update(invite_token: token)
+project.update(invite_token: 'token')
 ```
 
 Visit `/p/b2b4ae955453`.
