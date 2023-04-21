@@ -8,7 +8,7 @@ Alaveteli's minimally supported version now is Ruby 3.0 but we now also support 
 Ensure you checkout the latest version of Alaveteli, as the alaveteli user, run:
 
 ```shell
-  cd /var/www/alaveteli/alaveteli
+  cd /var/www/<your-alaveteli-install-dir>/alaveteli
   git fetch
   git checkout 0.43.0.0
 ```
@@ -16,7 +16,8 @@ Ensure you checkout the latest version of Alaveteli, as the alaveteli user, run:
 Then install required system packages to build Ruby, as an admin user run:
 
 ```shell
-  xargs -a "/var/www/alaveteli/alaveteli/config/packages.ruby-build" sudo apt-get -qq -y install
+  cd /var/www/<your-alaveteli-install-dir>/alaveteli
+  xargs -a "config/packages.ruby-build" sudo apt-get -qq -y install
 ```
 
 Then finally, again as the alaveteli user, run:
@@ -39,7 +40,7 @@ Then finally, again as the alaveteli user, run:
   rbenv global $RUBY_VERSION
   gem install bundler
 
-  cd /var/www/alaveteli/alaveteli
+  cd /var/www/<your-alaveteli-install-dir>/alaveteli
   ./script/rails-deploy-before-down
 ```
 
@@ -58,7 +59,7 @@ Then add the following after the line starting with `PATH=`:
 CMD="bundle exec thin"
 RBENV_ROOT="/home/alaveteli/.rbenv"
 PATH="$RBENV_ROOT/bin:$RBENV_ROOT/shims:$PATH"
-CMD="cd /var/www/alaveteli/alaveteli; rbenv rehash; rbenv local 3.2.2; $CMD"
+CMD="cd /var/www/<your-alaveteli-install-dir>/alaveteli; rbenv rehash; rbenv local 3.2.2; $CMD"
 ```
 
 ## Update Crontab and other init scripts
@@ -75,5 +76,5 @@ These all require the PATH to Rbenv to be set, add the following after the line 
 ```
 RBENV_ROOT="/home/alaveteli/.rbenv"
 PATH="$RBENV_ROOT/bin:$RBENV_ROOT/shims:$PATH"
-SET_PATH="cd /var/www/alaveteli/alaveteli; rbenv rehash; rbenv local 3.2.2"
+SET_PATH="cd /var/www/<your-alaveteli-install-dir>/alaveteli; rbenv rehash; rbenv local 3.2.2"
 ``` 
