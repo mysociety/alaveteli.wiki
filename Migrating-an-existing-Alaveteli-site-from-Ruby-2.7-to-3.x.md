@@ -29,6 +29,7 @@ Then finally, again as the alaveteli user, run:
 
 ```shell
 RBENV="$HOME/.rbenv"
+RUBY_VERSION=3.2.2
 
 if [ -d "$RBENV" ]; then
   cd $RBENV && git pull --ff-only
@@ -43,7 +44,6 @@ else
   source $HOME/.bashrc
 fi
 
-RUBY_VERSION=3.2.2
 rbenv install -s $RUBY_VERSION
 rbenv global $RUBY_VERSION
 gem install bundler
@@ -60,15 +60,13 @@ Next we need to upgrade the environment PATH in the crontab and init scripts.
 
 ## Update Alaveteli init script
 
-We need to edit `/etc/init.d/alaveteli`, replace `bundle exec thin` with `$CMD` throughout the file.
+We need to edit `/etc/init.d/alaveteli`, add the following to replace any lines starting with `CMD=` and `PATH=`:
 
-Then add the following after the line starting with `PATH=`:
-
-```
+```diff
 CMD="bundle exec thin"
 RBENV_ROOT="/home/alaveteli/.rbenv"
 PATH="$RBENV_ROOT/bin:$RBENV_ROOT/shims:$PATH"
-CMD="cd /var/www/<your-alaveteli-install-dir>/alaveteli; rbenv rehash; rbenv local 3.2.2; $CMD"
+CMD="cd $SITE_HOME; rbenv rehash; rbenv local 3.2.2; $CMD"
 ```
 
 ## Update other init scripts
@@ -79,10 +77,10 @@ There are a number of file installed by Alaveteli which need updating manually.
 * `/etc/init.d/alaveteli-poll-for-incoming`
 * `/etc/init.d/alaveteli-send-notifications`
 
-These all require the PATH to Rbenv to be set, add the following after the line starting with `PATH=`:
+These all require the PATH to rbenv to be set, add the following to replace any lines starting with `RBENV_ROOT=`, `PATH=` and `SET_PATH=`:
 
 ```
 RBENV_ROOT="/home/alaveteli/.rbenv"
 PATH="$RBENV_ROOT/bin:$RBENV_ROOT/shims:$PATH"
-SET_PATH="cd /var/www/<your-alaveteli-install-dir>/alaveteli; rbenv rehash; rbenv local 3.2.2"
+SET_PATH="cd $SITE_HOME; rbenv rehash; rbenv local 3.2.2"
 ``` 
