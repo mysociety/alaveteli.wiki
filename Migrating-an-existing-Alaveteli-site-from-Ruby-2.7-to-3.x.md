@@ -18,7 +18,18 @@ git checkout 0.43.0.0 # for the final release
 git submodule update
 ```
 
-Then install required system packages to build Ruby, as an admin user run:
+## Automatic install
+
+The install script has been updated to allow Ruby to be upgraded automatically. Be aware this will also attempt to install all packages and configuration as if you're setting up a new server. This should not be used if you have custom configuration.
+
+```shell
+curl -O https://raw.githubusercontent.com/mysociety/commonlib/master/bin/install-site.sh
+sudo sh install-site.sh alaveteli alaveteli alaveteli.192.168.64.2.nip.io
+```
+
+## Manual install
+
+Then install required system packages to build Ruby:
 
 ```shell
 cd /var/www/<your-alaveteli-install-dir>/alaveteli
@@ -58,7 +69,7 @@ installed.
 
 Next we need to upgrade the environment PATH in the crontab and init scripts.
 
-## Update Alaveteli init script
+### Update Alaveteli init script
 
 We need to edit `/etc/init.d/alaveteli`, add the following to replace any lines starting with `CMD=` and `PATH=`:
 
@@ -69,7 +80,7 @@ PATH="$RBENV_ROOT/bin:$RBENV_ROOT/shims:$PATH"
 CMD="cd $SITE_HOME; rbenv rehash; rbenv local 3.2.2; $CMD"
 ```
 
-## Update other init scripts
+### Update other init scripts
 
 There are a number of file installed by Alaveteli which need updating manually.
 
