@@ -28,7 +28,10 @@ Then finally, again as the alaveteli user, run:
 ```shell
 RBENV="$HOME/.rbenv"
 
-if [ ! -d "$RBENV" ]; then
+if [ -d "$RBENV" ]; then
+  cd $RBENV && git pull --ff-only
+  cd $RBENV/plugins && git pull --ff-only
+else
   git clone https://github.com/rbenv/rbenv.git "$RBENV"
   mkdir -p "$RBENV/plugins"
   git clone https://github.com/rbenv/ruby-build.git "$RBENV/plugins/ruby-build"
@@ -44,6 +47,7 @@ rbenv global $RUBY_VERSION
 gem install bundler
 
 cd /var/www/<your-alaveteli-install-dir>/alaveteli
+echo $RUBY_VERSION > .ruby-version
 ./script/rails-deploy-before-down
 ```
 
