@@ -69,11 +69,10 @@ PATH="$RBENV_ROOT/bin:$RBENV_ROOT/shims:$PATH"
 CMD="cd /var/www/<your-alaveteli-install-dir>/alaveteli; rbenv rehash; rbenv local 3.2.2; $CMD"
 ```
 
-## Update Crontab and other init scripts
+## Update other init scripts
 
 There are a number of file installed by Alaveteli which need updating manually.
 
-* `/etc/cron.d/alaveteli`
 * `/etc/init.d/alaveteli-alert-tracks`
 * `/etc/init.d/alaveteli-poll-for-incoming`
 * `/etc/init.d/alaveteli-send-notifications`
