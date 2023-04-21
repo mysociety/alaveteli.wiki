@@ -23,17 +23,18 @@ Then finally, again as the alaveteli user, run:
 
 ```shell
   RBENV="$HOME/.rbenv"
+
+  if [ ! -d "$RBENV" ]; then
+    git clone https://github.com/rbenv/rbenv.git "$RBENV"
+    mkdir -p "$RBENV/plugins"
+    git clone https://github.com/rbenv/ruby-build.git "$RBENV/plugins/ruby-build"
+
+    echo "export PATH=\"$RBENV/bin:\$HOME/.gem/ruby/$RUBY_VERSION/bin:\$PATH\"" >> $HOME/.bashrc
+    echo "eval \"\$(rbenv init -)\"" >> $HOME/.bashrc
+    source $HOME/.bashrc
+  fi
+
   RUBY_VERSION=3.2.2
-
-  git clone https://github.com/rbenv/rbenv.git "$RBENV"
-  cd $RBENV && src/configure && make -C src
-  mkdir -p "$RBENV/plugins"
-  git clone https://github.com/rbenv/ruby-build.git "$RBENV/plugins/ruby-build"
-
-  echo "export PATH=\"$RBENV/bin:\$HOME/.gem/ruby/$RUBY_VERSION/bin:\$PATH\"" >> $HOME/.bashrc
-  echo "eval \"\$(rbenv init -)\"" >> $HOME/.bashrc
-  source $HOME/.bashrc
-
   rbenv install -s $RUBY_VERSION
   rbenv global $RUBY_VERSION
   gem install bundler
