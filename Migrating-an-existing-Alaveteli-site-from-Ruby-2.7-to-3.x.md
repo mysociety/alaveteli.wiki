@@ -13,7 +13,7 @@ git fetch
 # either
 git checkout release/0.43.0.0 # for the release candidate
 # or
-git checkout 0.43.0.0 # for the finial release 
+git checkout 0.43.0.0 # for the final release 
 ```
 
 Then install required system packages to build Ruby, as an admin user run:
