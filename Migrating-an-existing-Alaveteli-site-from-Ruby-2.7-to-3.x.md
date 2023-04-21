@@ -8,43 +8,43 @@ Alaveteli's minimally supported version now is Ruby 3.0 but we now also support 
 Ensure you checkout the latest version of Alaveteli, as the alaveteli user, run:
 
 ```shell
-  cd /var/www/<your-alaveteli-install-dir>/alaveteli
-  git fetch
-  # either
-  git checkout release/0.43.0.0 # for the release candidate
-  # or
-  git checkout 0.43.0.0 # for the finial release 
+cd /var/www/<your-alaveteli-install-dir>/alaveteli
+git fetch
+# either
+git checkout release/0.43.0.0 # for the release candidate
+# or
+git checkout 0.43.0.0 # for the finial release 
 ```
 
 Then install required system packages to build Ruby, as an admin user run:
 
 ```shell
-  cd /var/www/<your-alaveteli-install-dir>/alaveteli
-  xargs -a "config/packages.ruby-build" sudo apt-get -qq -y install
+cd /var/www/<your-alaveteli-install-dir>/alaveteli
+xargs -a "config/packages.ruby-build" sudo apt-get -qq -y install
 ```
 
 Then finally, again as the alaveteli user, run:
 
 ```shell
-  RBENV="$HOME/.rbenv"
+RBENV="$HOME/.rbenv"
 
-  if [ ! -d "$RBENV" ]; then
-    git clone https://github.com/rbenv/rbenv.git "$RBENV"
-    mkdir -p "$RBENV/plugins"
-    git clone https://github.com/rbenv/ruby-build.git "$RBENV/plugins/ruby-build"
+if [ ! -d "$RBENV" ]; then
+  git clone https://github.com/rbenv/rbenv.git "$RBENV"
+  mkdir -p "$RBENV/plugins"
+  git clone https://github.com/rbenv/ruby-build.git "$RBENV/plugins/ruby-build"
 
-    echo "export PATH=\"$RBENV/bin:\$HOME/.gem/ruby/$RUBY_VERSION/bin:\$PATH\"" >> $HOME/.bashrc
-    echo "eval \"\$(rbenv init -)\"" >> $HOME/.bashrc
-    source $HOME/.bashrc
-  fi
+  echo "export PATH=\"$RBENV/bin:\$HOME/.gem/ruby/$RUBY_VERSION/bin:\$PATH\"" >> $HOME/.bashrc
+  echo "eval \"\$(rbenv init -)\"" >> $HOME/.bashrc
+  source $HOME/.bashrc
+fi
 
-  RUBY_VERSION=3.2.2
-  rbenv install -s $RUBY_VERSION
-  rbenv global $RUBY_VERSION
-  gem install bundler
+RUBY_VERSION=3.2.2
+rbenv install -s $RUBY_VERSION
+rbenv global $RUBY_VERSION
+gem install bundler
 
-  cd /var/www/<your-alaveteli-install-dir>/alaveteli
-  ./script/rails-deploy-before-down
+cd /var/www/<your-alaveteli-install-dir>/alaveteli
+./script/rails-deploy-before-down
 ```
 
 This will ensure you have the required version of Ruby and all the gems 
