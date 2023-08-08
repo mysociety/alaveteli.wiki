@@ -25,6 +25,28 @@ project.requests << user.info_requests.where(info_request_batch_id: nil).last
 project.contributors << User.find_by(email: 'bob@localhost')
 ```
 
+## Create a Project from an InfoRequestBatch
+
+```rb
+Project.instance_eval do
+  def self.from_batch(batch, briefing: '<p>…</p>')
+    project = new(
+      owner: batch.user,
+      title: batch.title,
+      briefing: briefing
+    )
+
+    project.batches << batch
+
+    project
+  end
+end
+
+batch = InfoRequestBatch.find(BATCH_ID)
+project = Project.from_batch(batch)
+project.save
+```
+
 ## View a project
 
 Visit `/projects/1`.
