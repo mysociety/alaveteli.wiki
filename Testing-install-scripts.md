@@ -7,13 +7,13 @@ From the OrbStack dashboard, you can create a new Debian machine, you can then r
 <img width="368" alt="image" src="https://github.com/mysociety/alaveteli/assets/5426/baa22c81-9616-495e-8c26-57aaaba6bf68">
 <img width="300" alt="image" src="https://github.com/mysociety/alaveteli/assets/5426/1295eabf-84c6-4d5b-bcdb-d5fe890d39d7">
 
-## Production install
-
 This will open a shell in the virtual machine. Install rsyslog and get the install script.
 ```
 gbp@alaveteli:~$ sudo apt-get install -y rsyslog
 gbp@alaveteli:~$ curl -O https://raw.githubusercontent.com/mysociety/commonlib/master/bin/install-site.sh ~/
 ```
+
+## Production install
 
 Install Alaveteli.
 ```
