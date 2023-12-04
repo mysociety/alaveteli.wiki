@@ -9,7 +9,6 @@ From the OrbStack dashboard, you can create a new Debian machine, you can then r
 
 This will open a shell in the virtual machine. Install rsyslog and get the install script.
 ```
-$ sudo apt-get install -y rsyslog
 $ curl https://raw.githubusercontent.com/mysociety/commonlib/master/bin/install-site.sh -o ~/install-site.sh
 ```
 
@@ -27,7 +26,11 @@ $ sudo systemctl start alaveteli-thin
 
 In your browser go to http://alaveteli.orb.local/ - NB: no SSL by default.
 
-You can become the `alaveteli` user with `sudo -iu alaveteli` and `cd /var/www/alaveteli.orb.local/alaveteli` to run Rails commands.
+You can become the `alaveteli` user with `sudo -iu alaveteli` and move into your Alaveteli directory.
+```
+cd /var/www/alaveteli.orb.local/alaveteli```
+
+From here you can run the standard Alaveteli Rails commands using `bin/rails` or `bundle exec rails`.
 
 ## Development install
 
