@@ -28,7 +28,8 @@ In your browser go to http://alaveteli.orb.local/ - NB: no SSL by default.
 
 You can become the `alaveteli` user with `sudo -iu alaveteli` and move into your Alaveteli directory.
 ```
-cd /var/www/alaveteli.orb.local/alaveteli```
+cd /var/www/alaveteli.orb.local/alaveteli
+```
 
 From here you can run the standard Alaveteli Rails commands using `bin/rails` or `bundle exec rails`.
 
