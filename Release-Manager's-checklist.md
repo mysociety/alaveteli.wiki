@@ -9,11 +9,7 @@ The process begins when the `develop` branch (almost) reflects the desired state
 * Make an [announcement](https://app.transifex.com/mysociety/communication/?q=project%3Aalaveteli) to the translators that they should ensure they have any pending translations saved in Transifex before the release candidate date (ideally this should made on a Wednesday or Thursday with the date set to early the following week to give volunteer translators a mix of work hours and a full weekend to get their work finished off). Be prepared for possible replies asking for a short delay!
 * Make sure any recent migrations have corresponding model annotations (`bundle exec rails annotate_models`). There shouldn't be any changes as this is now run automatically when migration the database. Make sure you don't have any feature branch migrations applied to your development database while running this.
 * Remove any deprecated code scheduled for removal in this release - you can find it by grepping for `[DEPRECATION]` in the code
-* Test supported operating systems to make sure there haven't been dependency/install regressions
-
-```
-script/test-vagrant-provisioning
-```
+* [Test supported operating systems](https://github.com/mysociety/alaveteli/wiki/Testing-install-scripts) to make sure there haven't been dependency/install regressions
 * Add a description of the release to the [Changes](https://github.com/mysociety/alaveteli/blob/develop/doc/CHANGES.md) file in the release branch - this should include:
    * A list of all major features
 
