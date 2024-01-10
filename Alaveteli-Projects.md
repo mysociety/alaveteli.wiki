@@ -71,10 +71,15 @@ Note that `order` must be unique per `KeySet`.
 
 ```ruby
 project.update(invite_token: SecureRandom.hex(6))
-puts "https://www.whatdotheyknow.com/p/#{project.invite_token}"
 ```
 
-Visit `/p/b2b4ae955453`.
+## Print project URLs
+
+```rb
+# TODO: Use route helpers
+puts "Project URL: " << "https://www.whatdotheyknow.com#{app.project_path(project)}"
+puts "Invite URL:  " << "https://www.whatdotheyknow.com/p/#{project.invite_token}"
+```
 
 ## Export a leaderboard
 
