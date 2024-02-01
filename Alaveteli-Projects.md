@@ -113,6 +113,13 @@ puts "Project URL: " << "https://www.whatdotheyknow.com#{app.project_path(projec
 puts "Invite URL:  " << "https://www.whatdotheyknow.com/p/#{project.invite_token}"
 ```
 
+Here's some boilerplate to explain the two URLS:
+
+> As you're a project owner, you can go direct to the project URL (/projects/ID_NUMBER).
+>
+> Contributors will first have to go via the Invite URL. They'll get asked to sign in / sign up to WDTK, and then automatically get permissions added to view the project. After that, they can/should use the project URL to access the project.
+
+
 ## Export a leaderboard
 
 See [#7542](https://github.com/mysociety/alaveteli/issues/7542#issuecomment-1401698902).
