@@ -19,9 +19,9 @@ Install Alaveteli.
 $ sudo sh ~/install-site.sh alaveteli alaveteli alaveteli.orb.local
 ```
 
-Wait until "Installation complete" message, then start `thin`.
+Wait until "Installation complete" message, then start `puma`.
 ```
-$ sudo systemctl start alaveteli-thin
+$ sudo systemctl start alaveteli.puma
 ```
 
 In your browser go to http://alaveteli.orb.local/ - NB: no SSL by default.
