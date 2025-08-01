@@ -2,7 +2,7 @@
 ```ruby
 me = User.find(USER_ID)
 uri = 'https://example.com'
-ctype = 'journalism academic campaigning other' # pick one
+ctype = 'journalism research campaigning other' # pick one
 
 # info_requests = InfoRequest.where…
 
