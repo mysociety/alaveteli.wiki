@@ -58,3 +58,10 @@ $ RAILS_DEVELOPMENT_HOSTS=alaveteli.orb.local bin/rails s -b 0.0.0.0
 ```
 
 In your browser go to http://alaveteli.orb.local:3000/ - NB: no SSL by default.
+
+## Testing install script using different branch
+
+It might be you need to test the install script with unreleased changes - eg with changes to the list packages installed. To do this with the `BRANCH_OVERRIDE` environment variable as follows.
+```
+$ sudo BRANCH_OVERRIDE=develop sh ~/install-site.sh alaveteli alaveteli alaveteli.orb.local
+```
