@@ -1,117 +1,117 @@
 # ActionMailbox Migration Guide
 
-This guide covers migrating from `script/mailin` or POP polling to ActionMailbox
-for handling incoming email.
+This guide explains how to migrate from the legacy `script/mailin` or POP polling ingestion to Rails ActionMailbox for handling incoming email in Alaveteli.
 
-## Overview
+Overview
+--------
 
 ActionMailbox replaces the legacy email ingestion methods:
-- **Old**: `script/mailin` script or POP poller
-- **New**: Rails ActionMailbox with `RequestMailbox#process`
 
-The routing logic previously in `RequestMailer#receive` has moved to
-`RequestMailbox#process` in `app/mailboxes/request_mailbox.rb`.
+- Old: `script/mailin` script or POP poller
+- New: Rails ActionMailbox using `RequestMailbox#process`
 
-## Migration Steps
+The routing logic that used to live in `RequestMailer#receive` should be moved to `RequestMailbox#process` in `app/mailboxes/request_mailbox.rb`.
 
-1. **Remove old ingestion**
-    - Stop POP poller systemd service
-    - Remove `script/mailin` references from mail server configs
+Migration steps
+---------------
 
-2. **Set Credentials**
-    - Set `action_mailbox.ingress_password` to a strong password
+1. Remove the old ingestion
+   - Stop the POP poller systemd service (if you have one).
+   - Remove references to `script/mailin` from your mail server configuration.
 
-3. **Configure ActionMailbox ingestion**
-    - Choose method: MTA relay pipe or third-party service
+2. Set credentials
+   - Add a strong `action_mailbox.ingress_password` to your Rails credentials.
 
-## Set Credentials
+3. Configure ActionMailbox ingestion
+   - Choose an ingress method: MTA relay pipe (Postfix/Exim/Qmail) or a third‑party webhook service (SendGrid, Postmark, Mailgun, Mandrill).
 
-```bash
+Set credentials
+---------------
+
+Edit credentials:
+
+```
 bin/rails credentials:edit
 ```
 
-Add:
-```yaml
+Add the following (replace with a strong random password):
+
+```
 action_mailbox:
   ingress_password: "strong-random-password"
 ```
 
-**Note**: If you haven't already after editing the credentials please backup
-`config/master.key`. This file gets generated automaticaally and is the private
-encryption key for the credentials. Without this the application can't read the
-credentials and will needed if you move servers or reinstall Alaveteli.
+Note: After editing credentials, back up `config/master.key` if you haven't already. This file is generated automatically and is the private encryption key for the credentials. Without it the application cannot read the credentials; you will need it if you move servers or reinstall Alaveteli.
 
-## Testing from the CLI
+MTA relay configuration (Postfix, Exim, Qmail)
+----------------------------------------------
 
-```
-bin/rails runner 'ActionMailbox::IncomingEmail.create_and_extract_message_id!($stdin.read)'
-```
+ActionMailbox supports Postfix, Exim and Qmail as MTA relays. Most Alaveteli installs use Postfix; the steps below show the Postfix example and are similar for other MTAs.
 
-## MTA Relay Configuration
+In `/etc/postfix/master.cf`, find the `script/mailin` ingestion line similar to:
 
-ActionMailbox supports Postfix, Exim and Qmail as MTA relays. Most Alaveteli
-installs will be configured to use Postfix but the following guide will be
-similar for the other software.
-
-In to `/etc/postfix/master.cf`, find the line similar to:
 ```
 # script/mailin ingestion
 alaveteli unix  -       n       n       -       -       pipe flags=R user=alaveteli argv=/path/to/alaveteli/script/mailin
 ```
 
-And update to:
+Update it to call the ActionMailbox ingress command. For Postfix use:
+
 ```
 # ActionMailbox ingestion
-alaveteli unix  -       n       n       -       -       pipe flags=R user=alaveteli argv=/path/to/alaveteli/bin/rails action_mailbox:ingress:postfix URL=https://example.com/rails/action_mailbox/postfix/inbound_emails INGRESS_PASSWORD=...
+alaveteli unix  -       n       n       -       -       pipe flags=R user=alaveteli argv=/path/to/alaveteli/bin/rails action_mailbox:ingress:postfix URL=https://example.com/rails/action_mailbox/postfix/inbound_emails INGRESS_PASSWORD=your_ingress_password
 ```
 
-Making sure to correctly set the path to you Alaveteli install, the domain name
-and the ingress password. 
+Make sure you set:
+- The correct path to your Alaveteli install (`/path/to/alaveteli`).
+- The correct domain/name in the `URL`.
+- `INGRESS_PASSWORD` to the password you configured in credentials.
 
-For Exim and Qmail switch the `action_mailbox:ingress:postfix` to
-`action_mailbox:ingress:exim` or `action_mailbox:ingress:qmail` as appropriate.
+For Exim or Qmail, switch the rake task to `action_mailbox:ingress:exim` or `action_mailbox:ingress:qmail` respectively.
 
-Reload Postfix:
-```bash
+Reload Postfix after making the change:
+
+```
 postmap /etc/postfix/virtual
 postfix reload
 ```
 
-## Third-Party Services
+Third‑party services (SendGrid, Postmark, Mailgun, Mandrill)
+-----------------------------------------------------------
 
-If you don't wish to run your own mailserver you can use a hosted email provider
-that supports forwarding messages to your Action Mailbox ingress address.
+If you prefer not to run your own mail server, you can use a hosted email provider that can forward inbound messages to your application via webhooks.
 
-### 1. Configure Ingress
-
-ActionMailbox supports third-party services which will send inbound email to your application via webhooks. 
-
-Supported services are: Sendgrid, Postmark, Mailgun, Mandrill
-
-In `config/general.yml`:
+1. Configure Alaveteli to use the chosen retriever method by setting it in `config/general.yml`:
 
 ```yaml
 PRODUCTION_MAILER_RETRIEVER_METHOD: sendgrid # or postmark, mailgun, mandrill
 ```
 
-### 2. Configure Third-Party Service
+2. Configure the webhook in your third‑party service
 
-In your chosen third-party service you'll need to set the destination URL to:
+Set the destination (webhook) URL in the provider to your ActionMailbox ingress endpoint. For example:
+
 ```
 https://actionmailbox:INGRESS_PASSWORD@example.com/rails/action_mailbox/sendgrid/inbound_emails
 ```
 
-Making sure to correctly set the service, domain name and the ingress password.
+Note: The exact way to supply the ingress password depends on the provider. Some providers support HTTP basic auth in the URL (as shown above), others allow you to set a secret header or query parameter. Follow the provider's documentation and the Rails ActionMailbox docs for details on how to authenticate webhooks.
 
-For more help see [ActionMailbox
-docs](https://guides.rubyonrails.org/action_mailbox_basics.html) for
-configuration details for each service.
+Additional resources
+--------------------
 
-## Testing
+See the Rails ActionMailbox guide for detailed configuration for each service:
 
-Test ingestion locally:
+```
+https://guides.rubyonrails.org/action_mailbox_basics.html
+```
 
-```bash
+Testing ingestion locally
+-------------------------
+
+You can test ingestion from the command line by piping an email into ActionMailbox:
+
+```
 # Via stdin
 cat spec/fixtures/files/incoming-request-plain.eml | \
   bin/rails runner 'ActionMailbox::IncomingEmail.create_and_extract_message_id!($stdin.read)'
