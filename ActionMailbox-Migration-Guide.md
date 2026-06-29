@@ -28,28 +28,23 @@ Migration steps
 Set credentials
 ---------------
 
-Edit credentials:
-
-```
-bin/rails credentials:edit
-```
-
-Add the following (replace with a strong random password):
-
-```
-action_mailbox:
-  ingress_password: "strong-random-password"
-```
-
-Add the database encryption keys. Alaveteli encrypts sensitive columns (e.g. two-factor secrets) with keys held in the credentials. After saving your ingress_password, run:
+To set credentials, run:
 
 ```
 bin/rails config_files:set_credentials
 ```
 
-This adds a generated set of active_record_encryption keys to your credentials without changing anything else. It's safe to re-run.
+It creates `config/master.key` and the set credentials required to use ActionMailbox.
 
-Note: **After editing credentials, back up `config/master.key` and `config/credentials.yml.enc` if you haven't already**. This file is generated automatically and is the private encryption key for the credentials. Without it the application cannot read the credentials; you will need it if you move servers or reinstall Alaveteli.
+It generates the ActionMailbox ingress password, and prints it to the terminal - make a note of the password and use it when configuration your MTA relay below.
+
+Note: **After generating credentials, back up `config/master.key` and `config/credentials.yml.enc` if you haven't already**.
+
+The credentials file holds secrets such as the ActionMailbox ingress password, and `config/master.key` is the private key needed to read it.
+
+Without `config/master.key` the credentials, cannot be read, so store both somewhere safe and separate from the server.
+
+If you ever move servers or reinstall Alaveteli then you will need them. See: https://guides.rubyonrails.org/security.html#custom-credentials
 
 MTA relay configuration (Postfix, Exim, Qmail)
 ----------------------------------------------
