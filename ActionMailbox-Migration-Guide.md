@@ -41,7 +41,15 @@ action_mailbox:
   ingress_password: "strong-random-password"
 ```
 
-Note: After editing credentials, back up `config/master.key` if you haven't already. This file is generated automatically and is the private encryption key for the credentials. Without it the application cannot read the credentials; you will need it if you move servers or reinstall Alaveteli.
+Add the database encryption keys. Alaveteli encrypts sensitive columns (e.g. two-factor secrets) with keys held in the credentials. After saving your ingress_password, run:
+
+```
+bin/rails config_files:set_credentials
+```
+
+This adds a generated set of active_record_encryption keys to your credentials without changing anything else. It's safe to re-run.
+
+Note: **After editing credentials, back up `config/master.key` and `config/credentials.yml.enc` if you haven't already**. This file is generated automatically and is the private encryption key for the credentials. Without it the application cannot read the credentials; you will need it if you move servers or reinstall Alaveteli.
 
 MTA relay configuration (Postfix, Exim, Qmail)
 ----------------------------------------------
