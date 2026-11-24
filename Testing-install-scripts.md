@@ -106,6 +106,10 @@ The sections after this one give the same steps by hand.
 
 set -euo pipefail
 
+# Bash reads a script while it runs. The braces make it read all of it
+# first, so editing or copying the file during a run cannot break the run.
+{
+
 REPO=
 BRANCH=
 THEME=
@@ -296,6 +300,8 @@ echo "HTTP $code from http://$HOST/"
 echo "Shell in the VM:  orb -m $NAME"
 echo "Site directory:   $SITE_DIR"
 [ "$code" = 200 ]
+exit
+}
 ```
 
 </details>
