@@ -41,6 +41,17 @@ theme, on Debian 13:
 For a theme, the last part of the path must be the theme name, for example
 `.../alavetelitheme`. Alaveteli names the theme after it.
 
+**Mac**: install with the WhatDoTheyKnow theme at a given commit. Use `-c` to
+set any `config/general.yml` setting the theme needs. This theme needs
+`DONATION_URL`, because the install sets it to `null`:
+
+```sh
+./orb-install-alaveteli.sh -o bookworm -b release/0.47.0.0 \
+  -r ~/path/to/alaveteli \
+  -t ~/path/to/whatdotheyknow-theme -T 87145362 \
+  -c DONATION_URL=https://www.mysociety.org/donate/
+```
+
 The sections after this one give the same steps by hand.
 
 <details>
@@ -71,6 +82,9 @@ The sections after this one give the same steps by hand.
 #                none, so Alaveteli picks the use-with-alaveteli-<version>
 #                tag, or HEAD. A later rails-post-deploy resets the theme
 #                to that choice
+#   -c KEY=VALUE set a config/general.yml setting after the install. Give
+#                it more than once for more settings. VALUE is quoted,
+#                except true, false, null and numbers
 #   -s SCRIPT    install-site.sh to use: a local path or a URL
 #                (default: commonlib master on GitHub)
 #   -n NAME      VM name (default: alaveteli-OS)
@@ -82,7 +96,8 @@ The sections after this one give the same steps by hand.
 #     -t ~/Developer/work/alaveteli/alaveteli-themes/alavetelitheme
 #
 #   orb-install-alaveteli.sh -o bookworm -b release/0.47.0.0 \
-#     -t ~/src/whatdotheyknow-theme -T 87145362
+#     -t ~/src/whatdotheyknow-theme -T 87145362 \
+#     -c DONATION_URL=https://www.mysociety.org/donate/
 #
 #   orb-install-alaveteli.sh -o noble -b develop -f
 #
@@ -99,11 +114,12 @@ NAME=
 OS=
 DEV=false
 FRESH=false
+CONFIG=()
 
 usage() { sed -n '2,/^$/s/^# \{0,1\}//p' "$0"; exit 1; }
 fail() { echo "Error: $*" >&2; exit 1; }
 
-while getopts 'o:dr:b:t:T:s:n:fh' opt; do
+while getopts 'o:dr:b:t:T:c:s:n:fh' opt; do
   case "$opt" in
     o) OS=$OPTARG ;;
     d) DEV=true ;;
@@ -111,6 +127,8 @@ while getopts 'o:dr:b:t:T:s:n:fh' opt; do
     b) BRANCH=$OPTARG ;;
     t) THEME=$OPTARG ;;
     T) THEME_REF=$OPTARG ;;
+    c) [[ "$OPTARG" == ?*=* ]] || fail "-c needs KEY=VALUE, not $OPTARG"
+       CONFIG+=("$OPTARG") ;;
     s) SCRIPT=$OPTARG ;;
     n) NAME=$OPTARG ;;
     f) FRESH=true ;;
@@ -185,6 +203,26 @@ else
   echo "==> Production install of $BRANCH from $REPO"
   vm sudo env REPOSITORY_URL_OVERRIDE="$REPO" BRANCH_OVERRIDE="$BRANCH" \
     sh /tmp/install-site.sh alaveteli alaveteli "$HOST"
+fi
+
+if [ ${#CONFIG[@]} -gt 0 ]; then
+  echo "==> Setting ${CONFIG[*]} in config/general.yml"
+  # Base64 keeps quotes and spaces in values away from the shell.
+  b64=$(printf '%s\n' "${CONFIG[@]}" | base64 | tr -d '\n')
+  site "CONFIG_B64='$b64' ruby -" <<'RUBY'
+    file = 'config/general.yml'
+    lines = File.readlines(file)
+    ENV['CONFIG_B64'].unpack1('m').each_line(chomp: true) do |pair|
+      key, value = pair.split('=', 2)
+      unless value.match?(/\A(true|false|null|-?\d+(\.\d+)?)\z/)
+        value = "'#{value.gsub("'", "''")}'"
+      end
+      line = "#{key}: #{value}\n"
+      i = lines.index { |l| l.start_with?("#{key}:") }
+      i ? lines[i] = line : lines << line
+    end
+    File.write(file, lines.join)
+RUBY
 fi
 
 if [ -n "$THEME" ]; then
