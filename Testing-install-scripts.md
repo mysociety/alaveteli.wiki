@@ -67,7 +67,8 @@ The sections after this one give the same steps by hand.
 #   orb-install-alaveteli.sh -o OS [options]
 #
 # Options:
-#   -o OS        bookworm, trixie, jammy or noble (required)
+#   -o OS        bookworm, trixie, jammy, noble or resolute, or any OrbStack
+#                image as DISTRO:RELEASE, e.g. ubuntu:resolute (required)
 #   -d           development install: use the checkout in -r in place,
 #                with no clone. Default: production install
 #   -r REPO      production: repository to clone, a local path or a URL
@@ -138,7 +139,8 @@ done
 
 case "$OS" in
   bookworm|trixie) IMAGE="debian:$OS" ;;
-  jammy|noble) IMAGE="ubuntu:$OS" ;;
+  jammy|noble|resolute) IMAGE="ubuntu:$OS" ;;
+  ?*:?*) IMAGE=$OS; OS=${OS#*:} ;;
   *) usage ;;
 esac
 
@@ -261,7 +263,7 @@ RUBY
     site "cd '$THEME_DIR' &&
       { git checkout --quiet --detach '$THEME_REF' 2>/dev/null ||
         git checkout --quiet --detach 'origin/$THEME_REF'; } &&
-      git log -1 --oneline"
+      git --no-pager log -1 --oneline"
     if [ "$DEV" != true ]; then
       echo "==> Building assets again"
       site "bundle exec rake assets:precompile assets:link_non_digest"
